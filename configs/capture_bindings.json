@@ -1,0 +1,719 @@
+{
+  "robocasa365_all_m01": {
+    "phase": "A",
+    "grids": {
+      "B0_g00": "A_robocasa365_m01_B0",
+      "B1_g00": "A_robocasa365_m01_B1"
+    }
+  },
+  "robocasa365_all_m04": {
+    "phase": "A",
+    "grids": {
+      "B0_g00": "A_robocasa365_m04_B0",
+      "B1_g00": "A_robocasa365_m04_B1"
+    }
+  },
+  "robocasa365_all_m16": {
+    "phase": "A",
+    "grids": {
+      "B0_g00": "A_robocasa365_m16_B0",
+      "B1_g00": "A_robocasa365_m16_B1"
+    }
+  },
+  "robocasa365_all_m25": {
+    "phase": "A",
+    "grids": {
+      "B0_g00": "A_robocasa365_m25_B0",
+      "B1_g00": "A_robocasa365_m25_B1"
+    }
+  },
+  "robocasa365_all_m27": {
+    "phase": "A",
+    "grids": {
+      "B0_g00": "A_robocasa365_m27_B0",
+      "B1_g00": "A_robocasa365_m27_B1"
+    }
+  },
+  "robocasa365_all_m30": {
+    "phase": "A",
+    "grids": {
+      "B0_g00": "A_robocasa365_m30_B0",
+      "B1_g00": "A_robocasa365_m30_B1"
+    }
+  },
+  "robocasa365_all_m32": {
+    "phase": "A",
+    "grids": {
+      "B0_g00": "A_robocasa365_m32_B0",
+      "B1_g00": "A_robocasa365_m32_B1"
+    }
+  },
+  "robocoliseum_instruction_m01": {
+    "phase": "paired",
+    "grids": {
+      "B0_g00": "robocoliseum_instruction_m01_B0_g00",
+      "B1_g00": "robocoliseum_instruction_m01_B1_g00"
+    }
+  },
+  "robocoliseum_instruction_m04": {
+    "phase": "paired",
+    "grids": {
+      "B0_g00": "robocoliseum_instruction_m04_B0_g00",
+      "B1_g00": "robocoliseum_instruction_m04_B1_g00"
+    }
+  },
+  "robocoliseum_instruction_m05": {
+    "phase": "paired",
+    "grids": {
+      "B0_g00": "robocoliseum_instruction_m05_B0_g00",
+      "B1_g00": "robocoliseum_instruction_m05_B1_g00"
+    }
+  },
+  "robocoliseum_instruction_m10": {
+    "phase": "paired",
+    "grids": {
+      "B0_g00": "robocoliseum_instruction_m10_B0_g00",
+      "B1_g00": "robocoliseum_instruction_m10_B1_g00"
+    }
+  },
+  "robocoliseum_instruction_m16": {
+    "phase": "D",
+    "grids": {
+      "B0_g00": "D_robocoliseum_instruction_m16_B0",
+      "B1_g00": "D_robocoliseum_instruction_m16_B1"
+    }
+  },
+  "robocoliseum_instruction_m18": {
+    "phase": "D",
+    "grids": {
+      "B0_g00": "D_robocoliseum_instruction_m18_B0",
+      "B1_g00": "D_robocoliseum_instruction_m18_B1"
+    }
+  },
+  "robocoliseum_instruction_m28": {
+    "phase": "D",
+    "grids": {
+      "B0_g00": "D_robocoliseum_instruction_m28_B0",
+      "B1_g00": "D_robocoliseum_instruction_m28_B1"
+    }
+  },
+  "robocoliseum_manip_m01": {
+    "phase": "paired",
+    "grids": {
+      "B0_g00": "robocoliseum_manip_m01_B0_g00",
+      "B1_g00": "robocoliseum_manip_m01_B1_g00"
+    }
+  },
+  "robocoliseum_manip_m04": {
+    "phase": "D",
+    "grids": {
+      "B0_g00": "D_robocoliseum_manip_m04_B0",
+      "B1_g00": "D_robocoliseum_manip_m04_B1"
+    }
+  },
+  "robocoliseum_manip_m05": {
+    "phase": "paired",
+    "grids": {
+      "B0_g00": "robocoliseum_manip_m05_B0_g00",
+      "B1_g00": "robocoliseum_manip_m05_B1_g00"
+    }
+  },
+  "robocoliseum_manip_m10": {
+    "phase": "paired",
+    "grids": {
+      "B0_g00": "robocoliseum_manip_m10_B0_g00",
+      "B1_g00": "robocoliseum_manip_m10_B1_g00"
+    }
+  },
+  "robocoliseum_manip_m16": {
+    "phase": "D",
+    "grids": {
+      "B0_g00": "D_robocoliseum_manip_m16_B0",
+      "B1_g00": "D_robocoliseum_manip_m16_B1"
+    }
+  },
+  "robocoliseum_manip_m18": {
+    "phase": "D",
+    "grids": {
+      "B0_g00": "D_robocoliseum_manip_m18_B0",
+      "B1_g00": "D_robocoliseum_manip_m18_B1"
+    }
+  },
+  "robocoliseum_manip_m28": {
+    "phase": "D",
+    "grids": {
+      "B0_g00": "D_robocoliseum_manip_m28_B0",
+      "B1_g00": "D_robocoliseum_manip_m28_B1"
+    }
+  },
+  "robocoliseum_robust_m01": {
+    "phase": "reset",
+    "grids": {
+      "B0_g00": "robocoliseum_robust_m01_extra_cuda_reset_B0_g00",
+      "B1_g02": "robocoliseum_robust_m01_extra_cuda_reset_B1_g02",
+      "B0_g01": "robocoliseum_robust_m01_extra_cuda_reset_B0_g01",
+      "B1_g03": "robocoliseum_robust_m01_extra_cuda_reset_B1_g03",
+      "B0_g03": "robocoliseum_robust_m01_extra_cuda_reset_B0_g03",
+      "B1_g01": "robocoliseum_robust_m01_extra_cuda_reset_B1_g01",
+      "B0_g02": "robocoliseum_robust_m01_extra_cuda_reset_B0_g02",
+      "B1_g00": "robocoliseum_robust_m01_extra_cuda_reset_B1_g00",
+      "B0_g04": "robocoliseum_robust_m01_extra_cuda_reset_B0_g04",
+      "B0_g05": "robocoliseum_robust_m01_extra_cuda_reset_B0_g05",
+      "B1_g05": "robocoliseum_robust_m01_extra_cuda_reset_B1_g05",
+      "B1_g04": "robocoliseum_robust_m01_extra_cuda_reset_B1_g04"
+    }
+  },
+  "robocoliseum_robust_m04": {
+    "phase": "reset",
+    "grids": {
+      "B0_g03": "robocoliseum_robust_m04_extra_cuda_reset_B0_g03",
+      "B1_g01": "robocoliseum_robust_m04_extra_cuda_reset_B1_g01",
+      "B0_g02": "robocoliseum_robust_m04_extra_cuda_reset_B0_g02",
+      "B1_g00": "robocoliseum_robust_m04_extra_cuda_reset_B1_g00",
+      "B0_g00": "robocoliseum_robust_m04_extra_cuda_reset_B0_g00",
+      "B1_g02": "robocoliseum_robust_m04_extra_cuda_reset_B1_g02",
+      "B0_g01": "robocoliseum_robust_m04_extra_cuda_reset_B0_g01",
+      "B1_g03": "robocoliseum_robust_m04_extra_cuda_reset_B1_g03",
+      "B1_g05": "robocoliseum_robust_m04_extra_cuda_reset_B1_g05",
+      "B1_g04": "robocoliseum_robust_m04_extra_cuda_reset_B1_g04",
+      "B0_g04": "robocoliseum_robust_m04_extra_cuda_reset_B0_g04",
+      "B0_g05": "robocoliseum_robust_m04_extra_cuda_reset_B0_g05"
+    }
+  },
+  "robocoliseum_robust_m05": {
+    "phase": "reset",
+    "grids": {
+      "B1_g04": "robocoliseum_robust_m05_extra_cuda_reset_B1_g04",
+      "B1_g05": "robocoliseum_robust_m05_extra_cuda_reset_B1_g05",
+      "B0_g05": "robocoliseum_robust_m05_extra_cuda_reset_B0_g05",
+      "B0_g04": "robocoliseum_robust_m05_extra_cuda_reset_B0_g04",
+      "B0_g02": "robocoliseum_robust_m05_extra_cuda_reset_B0_g02",
+      "B1_g00": "robocoliseum_robust_m05_extra_cuda_reset_B1_g00",
+      "B0_g03": "robocoliseum_robust_m05_extra_cuda_reset_B0_g03",
+      "B1_g01": "robocoliseum_robust_m05_extra_cuda_reset_B1_g01",
+      "B0_g01": "robocoliseum_robust_m05_extra_cuda_reset_B0_g01",
+      "B1_g03": "robocoliseum_robust_m05_extra_cuda_reset_B1_g03",
+      "B0_g00": "robocoliseum_robust_m05_extra_cuda_reset_B0_g00",
+      "B1_g02": "robocoliseum_robust_m05_extra_cuda_reset_B1_g02"
+    }
+  },
+  "robocoliseum_robust_m10": {
+    "phase": "reset",
+    "grids": {
+      "B1_g05": "robocoliseum_robust_m10_extra_cuda_reset_B1_g05",
+      "B1_g04": "robocoliseum_robust_m10_extra_cuda_reset_B1_g04",
+      "B0_g04": "robocoliseum_robust_m10_extra_cuda_reset_B0_g04",
+      "B0_g05": "robocoliseum_robust_m10_extra_cuda_reset_B0_g05",
+      "B0_g03": "robocoliseum_robust_m10_extra_cuda_reset_B0_g03",
+      "B1_g01": "robocoliseum_robust_m10_extra_cuda_reset_B1_g01",
+      "B0_g02": "robocoliseum_robust_m10_extra_cuda_reset_B0_g02",
+      "B1_g00": "robocoliseum_robust_m10_extra_cuda_reset_B1_g00",
+      "B0_g00": "robocoliseum_robust_m10_extra_cuda_reset_B0_g00",
+      "B1_g02": "robocoliseum_robust_m10_extra_cuda_reset_B1_g02",
+      "B0_g01": "robocoliseum_robust_m10_extra_cuda_reset_B0_g01",
+      "B1_g03": "robocoliseum_robust_m10_extra_cuda_reset_B1_g03"
+    }
+  },
+  "robocoliseum_robust_m16": {
+    "phase": "v15_robocoliseum_robust",
+    "grids": {
+      "B0_g00": "v15_robocoliseum_robust_m16_B0_g00",
+      "B0_g01": "v15_robocoliseum_robust_m16_B0_g01",
+      "B0_g02": "v15_robocoliseum_robust_m16_B0_g02",
+      "B0_g03": "v15_robocoliseum_robust_m16_B0_g03",
+      "B0_g04": "v15_robocoliseum_robust_m16_B0_g04",
+      "B0_g05": "v15_robocoliseum_robust_m16_B0_g05",
+      "B1_g00": "v15_robocoliseum_robust_m16_B1_g00",
+      "B1_g01": "v15_robocoliseum_robust_m16_B1_g01",
+      "B1_g02": "v15_robocoliseum_robust_m16_B1_g02",
+      "B1_g03": "v15_robocoliseum_robust_m16_B1_g03",
+      "B1_g04": "v15_robocoliseum_robust_m16_B1_g04",
+      "B1_g05": "v15_robocoliseum_robust_m16_B1_g05"
+    }
+  },
+  "robocoliseum_robust_m18": {
+    "phase": "v15_robocoliseum_robust",
+    "grids": {
+      "B0_g00": "v15_robocoliseum_robust_m18_B0_g00",
+      "B0_g01": "v15_robocoliseum_robust_m18_B0_g01",
+      "B0_g02": "v15_robocoliseum_robust_m18_B0_g02",
+      "B0_g03": "v15_robocoliseum_robust_m18_B0_g03",
+      "B0_g04": "v15_robocoliseum_robust_m18_B0_g04",
+      "B0_g05": "v15_robocoliseum_robust_m18_B0_g05",
+      "B1_g00": "v15_robocoliseum_robust_m18_B1_g00",
+      "B1_g01": "v15_robocoliseum_robust_m18_B1_g01",
+      "B1_g02": "v15_robocoliseum_robust_m18_B1_g02",
+      "B1_g03": "v15_robocoliseum_robust_m18_B1_g03",
+      "B1_g04": "v15_robocoliseum_robust_m18_B1_g04",
+      "B1_g05": "v15_robocoliseum_robust_m18_B1_g05"
+    }
+  },
+  "robocoliseum_robust_m28": {
+    "phase": "reset",
+    "grids": {
+      "B1_g05": "robocoliseum_robust_m28_extra_cuda_reset_B1_g05",
+      "B1_g04": "robocoliseum_robust_m28_extra_cuda_reset_B1_g04",
+      "B0_g04": "robocoliseum_robust_m28_extra_cuda_reset_B0_g04",
+      "B0_g05": "robocoliseum_robust_m28_extra_cuda_reset_B0_g05",
+      "B0_g03": "robocoliseum_robust_m28_extra_cuda_reset_B0_g03",
+      "B1_g01": "robocoliseum_robust_m28_extra_cuda_reset_B1_g01",
+      "B0_g02": "robocoliseum_robust_m28_extra_cuda_reset_B0_g02",
+      "B1_g00": "robocoliseum_robust_m28_extra_cuda_reset_B1_g00",
+      "B0_g00": "robocoliseum_robust_m28_extra_cuda_reset_B0_g00",
+      "B1_g02": "robocoliseum_robust_m28_extra_cuda_reset_B1_g02",
+      "B0_g01": "robocoliseum_robust_m28_extra_cuda_reset_B0_g01",
+      "B1_g03": "robocoliseum_robust_m28_extra_cuda_reset_B1_g03"
+    }
+  },
+  "robocoliseum_robust_m31": {
+    "phase": "v15_robocoliseum_robust",
+    "grids": {
+      "B0_g00": "v15_robocoliseum_robust_m31_B0_g00",
+      "B0_g01": "v15_robocoliseum_robust_m31_B0_g01",
+      "B0_g02": "v15_robocoliseum_robust_m31_B0_g02",
+      "B0_g03": "v15_robocoliseum_robust_m31_B0_g03",
+      "B0_g04": "v15_robocoliseum_robust_m31_B0_g04",
+      "B0_g05": "v15_robocoliseum_robust_m31_B0_g05",
+      "B1_g00": "v15_robocoliseum_robust_m31_B1_g00",
+      "B1_g01": "v15_robocoliseum_robust_m31_B1_g01",
+      "B1_g02": "v15_robocoliseum_robust_m31_B1_g02",
+      "B1_g03": "v15_robocoliseum_robust_m31_B1_g03",
+      "B1_g04": "v15_robocoliseum_robust_m31_B1_g04",
+      "B1_g05": "v15_robocoliseum_robust_m31_B1_g05"
+    }
+  },
+  "robocoliseum_spatial_m01": {
+    "phase": "paired",
+    "grids": {
+      "B0_g00": "robocoliseum_spatial_m01_B0_g00",
+      "B1_g00": "robocoliseum_spatial_m01_B1_g00"
+    }
+  },
+  "robocoliseum_spatial_m04": {
+    "phase": "paired",
+    "grids": {
+      "B0_g00": "robocoliseum_spatial_m04_B0_g00",
+      "B1_g00": "robocoliseum_spatial_m04_B1_g00"
+    }
+  },
+  "robocoliseum_spatial_m05": {
+    "phase": "paired",
+    "grids": {
+      "B0_g00": "robocoliseum_spatial_m05_B0_g00",
+      "B1_g00": "robocoliseum_spatial_m05_B1_g00"
+    }
+  },
+  "robocoliseum_spatial_m10": {
+    "phase": "paired",
+    "grids": {
+      "B0_g00": "robocoliseum_spatial_m10_B0_g00",
+      "B1_g00": "robocoliseum_spatial_m10_B1_g00"
+    }
+  },
+  "robocoliseum_spatial_m16": {
+    "phase": "D",
+    "grids": {
+      "B0_g00": "D_robocoliseum_spatial_m16_B0",
+      "B1_g00": "D_robocoliseum_spatial_m16_B1"
+    }
+  },
+  "robocoliseum_spatial_m18": {
+    "phase": "D",
+    "grids": {
+      "B0_g00": "D_robocoliseum_spatial_m18_B0",
+      "B1_g00": "D_robocoliseum_spatial_m18_B1"
+    }
+  },
+  "robocoliseum_spatial_m28": {
+    "phase": "D",
+    "grids": {
+      "B0_g00": "D_robocoliseum_spatial_m28_B0",
+      "B1_g00": "D_robocoliseum_spatial_m28_B1"
+    }
+  },
+  "robodojo_all_m01": {
+    "phase": "paired",
+    "grids": {
+      "B0_g00": "robodojo_m01_B0_g00",
+      "B0_g01": "robodojo_m01_B0_g01",
+      "B0_g02": "robodojo_m01_B0_g02",
+      "B1_g00": "robodojo_m01_B1_g00",
+      "B1_g01": "robodojo_m01_B1_g01",
+      "B1_g02": "robodojo_m01_B1_g02"
+    }
+  },
+  "robodojo_all_m03": {
+    "phase": "paired",
+    "grids": {
+      "B0_g00": "robodojo_m03_B0_g00",
+      "B0_g01": "robodojo_m03_B0_g01",
+      "B0_g02": "robodojo_m03_B0_g02",
+      "B1_g00": "robodojo_m03_B1_g00",
+      "B1_g01": "robodojo_m03_B1_g01",
+      "B1_g02": "robodojo_m03_B1_g02"
+    }
+  },
+  "robodojo_all_m04": {
+    "phase": "paired",
+    "grids": {
+      "B0_g00": "robodojo_m04_B0_g00",
+      "B0_g01": "robodojo_m04_B0_g01",
+      "B0_g02": "robodojo_m04_B0_g02",
+      "B1_g00": "robodojo_m04_B1_g00",
+      "B1_g01": "robodojo_m04_B1_g01",
+      "B1_g02": "robodojo_m04_B1_g02"
+    }
+  },
+  "robodojo_all_m05": {
+    "phase": "paired",
+    "grids": {
+      "B0_g00": "robodojo_m05_B0_g00",
+      "B0_g01": "robodojo_m05_B0_g01",
+      "B0_g02": "robodojo_m05_B0_g02",
+      "B1_g00": "robodojo_m05_B1_g00",
+      "B1_g01": "robodojo_m05_B1_g01",
+      "B1_g02": "robodojo_m05_B1_g02"
+    }
+  },
+  "robodojo_all_m06": {
+    "phase": "v15_readoutfix_robodojo_all",
+    "grids": {
+      "B0_g00": "v15_robodojo_all_m06_B0_g00_readout_fix1",
+      "B0_g01": "v15_robodojo_all_m06_B0_g01_readout_fix1",
+      "B0_g02": "v15_robodojo_all_m06_B0_g02_readout_fix1",
+      "B1_g00": "v15_robodojo_all_m06_B1_g00_readout_fix1",
+      "B1_g01": "v15_robodojo_all_m06_B1_g01_readout_fix1",
+      "B1_g02": "v15_robodojo_all_m06_B1_g02_readout_fix1"
+    }
+  },
+  "robodojo_all_m08": {
+    "phase": "paired",
+    "grids": {
+      "B0_g00": "robodojo_m08_B0_g00",
+      "B0_g01": "robodojo_m08_B0_g01",
+      "B0_g02": "robodojo_m08_B0_g02",
+      "B1_g00": "robodojo_m08_B1_g00",
+      "B1_g01": "robodojo_m08_B1_g01",
+      "B1_g02": "robodojo_m08_B1_g02"
+    }
+  },
+  "robodojo_all_m09": {
+    "phase": "v15_robodojo_all",
+    "grids": {
+      "B0_g00": "v15_robodojo_all_m09_B0_g00",
+      "B0_g01": "v15_robodojo_all_m09_B0_g01",
+      "B0_g02": "v15_robodojo_all_m09_B0_g02",
+      "B1_g00": "v15_robodojo_all_m09_B1_g00",
+      "B1_g01": "v15_robodojo_all_m09_B1_g01",
+      "B1_g02": "v15_robodojo_all_m09_B1_g02"
+    }
+  },
+  "robodojo_all_m10": {
+    "phase": "paired",
+    "grids": {
+      "B0_g00": "robodojo_m10_B0_g00",
+      "B0_g01": "robodojo_m10_B0_g01",
+      "B0_g02": "robodojo_m10_B0_g02",
+      "B1_g00": "robodojo_m10_B1_g00",
+      "B1_g01": "robodojo_m10_B1_g01",
+      "B1_g02": "robodojo_m10_B1_g02"
+    }
+  },
+  "robodojo_all_m11": {
+    "phase": "paired",
+    "grids": {
+      "B0_g00": "robodojo_m11_B0_g00",
+      "B0_g01": "robodojo_m11_B0_g01",
+      "B0_g02": "robodojo_m11_B0_g02",
+      "B1_g00": "robodojo_m11_B1_g00",
+      "B1_g01": "robodojo_m11_B1_g01",
+      "B1_g02": "robodojo_m11_B1_g02"
+    }
+  },
+  "robodojo_all_m12": {
+    "phase": "paired",
+    "grids": {
+      "B0_g00": "robodojo_m12_B0_g00",
+      "B0_g01": "robodojo_m12_B0_g01",
+      "B0_g02": "robodojo_m12_B0_g02",
+      "B1_g00": "robodojo_m12_B1_g00",
+      "B1_g01": "robodojo_m12_B1_g01",
+      "B1_g02": "robodojo_m12_B1_g02"
+    }
+  },
+  "robodojo_all_m13": {
+    "phase": "v15_robodojo_all",
+    "grids": {
+      "B0_g00": "v15_robodojo_all_m13_B0_g00",
+      "B0_g01": "v15_robodojo_all_m13_B0_g01",
+      "B0_g02": "v15_robodojo_all_m13_B0_g02",
+      "B1_g00": "v15_robodojo_all_m13_B1_g00",
+      "B1_g01": "v15_robodojo_all_m13_B1_g01",
+      "B1_g02": "v15_robodojo_all_m13_B1_g02"
+    }
+  },
+  "robodojo_all_m14": {
+    "phase": "v15_readoutfix_robodojo_all",
+    "grids": {
+      "B0_g00": "v15_robodojo_all_m14_B0_g00_readout_fix1",
+      "B0_g01": "v15_robodojo_all_m14_B0_g01_readout_fix1",
+      "B0_g02": "v15_robodojo_all_m14_B0_g02_readout_fix1",
+      "B1_g00": "v15_robodojo_all_m14_B1_g00_readout_fix1",
+      "B1_g01": "v15_robodojo_all_m14_B1_g01_readout_fix1",
+      "B1_g02": "v15_robodojo_all_m14_B1_g02_readout_fix1"
+    }
+  },
+  "robodojo_all_m15": {
+    "phase": "v15_readoutfix_robodojo_all",
+    "grids": {
+      "B0_g00": "v15_robodojo_all_m15_B0_g00_readout_fix1",
+      "B0_g01": "v15_robodojo_all_m15_B0_g01_readout_fix1",
+      "B0_g02": "v15_robodojo_all_m15_B0_g02_readout_fix1",
+      "B1_g00": "v15_robodojo_all_m15_B1_g00_readout_fix1",
+      "B1_g01": "v15_robodojo_all_m15_B1_g01_readout_fix1",
+      "B1_g02": "v15_robodojo_all_m15_B1_g02_readout_fix1"
+    }
+  },
+  "robodojo_all_m16": {
+    "phase": "v15_robodojo_all",
+    "grids": {
+      "B0_g00": "v15_robodojo_all_m16_B0_g00",
+      "B0_g01": "v15_robodojo_all_m16_B0_g01",
+      "B0_g02": "v15_robodojo_all_m16_B0_g02",
+      "B1_g00": "v15_robodojo_all_m16_B1_g00",
+      "B1_g01": "v15_robodojo_all_m16_B1_g01",
+      "B1_g02": "v15_robodojo_all_m16_B1_g02"
+    }
+  },
+  "robodojo_all_m17": {
+    "phase": "v15_robodojo_all",
+    "grids": {
+      "B0_g00": "v15_robodojo_all_m17_B0_g00",
+      "B0_g01": "v15_robodojo_all_m17_B0_g01",
+      "B0_g02": "v15_robodojo_all_m17_B0_g02",
+      "B1_g00": "v15_robodojo_all_m17_B1_g00",
+      "B1_g01": "v15_robodojo_all_m17_B1_g01",
+      "B1_g02": "v15_robodojo_all_m17_B1_g02"
+    }
+  },
+  "robodojo_all_m19": {
+    "phase": "v15_robodojo_all",
+    "grids": {
+      "B0_g00": "v15_robodojo_all_m19_B0_g00",
+      "B0_g01": "v15_robodojo_all_m19_B0_g01",
+      "B0_g02": "v15_robodojo_all_m19_B0_g02",
+      "B1_g00": "v15_robodojo_all_m19_B1_g00",
+      "B1_g01": "v15_robodojo_all_m19_B1_g01",
+      "B1_g02": "v15_robodojo_all_m19_B1_g02"
+    }
+  },
+  "robodojo_all_m22": {
+    "phase": "v15_robodojo_all",
+    "grids": {
+      "B0_g00": "v15_robodojo_all_m22_B0_g00",
+      "B0_g01": "v15_robodojo_all_m22_B0_g01",
+      "B0_g02": "v15_robodojo_all_m22_B0_g02",
+      "B1_g00": "v15_robodojo_all_m22_B1_g00",
+      "B1_g01": "v15_robodojo_all_m22_B1_g01",
+      "B1_g02": "v15_robodojo_all_m22_B1_g02"
+    }
+  },
+  "robodojo_all_m24": {
+    "phase": "v15_robodojo_all",
+    "grids": {
+      "B0_g00": "v15_robodojo_all_m24_B0_g00",
+      "B0_g01": "v15_robodojo_all_m24_B0_g01",
+      "B0_g02": "v15_robodojo_all_m24_B0_g02",
+      "B1_g00": "v15_robodojo_all_m24_B1_g00",
+      "B1_g01": "v15_robodojo_all_m24_B1_g01",
+      "B1_g02": "v15_robodojo_all_m24_B1_g02"
+    }
+  },
+  "robodojo_all_m34": {
+    "phase": "paired",
+    "grids": {
+      "B0_g00": "robodojo_m34_B0_g00",
+      "B0_g01": "robodojo_m34_B0_g01",
+      "B0_g02": "robodojo_m34_B0_g02",
+      "B1_g00": "robodojo_m34_B1_g00",
+      "B1_g01": "robodojo_m34_B1_g01",
+      "B1_g02": "robodojo_m34_B1_g02"
+    }
+  },
+  "robodojo_all_m47": {
+    "phase": "v15_robodojo_all",
+    "grids": {
+      "B0_g00": "v15_robodojo_all_m47_B0_g00",
+      "B0_g01": "v15_robodojo_all_m47_B0_g01",
+      "B0_g02": "v15_robodojo_all_m47_B0_g02",
+      "B1_g00": "v15_robodojo_all_m47_B1_g00",
+      "B1_g01": "v15_robodojo_all_m47_B1_g01",
+      "B1_g02": "v15_robodojo_all_m47_B1_g02"
+    }
+  },
+  "robodojo_all_m50": {
+    "phase": "v15_readoutfix_robodojo_all",
+    "grids": {
+      "B0_g00": "v15_robodojo_all_m50_B0_g00_readout_fix1",
+      "B0_g01": "v15_robodojo_all_m50_B0_g01_readout_fix1",
+      "B0_g02": "v15_robodojo_all_m50_B0_g02_readout_fix1",
+      "B1_g00": "v15_robodojo_all_m50_B1_g00_readout_fix1",
+      "B1_g01": "v15_robodojo_all_m50_B1_g01_readout_fix1",
+      "B1_g02": "v15_robodojo_all_m50_B1_g02_readout_fix1"
+    }
+  },
+  "robodojo_all_m56": {
+    "phase": "v15_robodojo_all",
+    "grids": {
+      "B0_g00": "v15_robodojo_all_m56_B0_g00",
+      "B0_g01": "v15_robodojo_all_m56_B0_g01",
+      "B0_g02": "v15_robodojo_all_m56_B0_g02",
+      "B1_g00": "v15_robodojo_all_m56_B1_g00",
+      "B1_g01": "v15_robodojo_all_m56_B1_g01",
+      "B1_g02": "v15_robodojo_all_m56_B1_g02"
+    }
+  },
+  "robotwin_all_m01": {
+    "phase": "v15_robotwin_all",
+    "grids": {
+      "B0_g00": "v15_robotwin_all_m01_B0_g00",
+      "B0_g01": "v15_robotwin_all_m01_B0_g01",
+      "B0_g02": "v15_robotwin_all_m01_B0_g02",
+      "B0_g03": "v15_robotwin_all_m01_B0_g03",
+      "B1_g00": "v15_robotwin_all_m01_B1_g00",
+      "B1_g01": "v15_robotwin_all_m01_B1_g01",
+      "B1_g02": "v15_robotwin_all_m01_B1_g02",
+      "B1_g03": "v15_robotwin_all_m01_B1_g03"
+    }
+  },
+  "robotwin_all_m02": {
+    "phase": "paired",
+    "grids": {
+      "B0_g00": "robotwin_m02_B0_g00",
+      "B0_g01": "robotwin_m02_B0_g01",
+      "B0_g02": "robotwin_m02_B0_g02",
+      "B0_g03": "robotwin_m02_B0_g03",
+      "B1_g00": "robotwin_m02_B1_g00",
+      "B1_g01": "robotwin_m02_B1_g01",
+      "B1_g02": "robotwin_m02_B1_g02",
+      "B1_g03": "robotwin_m02_B1_g03"
+    }
+  },
+  "robotwin_all_m04": {
+    "phase": "v15_robotwin_all",
+    "grids": {
+      "B0_g00": "v15_robotwin_all_m04_B0_g00",
+      "B0_g01": "v15_robotwin_all_m04_B0_g01",
+      "B0_g02": "v15_robotwin_all_m04_B0_g02",
+      "B0_g03": "v15_robotwin_all_m04_B0_g03",
+      "B1_g00": "v15_robotwin_all_m04_B1_g00",
+      "B1_g01": "v15_robotwin_all_m04_B1_g01",
+      "B1_g02": "v15_robotwin_all_m04_B1_g02",
+      "B1_g03": "v15_robotwin_all_m04_B1_g03"
+    }
+  },
+  "robotwin_all_m08": {
+    "phase": "v15_robotwin_all",
+    "grids": {
+      "B0_g00": "v15_robotwin_all_m08_B0_g00",
+      "B0_g01": "v15_robotwin_all_m08_B0_g01",
+      "B0_g02": "v15_robotwin_all_m08_B0_g02",
+      "B0_g03": "v15_robotwin_all_m08_B0_g03",
+      "B1_g00": "v15_robotwin_all_m08_B1_g00",
+      "B1_g01": "v15_robotwin_all_m08_B1_g01",
+      "B1_g02": "v15_robotwin_all_m08_B1_g02",
+      "B1_g03": "v15_robotwin_all_m08_B1_g03"
+    }
+  },
+  "robotwin_all_m10": {
+    "phase": "v15_robotwin_all",
+    "grids": {
+      "B0_g00": "v15_robotwin_all_m10_B0_g00",
+      "B0_g01": "v15_robotwin_all_m10_B0_g01",
+      "B0_g02": "v15_robotwin_all_m10_B0_g02",
+      "B0_g03": "v15_robotwin_all_m10_B0_g03",
+      "B1_g00": "v15_robotwin_all_m10_B1_g00",
+      "B1_g01": "v15_robotwin_all_m10_B1_g01",
+      "B1_g02": "v15_robotwin_all_m10_B1_g02",
+      "B1_g03": "v15_robotwin_all_m10_B1_g03"
+    }
+  },
+  "robotwin_all_m18": {
+    "phase": "v15_robotwin_all",
+    "grids": {
+      "B0_g00": "v15_robotwin_all_m18_B0_g00",
+      "B0_g01": "v15_robotwin_all_m18_B0_g01",
+      "B0_g02": "v15_robotwin_all_m18_B0_g02",
+      "B0_g03": "v15_robotwin_all_m18_B0_g03",
+      "B1_g00": "v15_robotwin_all_m18_B1_g00",
+      "B1_g01": "v15_robotwin_all_m18_B1_g01",
+      "B1_g02": "v15_robotwin_all_m18_B1_g02",
+      "B1_g03": "v15_robotwin_all_m18_B1_g03"
+    }
+  },
+  "robotwin_all_m21": {
+    "phase": "paired",
+    "grids": {
+      "B0_g00": "robotwin_m21_B0_g00",
+      "B0_g01": "robotwin_m21_B0_g01",
+      "B0_g02": "robotwin_m21_B0_g02",
+      "B0_g03": "robotwin_m21_B0_g03",
+      "B1_g00": "robotwin_m21_B1_g00",
+      "B1_g01": "robotwin_m21_B1_g01",
+      "B1_g02": "robotwin_m21_B1_g02",
+      "B1_g03": "robotwin_m21_B1_g03"
+    }
+  },
+  "robotwin_all_m22": {
+    "phase": "v15_robotwin_all",
+    "grids": {
+      "B0_g00": "v15_robotwin_all_m22_B0_g00",
+      "B0_g01": "v15_robotwin_all_m22_B0_g01",
+      "B0_g02": "v15_robotwin_all_m22_B0_g02",
+      "B0_g03": "v15_robotwin_all_m22_B0_g03",
+      "B1_g00": "v15_robotwin_all_m22_B1_g00",
+      "B1_g01": "v15_robotwin_all_m22_B1_g01",
+      "B1_g02": "v15_robotwin_all_m22_B1_g02",
+      "B1_g03": "v15_robotwin_all_m22_B1_g03"
+    }
+  },
+  "robotwin_all_m28": {
+    "phase": "paired",
+    "grids": {
+      "B0_g00": "robotwin_m28_B0_g00",
+      "B0_g01": "robotwin_m28_B0_g01",
+      "B0_g02": "robotwin_m28_B0_g02",
+      "B0_g03": "robotwin_m28_B0_g03",
+      "B1_g00": "robotwin_m28_B1_g00",
+      "B1_g01": "robotwin_m28_B1_g01",
+      "B1_g02": "robotwin_m28_B1_g02",
+      "B1_g03": "robotwin_m28_B1_g03"
+    }
+  },
+  "robotwin_all_m31": {
+    "phase": "paired",
+    "grids": {
+      "B0_g00": "robotwin_m31_B0_g00",
+      "B0_g01": "robotwin_m31_B0_g01",
+      "B0_g02": "robotwin_m31_B0_g02",
+      "B0_g03": "robotwin_m31_B0_g03",
+      "B1_g00": "robotwin_m31_B1_g00",
+      "B1_g01": "robotwin_m31_B1_g01",
+      "B1_g02": "robotwin_m31_B1_g02",
+      "B1_g03": "robotwin_m31_B1_g03"
+    }
+  },
+  "robotwin_all_m34": {
+    "phase": "paired",
+    "grids": {
+      "B0_g00": "robotwin_m34_B0_g00",
+      "B0_g01": "robotwin_m34_B0_g01",
+      "B0_g02": "robotwin_m34_B0_g02",
+      "B0_g03": "robotwin_m34_B0_g03",
+      "B1_g00": "robotwin_m34_B1_g00",
+      "B1_g01": "robotwin_m34_B1_g01",
+      "B1_g02": "robotwin_m34_B1_g02",
+      "B1_g03": "robotwin_m34_B1_g03"
+    }
+  }
+}

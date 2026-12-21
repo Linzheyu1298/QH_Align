@@ -1,0 +1,196 @@
+{
+  "description": "Simulation inputs. Use observations.json for episode, frame, and source selection.",
+  "benchmarks": {
+    "robodojo": {
+      "display_name": "RoboDojo (Simulated Dual-Arm ARX X5)",
+      "embodiment": "arx_x5_sim",
+      "upstream_repo": "RoboDojo-Benchmark/RoboDojo",
+      "mirror_url": "https://hf-mirror.com/datasets/RoboDojo-Benchmark/RoboDojo",
+      "revision": "269457a3b42d8d0ae69898a601f2c1487c2f826e",
+      "active_candidate_count": 22,
+      "archived_candidate_count": 20,
+      "strict_tasks": 34,
+      "archived_tasks": 42,
+      "categories": [
+        "Generalization",
+        "Precision",
+        "Long-Horizon",
+        "Memory"
+      ],
+      "action_dim": 14,
+      "camera_views": [
+        "cam_head",
+        "cam_left_wrist",
+        "cam_right_wrist"
+      ],
+      "local_dir_template": "${QH_ALIGN_DATASETS_ROOT}/robodojo",
+      "data_file": "robodojo_task_matrix.json",
+      "latin_file": "frozen_latin_permutations.json",
+      "panel_design_file": "observation_panel_design.json"
+    },
+    "robotwin": {
+      "display_name": "RoboTwin 2.0",
+      "embodiment": "aloha_agilex_sim",
+      "upstream_repos": [
+        {
+          "repo_id": "TianxingChen/RoboTwin2.0",
+          "revision": "3dc3b798668feb99ac61cc9086d84cbcc3d79186"
+        },
+        {
+          "repo_id": "RoboTwin-Platform/RoboTwin2.0-Clean",
+          "revision": "ea8b21121ebb3cd201ff5b3fe361944ac94eda3f"
+        }
+      ],
+      "leaderboard_url": "https://robotwin-platform.github.io/data/robotwin_leaderboard.json",
+      "active_candidate_count": 11,
+      "budget_pool_candidate_count": 6,
+      "tasks": 50,
+      "conditions": [
+        "clean",
+        "randomized"
+      ],
+      "action_dim": 14,
+      "camera_views": [
+        "head_camera",
+        "left_camera",
+        "right_camera"
+      ],
+      "local_dir_template": "${QH_ALIGN_DATASETS_ROOT}/robotwin",
+      "data_file": "robotwin_task_matrix.json",
+      "latin_file": "frozen_latin_permutations.json",
+      "panel_design_file": "observation_panel_design.json"
+    },
+    "robocasa365": {
+      "display_name": "RoboCasa365",
+      "embodiment": "panda_omron_mobile_sim",
+      "upstream_repos": [
+        {
+          "repo_id": "robocasa/robocasa365_checkpoints",
+          "revision": "c484448aba1a9b60a04c9b0ca117241518ea69f3"
+        },
+        {
+          "repo_id": "robocasa/robocasa365_benchmark",
+          "revision": "5a6beda9ff99da30b4e1b59320f6a32971d7c397"
+        },
+        {
+          "repo_id": "nvidia/PhysicalAI-Robotics-Manipulation-Kitchen-Demos",
+          "revision": "main"
+        }
+      ],
+      "active_candidate_count": 7,
+      "tasks": 50,
+      "action_dim": 12,
+      "camera_views": [
+        "agentview_left",
+        "agentview_right",
+        "eye_in_hand"
+      ],
+      "local_dir_template": "${QH_ALIGN_DATASETS_ROOT}/robocasa365",
+      "data_file": "robocasa365_scores.json",
+      "latin_file": "frozen_latin_permutations.json",
+      "panel_design_file": "observation_panel_design.json",
+      "capture_repositories": {
+        "jellyho/robocasa365-PickPlaceCounterToCabinet": "417db1a736a80a9ce7ebcd430333e4ae161af642",
+        "jellyho/robocasa365-WeighIngredients": "4a2c4af75b29b4c7f7325c2d439a2f96c7f1e182",
+        "jellyho/robocasa365-ArrangeTea": "a4ca40e7ba579dac67c3e1948ead062863a28e47",
+        "jellyho/robocasa365-SearingMeat": "f527982d06a433ad0524273fed7f1c4337f86388",
+        "jellyho/robocasa365-CoffeeSetupMug": "14641ffc9e8acc04dce9e4bdd82c7cad7d794fc4",
+        "jellyho/robocasa365-RecycleBottlesByType": "c8fe02132ee991f9af2ece8602fe48d33743c52a",
+        "jellyho/robocasa365-PortionHotDogs": "dc55a19c10435e1cf25dcdeade6eaeea5ad722e4",
+        "jellyho/robocasa365-ScrubCuttingBoard": "f8c8ce164b1b163ff55edcdc015dbda2646c5a0b",
+        "jellyho/robocasa365-LoadDishwasher": "9588d0eb16ce3c6ad63071e75b7b5ca9ff968214",
+        "jellyho/robocasa365-PreSoakPan": "69a09db90f7482a4fb5cc4ea621652bc7a5a8025",
+        "jellyho/robocasa365-WashLettuce": "1564b51ab1e185883944b3d2da5d81f0694b7cdf",
+        "jellyho/robocasa365-TurnOnSinkFaucet": "14cc905b5bd8ecaf776676abd210dac34e91c93f",
+        "jellyho/robocasa365-SetUpCuttingStation": "f7dee4fec86a560dfca0e23c14325aa69045c54d",
+        "jellyho/robocasa365-TurnOnElectricKettle": "8efe95cd3ae5bafc720b2299b16fe4c8d737ed6b",
+        "jellyho/robocasa365-CloseBlenderLid": "0b0c5757d28f452548a9e7462c0bfb731ab6e2c9",
+        "jellyho/robocasa365-CategorizeCondiments": "f6c8c23e74eecb92406d762a1aa16a19062ae0a2"
+      }
+    },
+    "robocoliseum": {
+      "display_name": "RoboColiseum (GenieSim 3.0)",
+      "embodiment": "agibot_g2_sim",
+      "upstream_repos": [
+        {
+          "repo_id": "agibot-world/GenieSim3.0-Benchmark",
+          "revision": "0369966c70a7fd98dbc3ad767224365e1469691d"
+        },
+        {
+          "repo_id": "agibot-world/RoboColiseum-Eval",
+          "revision": "2d162c170a46333f14f489f74dc334775a573c43"
+        }
+      ],
+      "boards": {
+        "instruction": {
+          "candidate_count": 7,
+          "scored_channels": 16
+        },
+        "manip": {
+          "candidate_count": 7,
+          "scored_channels": 17
+        },
+        "spatial": {
+          "candidate_count": 7,
+          "scored_channels": 16
+        },
+        "robust": {
+          "candidate_count": 8,
+          "scored_channels": 16
+        }
+      },
+      "local_dir_template": "${QH_ALIGN_DATASETS_ROOT}/robocoliseum",
+      "data_file": "robocoliseum_scores.json",
+      "latin_file": "frozen_latin_permutations.json",
+      "panel_design_file": "observation_panel_design.json",
+      "demonstration_archives": {
+        "manip": [
+          {
+            "name": "manipulation.tar.part00",
+            "revision": "2f8b0bcd0f6a01ebe2333d573e4ffac1dec2d1ae",
+            "source_url": "https://modelscope.cn/api/v1/datasets/agibot_world/GenieSim3.0-Dataset/repo?Revision=2f8b0bcd0f6a01ebe2333d573e4ffac1dec2d1ae&FilePath=task_suite%2Fmanipulation%2Fmanipulation.tar.part00&Source=SDK"
+          },
+          {
+            "name": "manipulation.tar.part01",
+            "revision": "d92f6a3f6faddec6a07feb084b763834b7799650",
+            "source_url": "https://modelscope.cn/api/v1/datasets/agibot_world/GenieSim3.0-Dataset/repo?Revision=d92f6a3f6faddec6a07feb084b763834b7799650&FilePath=task_suite%2Fmanipulation%2Fmanipulation.tar.part01&Source=SDK"
+          },
+          {
+            "name": "manipulation.tar.part02",
+            "revision": "005707ec78a4c29e8ccdb0eeec5df5881abb0d46",
+            "source_url": "https://modelscope.cn/api/v1/datasets/agibot_world/GenieSim3.0-Dataset/repo?Revision=005707ec78a4c29e8ccdb0eeec5df5881abb0d46&FilePath=task_suite%2Fmanipulation%2Fmanipulation.tar.part02&Source=SDK"
+          },
+          {
+            "name": "manipulation.tar.part03",
+            "revision": "7c79bd3295c970f77d538d274d220e606f641b09",
+            "source_url": "https://modelscope.cn/api/v1/datasets/agibot_world/GenieSim3.0-Dataset/repo?Revision=7c79bd3295c970f77d538d274d220e606f641b09&FilePath=task_suite%2Fmanipulation%2Fmanipulation.tar.part03&Source=SDK"
+          }
+        ],
+        "spatial": [
+          {
+            "name": "spatial.tar.part00",
+            "revision": "8faa08641368170c2a505ee99a3ca2326747ecf0",
+            "source_url": "https://modelscope.cn/api/v1/datasets/agibot_world/GenieSim3.0-Dataset/repo?Revision=8faa08641368170c2a505ee99a3ca2326747ecf0&FilePath=task_suite%2Fspatial%2Fspatial.tar.part00&Source=SDK"
+          },
+          {
+            "name": "spatial.tar.part01",
+            "revision": "b088866c660147852150e50026ef918b7d9b0b8b",
+            "source_url": "https://modelscope.cn/api/v1/datasets/agibot_world/GenieSim3.0-Dataset/repo?Revision=b088866c660147852150e50026ef918b7d9b0b8b&FilePath=task_suite%2Fspatial%2Fspatial.tar.part01&Source=SDK"
+          },
+          {
+            "name": "spatial.tar.part02",
+            "revision": "0084f6f07a43886d5681eb67cbc8897ce2f74e80",
+            "source_url": "https://modelscope.cn/api/v1/datasets/agibot_world/GenieSim3.0-Dataset/repo?Revision=0084f6f07a43886d5681eb67cbc8897ce2f74e80&FilePath=task_suite%2Fspatial%2Fspatial.tar.part02&Source=SDK"
+          }
+        ],
+        "instruction": [
+          {
+            "source_url": "https://modelscope.cn/api/v1/datasets/agibot_world/GenieSim3.0-Dataset/repo?Revision=19cd541f2b79f81446ca19b9f677160eaed3a518&FilePath=task_suite%2Finstruction_and_robust%2Finstruction_and_robust.tar&Source=SDK"
+          }
+        ]
+      },
+      "capture_source": "agibot_world/GenieSim3.0-Dataset",
+      "capture_archives": "coliseum_ranges.json"
+    }
+  }
+}

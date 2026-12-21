@@ -1,0 +1,10 @@
+# Offline replay and plotting environment (Python 3.12, PyTorch CUDA FP64)
+# Install PyTorch CUDA wheels first via --extra-index-url https://download.pytorch.org/whl/cu118
+--extra-index-url https://download.pytorch.org/whl/cu118
+torch==2.7.1+cu118
+matplotlib==3.11.2
+safetensors==0.8.0
+h5py==3.16.0
+pyyaml==6.0.3
+requests==2.34.2
+tqdm==4.70.1

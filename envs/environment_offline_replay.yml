@@ -1,0 +1,8 @@
+name: qh_align_offline
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  - pip>=24.0
+  - pip:
+      - -r requirements_offline_replay.txt

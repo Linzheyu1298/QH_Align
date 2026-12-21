@@ -1,0 +1,299 @@
+{
+  "description": "External coverage masks for Main Table 5 and Supplement Tables S10(a) & S10(b) on RoboDojo (22 models, 561 folds).",
+  "candidate_ids": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    19,
+    22,
+    24,
+    34,
+    47,
+    50,
+    56
+  ],
+  "authentic_external_ids": [
+    1,
+    4,
+    5,
+    8,
+    10,
+    16,
+    22,
+    34
+  ],
+  "random_mask_seed": 20261117,
+  "random_6_of_22_masks": [
+    {
+      "mask_id": "coverage25_00",
+      "kind": "coverage25",
+      "repeat": 0,
+      "covered": [
+        1,
+        5,
+        8,
+        10,
+        16,
+        22
+      ],
+      "random_fill": 47
+    },
+    {
+      "mask_id": "coverage25_01",
+      "kind": "coverage25",
+      "repeat": 1,
+      "covered": [
+        1,
+        4,
+        5,
+        10,
+        16,
+        22
+      ],
+      "random_fill": 34
+    },
+    {
+      "mask_id": "coverage25_02",
+      "kind": "coverage25",
+      "repeat": 2,
+      "covered": [
+        1,
+        4,
+        5,
+        10,
+        22,
+        34
+      ],
+      "random_fill": 15
+    },
+    {
+      "mask_id": "coverage25_03",
+      "kind": "coverage25",
+      "repeat": 3,
+      "covered": [
+        1,
+        4,
+        5,
+        8,
+        10,
+        34
+      ],
+      "random_fill": 22
+    },
+    {
+      "mask_id": "coverage25_04",
+      "kind": "coverage25",
+      "repeat": 4,
+      "covered": [
+        1,
+        4,
+        5,
+        8,
+        22,
+        34
+      ],
+      "random_fill": 16
+    },
+    {
+      "mask_id": "coverage25_05",
+      "kind": "coverage25",
+      "repeat": 5,
+      "covered": [
+        1,
+        4,
+        5,
+        8,
+        10,
+        22
+      ],
+      "random_fill": 3
+    },
+    {
+      "mask_id": "coverage25_06",
+      "kind": "coverage25",
+      "repeat": 6,
+      "covered": [
+        1,
+        4,
+        5,
+        10,
+        16,
+        22
+      ],
+      "random_fill": 17
+    },
+    {
+      "mask_id": "coverage25_07",
+      "kind": "coverage25",
+      "repeat": 7,
+      "covered": [
+        1,
+        4,
+        5,
+        8,
+        10,
+        34
+      ],
+      "random_fill": 16
+    },
+    {
+      "mask_id": "coverage25_08",
+      "kind": "coverage25",
+      "repeat": 8,
+      "covered": [
+        1,
+        5,
+        8,
+        16,
+        22,
+        34
+      ],
+      "random_fill": 56
+    },
+    {
+      "mask_id": "coverage25_09",
+      "kind": "coverage25",
+      "repeat": 9,
+      "covered": [
+        1,
+        4,
+        5,
+        8,
+        10,
+        22
+      ],
+      "random_fill": 19
+    },
+    {
+      "mask_id": "coverage25_10",
+      "kind": "coverage25",
+      "repeat": 10,
+      "covered": [
+        1,
+        4,
+        8,
+        10,
+        16,
+        22
+      ],
+      "random_fill": 9
+    },
+    {
+      "mask_id": "coverage25_11",
+      "kind": "coverage25",
+      "repeat": 11,
+      "covered": [
+        5,
+        8,
+        10,
+        16,
+        22,
+        34
+      ],
+      "random_fill": 9
+    },
+    {
+      "mask_id": "coverage25_12",
+      "kind": "coverage25",
+      "repeat": 12,
+      "covered": [
+        1,
+        4,
+        8,
+        10,
+        16,
+        22
+      ],
+      "random_fill": 13
+    },
+    {
+      "mask_id": "coverage25_13",
+      "kind": "coverage25",
+      "repeat": 13,
+      "covered": [
+        4,
+        5,
+        8,
+        16,
+        22,
+        34
+      ],
+      "random_fill": 56
+    },
+    {
+      "mask_id": "coverage25_14",
+      "kind": "coverage25",
+      "repeat": 14,
+      "covered": [
+        1,
+        5,
+        10,
+        16,
+        22,
+        34
+      ],
+      "random_fill": 4
+    },
+    {
+      "mask_id": "coverage25_15",
+      "kind": "coverage25",
+      "repeat": 15,
+      "covered": [
+        1,
+        4,
+        5,
+        8,
+        10,
+        34
+      ],
+      "random_fill": 3
+    }
+  ],
+  "stress_scenarios": {
+    "seed": 20261118,
+    "repeats_per_scenario": 16,
+    "generator_device": "cpu",
+    "external_leader_missing": {
+      "leader_removed": 16,
+      "covered": [
+        1,
+        4,
+        5,
+        8,
+        10,
+        22,
+        34
+      ],
+      "random_fills": null
+    },
+    "pi_family_missing": {
+      "family_ids_removed": [
+        1,
+        4,
+        14,
+        15
+      ],
+      "covered": [
+        5,
+        8,
+        10,
+        16,
+        22,
+        34
+      ],
+      "random_fills": null
+    }
+  }
+}

@@ -1,0 +1,359 @@
+{
+  "checkpoint_paths": {
+    "m01": "foundation/assets/pi05_base_gcs",
+    "m01_casa": "casa/m01_casa",
+    "m02": "dojo/base_assets/m02",
+    "m03": "models/v6_0/molmoact2_base",
+    "m04": "dojo/base_assets/pi0_base_ms_masheng",
+    "m04_casa": "casa/m04_casa",
+    "m05": "shared/assets/weights/GR00T_N1.7/2fc962b973bccdd5d8ce4f67cc63b264d6886495",
+    "m06": "shared/assets/weights/SmolVLA/5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6",
+    "m08": "foundation/assets/weights/m08",
+    "m09": "foundation/assets/weights/m09",
+    "m10": "foundation/assets/weights/m10",
+    "m11": "dojo/base_assets/m11/pretrained",
+    "m12": "foundation/assets/weights/m12",
+    "m13": "foundation/assets/weights/m13",
+    "m16": "generation/models/xr1",
+    "m17": "generation/models/dm05_mem",
+    "m18": "generation/models/dm05",
+    "m19": "generation/models/xr0",
+    "m21": "generation/models/evo_vlm",
+    "m22": "generation/models/rdt",
+    "m24": "generation/models/hrdt",
+    "m25": "generation/models/groot16",
+    "m27": "shared/assets/weights/GR00T_N1.5/869830fc749c35f34771aa5209f923ac57e4564e",
+    "m28": "paired/models/gigabrain07",
+    "m30": "paired/models/rldx1",
+    "m31": "paired/models/lingbotv2",
+    "m32": "paired/models/prts",
+    "m34": "paired/models/abotm0",
+    "m47": "inputs/assets/qwen3vl4b",
+    "m50": "inputs/assets/hy_umi",
+    "m56": "inputs/assets/lingbot_v1_4b"
+  },
+  "code": [
+    {
+      "models": [
+        1,
+        4
+      ],
+      "repo": "Physical-Intelligence/openpi",
+      "revision": "15a9616a00943ada6c20a0f158e3adb39df2ccac",
+      "path": "pi05/openpi"
+    },
+    {
+      "models": [
+        2,
+        5,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "repo": "XPolicyLab/XPolicyLab",
+      "revision": "e08ba78888b233b77ed2bb2d92886a52360a1081",
+      "path": "dojo/sources/XPolicyLab"
+    },
+    {
+      "models": [
+        16,
+        19,
+        22,
+        24
+      ],
+      "repo": "XPolicyLab/XPolicyLab",
+      "revision": "128e626278ef753fa8a86b16e3425a6359388b4c",
+      "path": "generation/code/XPolicyLab"
+    },
+    {
+      "models": [
+        47,
+        56
+      ],
+      "repo": "XPolicyLab/XPolicyLab",
+      "revision": "6baccd57ff958570d0db1588370289ee36c8bb70",
+      "path": "inputs/dojo/source/XPolicyLab"
+    },
+    {
+      "models": [
+        6
+      ],
+      "repo": "huggingface/lerobot",
+      "revision": "v0.4.4",
+      "path": "repos/lerobot"
+    },
+    {
+      "models": [
+        56
+      ],
+      "repo": "huggingface/lerobot",
+      "revision": "0cf864870cf29f4738d3ade893e6fd13fbd7cdb5",
+      "path": "inputs/dojo/source/lerobot_lingbot_v1"
+    },
+    {
+      "models": [
+        15
+      ],
+      "repo": "gleeacast/KinRT",
+      "revision": "590d52802cde804cdc2d0ccb672c1a3a90d76f91",
+      "path": "dojo/sources/KinRT__590d52802cde804cdc2d0ccb672c1a3a90d76f91"
+    },
+    {
+      "models": [
+        21
+      ],
+      "repo": "MINT-SJTU/Evo-1",
+      "revision": "5fd14b015013c4fd0aacf5f8f48f868ca9b870a2",
+      "path": "generation/code/Evo-1-5fd14b015013c4fd0aacf5f8f48f868ca9b870a2"
+    },
+    {
+      "models": [
+        25
+      ],
+      "repo": "NVIDIA/Isaac-GR00T",
+      "revision": "ead52833afbbf4243f8cd5e7664f48a94de03b19",
+      "path": "generation/code/GR00T16_native-ead52833afbbf4243f8cd5e7664f48a94de03b19"
+    },
+    {
+      "models": [
+        17,
+        18
+      ],
+      "repo": "dexmal/opendm",
+      "revision": "fe1ed79a22d81cc1bfbeb2b4418bbb79fc75fc50",
+      "path": "generation/code/opendm-fe1ed79a22d81cc1bfbeb2b4418bbb79fc75fc50"
+    },
+    {
+      "models": [
+        27
+      ],
+      "repo": "NVIDIA/Isaac-GR00T",
+      "revision": "4af2b622892f7dcb5aae5a3fb70bcb02dc217b96",
+      "path": "shared/assets/runtime/groot_n15_source"
+    },
+    {
+      "models": [
+        34
+      ],
+      "repo": "amap-cvlab/ABot-Manipulation",
+      "revision": "ee9013cd8341d5424aa722a8cf25e8985a6e673b",
+      "path": "paired/code/abotm0"
+    },
+    {
+      "models": [
+        28
+      ],
+      "repo": "open-gigaai/giga-models",
+      "revision": "eb8da91c490a8b36f315acb1638f123fb41bef56",
+      "path": "paired/code/gigamodels"
+    },
+    {
+      "models": [
+        31
+      ],
+      "repo": "Robbyant/lingbot-vla-v2",
+      "revision": "be969b8fd117fb70550c5d4bf4bc328211b5b1b6",
+      "path": "paired/code/lingbotv2"
+    },
+    {
+      "models": [
+        32
+      ],
+      "repo": "TeleHuman/PRTS",
+      "revision": "15cd007afed891c1f28c69ec54dcb2d164805a2b",
+      "path": "paired/code/prts"
+    },
+    {
+      "models": [
+        30
+      ],
+      "repo": "RLWRLD/RLDX-1",
+      "revision": "cf67c31f7f168ebbca6d06e8c3c23914cb94435c",
+      "path": "paired/code/rldx1"
+    },
+    {
+      "models": [
+        50
+      ],
+      "repo": "Tencent-Hunyuan/Hy-Embodied-0.5-VLA",
+      "revision": "af57e7507ec5964b52fdf6296741e553cbcd3288",
+      "path": "inputs/dojo/hy_upstream"
+    }
+  ],
+  "components": [
+    {
+      "models": [
+        6
+      ],
+      "repo": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+      "revision": "7b375e1b73b11138ff12fe22c8f2822d8fe03467",
+      "path": "shared/assets/smol_vlm_config/7b375e1b73b11138ff12fe22c8f2822d8fe03467",
+      "patterns": [
+        "*.json",
+        "*.txt",
+        "*.model",
+        "*.jinja",
+        "*.py"
+      ]
+    },
+    {
+      "models": [
+        8
+      ],
+      "repo": "Qwen/Qwen3-VL-2B-Instruct",
+      "revision": "main",
+      "path": "foundation/assets/components/qwen3vl_2b_processor",
+      "patterns": [
+        "*.json",
+        "*.txt",
+        "*.model",
+        "*.jinja",
+        "*.py"
+      ]
+    },
+    {
+      "models": [
+        5
+      ],
+      "repo": "nvidia/Cosmos-Reason2-2B",
+      "revision": "main",
+      "path": "foundation/assets/components/cosmos_processor",
+      "patterns": [
+        "*.json",
+        "*.txt",
+        "*.model",
+        "*.jinja",
+        "*.py"
+      ]
+    },
+    {
+      "models": [
+        10
+      ],
+      "repo": "Qwen/Qwen3.5-2B",
+      "revision": "main",
+      "path": "foundation/assets/components/qwen35_2b_processor",
+      "patterns": [
+        "*.json",
+        "*.txt",
+        "*.model",
+        "*.jinja",
+        "*.py"
+      ]
+    },
+    {
+      "models": [
+        10
+      ],
+      "repo": "Wan-AI/Wan2.2-TI2V-5B",
+      "revision": "c2272aadfec2d95cea869a4e748d5e28275621c6",
+      "path": "foundation/assets/weights/m202",
+      "patterns": [
+        "config.json",
+        "diffusion_pytorch_model*.safetensors",
+        "Wan2.2_VAE.pth"
+      ]
+    },
+    {
+      "models": [
+        16,
+        31,
+        34
+      ],
+      "repo": "Qwen/Qwen3-VL-4B-Instruct",
+      "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+      "path": "generation/models/qwen4_processor",
+      "patterns": [
+        "*.json",
+        "*.txt",
+        "*.model",
+        "*.jinja",
+        "*.py"
+      ]
+    },
+    {
+      "models": [
+        22,
+        24
+      ],
+      "repo": "google/t5-v1_1-xxl",
+      "revision": "3db67ab1af984cf10548a73467f0e5bca2aaaeb2",
+      "path": "generation/models/t5_original_encoder_bf16",
+      "patterns": [
+        "*.json",
+        "*.model",
+        "*.safetensors",
+        "*.bin"
+      ]
+    },
+    {
+      "models": [
+        22
+      ],
+      "repo": "google/siglip-so400m-patch14-384",
+      "revision": "main",
+      "path": "generation/models/siglip",
+      "patterns": [
+        "*.json",
+        "*.model",
+        "*.safetensors"
+      ]
+    },
+    {
+      "models": [
+        28
+      ],
+      "repo": "google/paligemma2-3b-pt-224",
+      "revision": "main",
+      "path": "paired/models/paligemma2_processor",
+      "patterns": [
+        "*.json",
+        "*.txt",
+        "*.model",
+        "*.jinja",
+        "*.py"
+      ]
+    },
+    {
+      "models": [
+        30
+      ],
+      "repo": "RLWRLD/RLDX-1-VLM",
+      "revision": "main",
+      "path": "paired/models/rldx_vlm_processor",
+      "patterns": [
+        "*.json",
+        "*.txt",
+        "*.model",
+        "*.jinja",
+        "*.py"
+      ]
+    },
+    {
+      "models": [
+        56
+      ],
+      "repo": "Qwen/Qwen2.5-VL-3B-Instruct",
+      "revision": "main",
+      "path": "inputs/assets/lingbot_qwen",
+      "patterns": [
+        "*.json",
+        "*.txt",
+        "*.model",
+        "*.jinja",
+        "*.py"
+      ]
+    }
+  ],
+  "processor_prefixes": {
+    "2": "ckpt/RoboDojo/X_VLA/RoboDojo-sim-arx_x5-ee-0/ckpt-100000",
+    "8": "ckpt/RoboDojo/InternVLA_A1/RoboDojo-sim-arx_x5-joint-0/checkpoints/060000/pretrained_model",
+    "10": "",
+    "12": "ckpt/RoboDojo/GO1/RoboDojo-sim-arx_x5-joint-0/checkpoint-77484",
+    "13": "ckpt/RoboDojo/DM_0/RoboDojo-sim-arx_x5-ee-0/checkpoint-100000"
+  }
+}

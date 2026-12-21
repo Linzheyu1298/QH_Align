@@ -1,0 +1,186 @@
+{
+  "instruction": {
+    "parts": [
+      {
+        "source_url": "https://modelscope.cn/api/v1/datasets/agibot_world/GenieSim3.0-Dataset/repo?Revision=19cd541f2b79f81446ca19b9f677160eaed3a518&FilePath=task_suite%2Finstruction_and_robust%2Finstruction_and_robust.tar&Source=SDK"
+      }
+    ],
+    "headers": {
+      "pick_billards_color_500/data": 512,
+      "pick_billards_color_500/meta": 33021440,
+      "pick_billards_color_500/videos/chunk-000/observation.images.hand_right": 43404800,
+      "pick_billards_color_500/videos/chunk-000/observation.images.hand_left": 1024655872,
+      "pick_billards_color_500/videos/chunk-000/observation.images.top_head": 2020354560,
+      "pick_block_color_500/data": 2251845632,
+      "pick_block_color_500/meta": 2288313856,
+      "pick_block_color_500/videos/chunk-000/observation.images.hand_right": 2298722816,
+      "pick_block_color_500/videos/chunk-000/observation.images.hand_left": 3405294592,
+      "pick_block_color_500/videos/chunk-000/observation.images.top_head": 4508199424,
+      "pick_block_number_500/data": 4759908864,
+      "pick_block_number_500/meta": 4794318848,
+      "pick_block_number_500/videos/chunk-000/observation.images.hand_right": 4804450816,
+      "pick_block_number_500/videos/chunk-000/observation.images.hand_left": 5485699584,
+      "pick_block_number_500/videos/chunk-000/observation.images.top_head": 6189089280,
+      "pick_block_shape_500/data": 6379403264,
+      "pick_block_shape_500/meta": 6410119680,
+      "pick_block_shape_500/videos/chunk-000/observation.images.hand_right": 6420534272,
+      "pick_block_shape_500/videos/chunk-000/observation.images.hand_left": 7430935040,
+      "pick_block_shape_500/videos/chunk-000/observation.images.top_head": 8583031808,
+      "pick_block_size_500/data": 8792789504,
+      "pick_block_size_500/meta": 8828134400,
+      "pick_block_size_500/videos/chunk-000/observation.images.hand_right": 8838541312,
+      "pick_block_size_500/videos/chunk-000/observation.images.hand_left": 9820606976,
+      "pick_block_size_500/videos/chunk-000/observation.images.top_head": 10865422336,
+      "pick_common_sense_500/data": 11095490048,
+      "pick_common_sense_500/meta": 11132036096,
+      "pick_common_sense_500/videos/chunk-000/observation.images.hand_right": 11142450688,
+      "pick_common_sense_500/videos/chunk-000/observation.images.hand_left": 12430396416,
+      "pick_common_sense_500/videos/chunk-000/observation.images.top_head": 13763494912,
+      "pick_follow_logic_(or)_500/data": 14049092608,
+      "pick_follow_logic_(or)_500/meta": 14083891712,
+      "pick_follow_logic_(or)_500/videos/chunk-000/observation.images.hand_right": 14094316544,
+      "pick_follow_logic_(or)_500/videos/chunk-000/observation.images.hand_left": 15237094912,
+      "pick_follow_logic_(or)_500/videos/chunk-000/observation.images.top_head": 16398514688,
+      "pick_object_type_500/data": 16657932800,
+      "pick_object_type_500/meta": 16691465728,
+      "pick_object_type_500/videos/chunk-000/observation.images.hand_right": 16701765632,
+      "pick_object_type_500/videos/chunk-000/observation.images.hand_left": 17825958912,
+      "pick_object_type_500/videos/chunk-000/observation.images.top_head": 18982373888,
+      "pick_specific_object_500/data": 19254622208,
+      "pick_specific_object_500/meta": 19288272896,
+      "pick_specific_object_500/videos/chunk-000/observation.images.hand_right": 19298618368,
+      "pick_specific_object_500/videos/chunk-000/observation.images.hand_left": 20366648832,
+      "pick_specific_object_500/videos/chunk-000/observation.images.top_head": 21478541312,
+      "straighten_object_500/data": 21732127232,
+      "straighten_object_500/meta": 21789085696,
+      "straighten_object_500/videos/chunk-000/observation.images.hand_right": 21799432192,
+      "straighten_object_500/videos/chunk-000/observation.images.hand_left": 23678586880,
+      "straighten_object_500/videos/chunk-000/observation.images.top_head": 25927075328
+    }
+  },
+  "manip": {
+    "parts": [
+      {
+        "bytes": 36507222016,
+        "source_url": "https://modelscope.cn/api/v1/datasets/agibot_world/GenieSim3.0-Dataset/repo?Revision=2f8b0bcd0f6a01ebe2333d573e4ffac1dec2d1ae&FilePath=task_suite%2Fmanipulation%2Fmanipulation.tar.part00&Source=SDK"
+      },
+      {
+        "bytes": 36507222016,
+        "source_url": "https://modelscope.cn/api/v1/datasets/agibot_world/GenieSim3.0-Dataset/repo?Revision=d92f6a3f6faddec6a07feb084b763834b7799650&FilePath=task_suite%2Fmanipulation%2Fmanipulation.tar.part01&Source=SDK"
+      },
+      {
+        "bytes": 36507222016,
+        "source_url": "https://modelscope.cn/api/v1/datasets/agibot_world/GenieSim3.0-Dataset/repo?Revision=005707ec78a4c29e8ccdb0eeec5df5881abb0d46&FilePath=task_suite%2Fmanipulation%2Fmanipulation.tar.part02&Source=SDK"
+      },
+      {
+        "bytes": 20510052352,
+        "source_url": "https://modelscope.cn/api/v1/datasets/agibot_world/GenieSim3.0-Dataset/repo?Revision=7c79bd3295c970f77d538d274d220e606f641b09&FilePath=task_suite%2Fmanipulation%2Fmanipulation.tar.part03&Source=SDK"
+      }
+    ],
+    "headers": {
+      "clean_the_desktop/data": 512,
+      "clean_the_desktop/meta": 863580672,
+      "clean_the_desktop/videos/chunk-000/observation.images.hand_right": 870922240,
+      "clean_the_desktop/videos/chunk-000/observation.images.hand_left": 23732742144,
+      "clean_the_desktop/videos/chunk-000/observation.images.top_head": 49672114176,
+      "hold_pot/data": 54627979776,
+      "hold_pot/meta": 54870404608,
+      "hold_pot/videos/chunk-000/observation.images.hand_right": 54877385216,
+      "hold_pot/videos/chunk-000/observation.images.hand_left": 57956365824,
+      "hold_pot/videos/chunk-000/observation.images.top_head": 62270539776,
+      "open_door/data": 63052923392,
+      "open_door/meta": 63174951424,
+      "open_door/videos/chunk-000/observation.images.hand_right": 63181898752,
+      "open_door/videos/chunk-000/observation.images.hand_left": 64977341440,
+      "open_door/videos/chunk-000/observation.images.top_head": 66713923584,
+      "place_block_into_box/data": 67213602304,
+      "place_block_into_box/meta": 67274681856,
+      "place_block_into_box/videos/chunk-000/observation.images.hand_right": 67281954816,
+      "place_block_into_box/videos/chunk-000/observation.images.hand_left": 70862528000,
+      "place_block_into_box/videos/chunk-000/observation.images.top_head": 74344027648,
+      "pour_workpiece/data": 75001240576,
+      "pour_workpiece/meta": 75128248832,
+      "pour_workpiece/videos/chunk-000/observation.images.hand_right": 75135114752,
+      "pour_workpiece/videos/chunk-000/observation.images.hand_left": 77082014720,
+      "pour_workpiece/videos/chunk-000/observation.images.top_head": 79220635648,
+      "scoop_popcorn/data": 79787102720,
+      "scoop_popcorn/videos/chunk-000/observation.images.hand_right": 80058605056,
+      "scoop_popcorn/videos/chunk-000/observation.images.hand_left": 92443063808,
+      "scoop_popcorn/videos/chunk-000/observation.images.top_head": 99152161792,
+      "sorting_packages/data": 101353505280,
+      "sorting_packages/videos/chunk-000/observation.images.hand_right": 101640576512,
+      "sorting_packages/videos/chunk-000/observation.images.hand_left": 107375612928,
+      "sorting_packages/videos/chunk-000/observation.images.top_head": 112399025664,
+      "stock_and_straighten_shelf/data": 113722115584,
+      "stock_and_straighten_shelf/meta": 113885177856,
+      "stock_and_straighten_shelf/videos/chunk-000/observation.images.hand_right": 113892239872,
+      "stock_and_straighten_shelf/videos/chunk-000/observation.images.hand_left": 119411126784,
+      "stock_and_straighten_shelf/videos/chunk-000/observation.images.top_head": 125037551616,
+      "take_wrong_item_shelf/data": 126385721856,
+      "take_wrong_item_shelf/meta": 126423558144,
+      "take_wrong_item_shelf/videos/chunk-000/observation.images.hand_right": 126430837248,
+      "take_wrong_item_shelf/videos/chunk-000/observation.images.hand_left": 128080584704,
+      "take_wrong_item_shelf/videos/chunk-000/observation.images.top_head": 129623099904,
+      "scoop_popcorn/meta": 80051423232,
+      "sorting_packages/meta": 101632930816
+    }
+  },
+  "spatial": {
+    "parts": [
+      {
+        "bytes": 36507222016,
+        "source_url": "https://modelscope.cn/api/v1/datasets/agibot_world/GenieSim3.0-Dataset/repo?Revision=8faa08641368170c2a505ee99a3ca2326747ecf0&FilePath=task_suite%2Fspatial%2Fspatial.tar.part00&Source=SDK"
+      },
+      {
+        "bytes": 36507222016,
+        "source_url": "https://modelscope.cn/api/v1/datasets/agibot_world/GenieSim3.0-Dataset/repo?Revision=b088866c660147852150e50026ef918b7d9b0b8b&FilePath=task_suite%2Fspatial%2Fspatial.tar.part01&Source=SDK"
+      },
+      {
+        "bytes": 20411752448,
+        "source_url": "https://modelscope.cn/api/v1/datasets/agibot_world/GenieSim3.0-Dataset/repo?Revision=0084f6f07a43886d5681eb67cbc8897ce2f74e80&FilePath=task_suite%2Fspatial%2Fspatial.tar.part02&Source=SDK"
+      }
+    ],
+    "headers": {
+      "pick_object_relative_position_absolute/data": 512,
+      "pick_object_relative_position_absolute/meta": 48096768,
+      "pick_object_relative_position_absolute/videos/chunk-000/observation.images.hand_right": 58378240,
+      "pick_object_relative_position_absolute/videos/chunk-000/observation.images.hand_left": 1771713536,
+      "pick_object_relative_position_absolute/videos/chunk-000/observation.images.top_head": 3505158656,
+      "pick_object_relative_position_relative/data": 3827002880,
+      "pick_object_relative_position_relative/meta": 3876572160,
+      "pick_object_relative_position_relative/videos/chunk-000/observation.images.hand_right": 3886844928,
+      "pick_object_relative_position_relative/videos/chunk-000/observation.images.hand_left": 5617226240,
+      "pick_object_relative_position_relative/videos/chunk-000/observation.images.top_head": 7357982208,
+      "place_beverage_to_anothers_position/data": 7679862272,
+      "place_beverage_to_anothers_position/videos/chunk-000/observation.images.hand_right": 7846943744,
+      "place_beverage_to_anothers_position/videos/chunk-000/observation.images.hand_left": 12118663168,
+      "place_beverage_to_anothers_position/videos/chunk-000/observation.images.top_head": 16511803904,
+      "place_object_relative_position/data": 17586236928,
+      "place_object_relative_position/meta": 17701169152,
+      "place_object_relative_position/videos/chunk-000/observation.images.hand_right": 17711686144,
+      "place_object_relative_position/videos/chunk-000/observation.images.hand_left": 20037812224,
+      "place_object_relative_position/videos/chunk-000/observation.images.top_head": 22378738688,
+      "sort_cubes_by_size/data": 23013085184,
+      "sort_cubes_by_size/meta": 23232921088,
+      "sort_cubes_by_size/videos/chunk-000/observation.images.hand_right": 23244623872,
+      "sort_cubes_by_size/videos/chunk-000/observation.images.hand_left": 30680018944,
+      "sort_cubes_by_size/videos/chunk-000/observation.images.top_head": 38562092032,
+      "sort_number_from_small_to_big/data": 39989506560,
+      "sort_number_from_small_to_big/meta": 40228075008,
+      "sort_number_from_small_to_big/videos/chunk-000/observation.images.hand_right": 40239668736,
+      "sort_number_from_small_to_big/videos/chunk-000/observation.images.hand_left": 48244927488,
+      "sort_number_from_small_to_big/videos/chunk-000/observation.images.top_head": 56039624192,
+      "stack_bowls/data": 57620670464,
+      "stack_bowls/videos/chunk-000/observation.images.hand_right": 57892172800,
+      "stack_bowls/videos/chunk-000/observation.images.hand_left": 66318699008,
+      "stack_bowls/videos/chunk-000/observation.images.top_head": 75147737600,
+      "stack_three_building_blocks/data": 76894267904,
+      "stack_three_building_blocks/meta": 77258015744,
+      "stack_three_building_blocks/videos/chunk-000/observation.images.hand_right": 77269681664,
+      "stack_three_building_blocks/videos/chunk-000/observation.images.hand_left": 84274900992,
+      "stack_three_building_blocks/videos/chunk-000/observation.images.top_head": 91487387136,
+      "place_beverage_to_anothers_position/meta": 7836090368,
+      "stack_bowls/meta": 57880585216
+    }
+  }
+}

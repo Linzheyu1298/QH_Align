@@ -1,0 +1,53 @@
+{
+  "description": "Simulation-only OpenPI checkpoint path templates (place weights under $QH_ALIGN_DATA_ROOT/models).",
+  "models": {
+    "pi05_base": {
+      "model_id": 1,
+      "upstream": "gs://openpi-assets/checkpoints/pi05_base",
+      "local_path": "${QH_ALIGN_MODELS_ROOT}/m01",
+      "benchmarks": [
+        "robodojo",
+        "robotwin",
+        "robocoliseum"
+      ]
+    },
+    "pi0_base": {
+      "model_id": 4,
+      "upstream": "masheng/pi0-fine-Tuned-Models",
+      "local_path": "${QH_ALIGN_MODELS_ROOT}/m04",
+      "benchmarks": [
+        "robodojo",
+        "robotwin",
+        "robocoliseum"
+      ]
+    },
+    "pi05_robocasa_human300_stats": {
+      "model_id": 1,
+      "upstream": "robocasa/robocasa365_checkpoints@c484448aba1a9b60a04c9b0ca117241518ea69f3",
+      "norm_stats_subpath": "pi05_pretrain_human300/multitask_learning/75000/assets/norm_stats.json",
+      "local_path": "${QH_ALIGN_MODELS_ROOT}/robocasa365_stats/pi05_human300_norm_stats.json"
+    },
+    "pi0_robocasa_human300_stats": {
+      "model_id": 4,
+      "upstream": "robocasa/robocasa365_checkpoints@c484448aba1a9b60a04c9b0ca117241518ea69f3",
+      "norm_stats_subpath": "pi0/pi0_robocasa_pretrain_human300/multitask_learning/75000/assets/norm_stats.json",
+      "local_path": "${QH_ALIGN_MODELS_ROOT}/robocasa365_stats/pi0_human300_norm_stats.json"
+    },
+    "pi05_base_casa": {
+      "model_id": 1,
+      "upstream": "lerobot/pi05_base",
+      "local_path": "${QH_ALIGN_MODELS_ROOT}/m01_casa",
+      "benchmarks": [
+        "robocasa365"
+      ]
+    },
+    "pi0_base_casa": {
+      "model_id": 4,
+      "upstream": "lerobot/pi0_base",
+      "local_path": "${QH_ALIGN_MODELS_ROOT}/m04_casa",
+      "benchmarks": [
+        "robocasa365"
+      ]
+    }
+  }
+}

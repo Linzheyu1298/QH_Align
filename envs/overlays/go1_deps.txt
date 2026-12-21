@@ -1,0 +1,4 @@
+peft==0.13.2
+sentencepiece==0.2.0
+tokenizers==0.20.3
+transformers==4.46.3

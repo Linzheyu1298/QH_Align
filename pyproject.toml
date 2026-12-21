@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qh-align"
+version = "1.0.0"
+description = "QH Align: Pre-Adaptation Selection of Vision-Language-Action Models via First-Step Noise-Representation Alignment (Simulation Release)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "torch>=2.7.0",
+    "matplotlib>=3.9.0",
+    "safetensors>=0.4.5",
+    "h5py>=3.12.0",
+]
+
+[project.optional-dependencies]
+capture = [
+    "pyarrow>=19.0.0",
+    "torchvision", "av", "msgpack", "PyYAML", "huggingface-hub", "requests",
+]
+
+[project.scripts]
+qh-reproduce-tables = "evaluation.tables:cli_main"
+qh-plot-figures = "evaluation.figures:cli_main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["paths", "historical_settings", "_historical_payload", "native_capture"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = false

@@ -1,0 +1,2022 @@
+{
+  "description": "Simulation benchmark records matching Main Paper Tables 1, 3(a), 4(a), 5, Fig. 3, Fig. 6 and Supplement Tables S1, S3, S4-S11, S14-S20, S23-S27.",
+  "candidate_scores_69": [
+    {
+      "setting": "Dojo",
+      "model_id": 17,
+      "name": "DM0.5-MEM",
+      "U_0pct": 0.993998969,
+      "U_25pct": 0.992785306,
+      "U_50pct": 0.985812925,
+      "U_75pct": 0.854644981,
+      "U_100pct": 0.811809576,
+      "S2": 0.30581,
+      "downstream_score": 24.9,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Dojo",
+      "model_id": 11,
+      "name": "Galaxea G0.5",
+      "U_0pct": 0.993114752,
+      "U_25pct": 0.991057858,
+      "U_50pct": 0.988249792,
+      "U_75pct": 0.983409777,
+      "U_100pct": 0.957954319,
+      "S2": 0.320689,
+      "downstream_score": 20.23,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Dojo",
+      "model_id": 16,
+      "name": "Xiaomi-Robotics-1",
+      "U_0pct": 0.992406854,
+      "U_25pct": 0.934694805,
+      "U_50pct": 0.911280264,
+      "U_75pct": 0.903644331,
+      "U_100pct": 0.901764499,
+      "S2": 0.267612,
+      "downstream_score": 20.07,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Dojo",
+      "model_id": 56,
+      "name": "LingBot-VLA",
+      "U_0pct": 0.975577298,
+      "U_25pct": 0.97545479,
+      "U_50pct": 0.974573868,
+      "U_75pct": 0.974187919,
+      "U_100pct": 0.961602878,
+      "S2": 0.568681,
+      "downstream_score": 5.5,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Dojo",
+      "model_id": 19,
+      "name": "Xiaomi-Robotics-0",
+      "U_0pct": 0.964345307,
+      "U_25pct": 0.961679084,
+      "U_50pct": 0.953379229,
+      "U_75pct": 0.938131987,
+      "U_100pct": 0.91518249,
+      "S2": 0.398266,
+      "downstream_score": 6.93,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Dojo",
+      "model_id": 3,
+      "name": "MolmoAct2",
+      "U_0pct": 0.958146076,
+      "U_25pct": 0.955675596,
+      "U_50pct": 0.947232265,
+      "U_75pct": 0.93512668,
+      "U_100pct": 0.901669672,
+      "S2": 0.24828,
+      "downstream_score": 8.99,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Dojo",
+      "model_id": 50,
+      "name": "Hy-Embodied-0.5-VLA",
+      "U_0pct": 0.937002074,
+      "U_25pct": 0.933288455,
+      "U_50pct": 0.890885193,
+      "U_75pct": 0.864617546,
+      "U_100pct": 0.834671273,
+      "S2": 0.492105,
+      "downstream_score": 13.07,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Dojo",
+      "model_id": 15,
+      "name": "KinRT",
+      "U_0pct": 0.927482043,
+      "U_25pct": 0.92258085,
+      "U_50pct": 0.914366445,
+      "U_75pct": 0.900207732,
+      "U_100pct": 0.862428069,
+      "S2": 0.340985,
+      "downstream_score": 13.02,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Dojo",
+      "model_id": 14,
+      "name": "Spatial Forcing",
+      "U_0pct": 0.927470951,
+      "U_25pct": 0.922565228,
+      "U_50pct": 0.914328156,
+      "U_75pct": 0.900135318,
+      "U_100pct": 0.862362638,
+      "S2": 0.348889,
+      "downstream_score": 12.38,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Dojo",
+      "model_id": 10,
+      "name": "InternVLA-A1.5",
+      "U_0pct": 0.926797168,
+      "U_25pct": 0.922689045,
+      "U_50pct": 0.893942572,
+      "U_75pct": 0.846560101,
+      "U_100pct": 0.747544481,
+      "S2": 0.613841,
+      "downstream_score": 11.15,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Dojo",
+      "model_id": 1,
+      "name": "pi0.5",
+      "U_0pct": 0.924365751,
+      "U_25pct": 0.919553496,
+      "U_50pct": 0.911371819,
+      "U_75pct": 0.897459487,
+      "U_100pct": 0.860980185,
+      "S2": 0.341257,
+      "downstream_score": 11.44,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Dojo",
+      "model_id": 8,
+      "name": "InternVLA-A1",
+      "U_0pct": 0.905189938,
+      "U_25pct": 0.904730043,
+      "U_50pct": 0.89393319,
+      "U_75pct": 0.880677583,
+      "U_100pct": 0.855996421,
+      "S2": 0.346585,
+      "downstream_score": 2.48,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Dojo",
+      "model_id": 9,
+      "name": "Galaxea G0",
+      "U_0pct": 0.890423994,
+      "U_25pct": 0.861657932,
+      "U_50pct": 0.820631226,
+      "U_75pct": 0.816312026,
+      "U_100pct": 0.8272703,
+      "S2": 0.495954,
+      "downstream_score": 5.82,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Dojo",
+      "model_id": 4,
+      "name": "pi0",
+      "U_0pct": 0.887842196,
+      "U_25pct": 0.886156571,
+      "U_50pct": 0.86571571,
+      "U_75pct": 0.837870098,
+      "U_100pct": 0.78088525,
+      "S2": 0.544371,
+      "downstream_score": 3.48,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Dojo",
+      "model_id": 13,
+      "name": "DM0",
+      "U_0pct": 0.88449402,
+      "U_25pct": 0.89231884,
+      "U_50pct": 0.902398383,
+      "U_75pct": 0.906230832,
+      "U_100pct": 0.905759938,
+      "S2": 0.276392,
+      "downstream_score": 0.45,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Dojo",
+      "model_id": 6,
+      "name": "SmolVLA (single-task)",
+      "U_0pct": 0.85032792,
+      "U_25pct": 0.836937983,
+      "U_50pct": 0.833148435,
+      "U_75pct": 0.829394961,
+      "U_100pct": 0.820230524,
+      "S2": 0.283294,
+      "downstream_score": 1.82,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Dojo",
+      "model_id": 47,
+      "name": "StarVLA-GR00T",
+      "U_0pct": 0.840820548,
+      "U_25pct": 0.815183688,
+      "U_50pct": 0.842867761,
+      "U_75pct": 0.842867761,
+      "U_100pct": 0.863071852,
+      "S2": 0.285409,
+      "downstream_score": 8.25,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Dojo",
+      "model_id": 24,
+      "name": "H-RDT",
+      "U_0pct": 0.763799575,
+      "U_25pct": 0.76642898,
+      "U_50pct": 0.767359762,
+      "U_75pct": 0.769075182,
+      "U_100pct": 0.760595783,
+      "S2": 0.345194,
+      "downstream_score": 0.67,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Dojo",
+      "model_id": 22,
+      "name": "RDT",
+      "U_0pct": 0.604345259,
+      "U_25pct": 0.607955691,
+      "U_50pct": 0.611052435,
+      "U_75pct": 0.614924512,
+      "U_100pct": 0.615735306,
+      "S2": 0.264086,
+      "downstream_score": 0.51,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Dojo",
+      "model_id": 5,
+      "name": "GR00T N1.7",
+      "U_0pct": 0.454360164,
+      "U_25pct": 0.407365382,
+      "U_50pct": 0.417503694,
+      "U_75pct": 0.417503694,
+      "U_100pct": 0.512683256,
+      "S2": 0.322275,
+      "downstream_score": 2.85,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Dojo",
+      "model_id": 34,
+      "name": "ABot-M0",
+      "U_0pct": 0.387021816,
+      "U_25pct": 0.392957974,
+      "U_50pct": 0.413339552,
+      "U_75pct": 0.413339552,
+      "U_100pct": 0.428348029,
+      "S2": 0.55954,
+      "downstream_score": 3.67,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Dojo",
+      "model_id": 12,
+      "name": "GO-1",
+      "U_0pct": 0.361428293,
+      "U_25pct": 0.373552763,
+      "U_50pct": 0.423550146,
+      "U_75pct": 0.452603462,
+      "U_100pct": 0.458569246,
+      "S2": 0.316809,
+      "downstream_score": 0.99,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Twin",
+      "model_id": 18,
+      "name": "DM0.5",
+      "U_0pct": 0.99234665,
+      "U_25pct": 0.990935127,
+      "U_50pct": 0.981397134,
+      "U_75pct": 0.947737276,
+      "U_100pct": 0.901405387,
+      "S2": 0.211938,
+      "downstream_score": 93.6,
+      "twin_randomized": 93.3
+    },
+    {
+      "setting": "Twin",
+      "model_id": 28,
+      "name": "GigaBrain-0.7",
+      "U_0pct": 0.988515908,
+      "U_25pct": 0.98895519,
+      "U_50pct": 0.988430554,
+      "U_75pct": 0.987058917,
+      "U_100pct": 0.980076508,
+      "S2": 0.520071,
+      "downstream_score": 66.8,
+      "twin_randomized": 67.92
+    },
+    {
+      "setting": "Twin",
+      "model_id": 31,
+      "name": "LingBot-VLA-v2",
+      "U_0pct": 0.948678522,
+      "U_25pct": 0.945124519,
+      "U_50pct": 0.902175977,
+      "U_75pct": 0.858948707,
+      "U_100pct": 0.864362902,
+      "S2": 0.369034,
+      "downstream_score": 93.52,
+      "twin_randomized": 92.8
+    },
+    {
+      "setting": "Twin",
+      "model_id": 10,
+      "name": "InternVLA-A1.5",
+      "U_0pct": 0.931647958,
+      "U_25pct": 0.925107808,
+      "U_50pct": 0.898060873,
+      "U_75pct": 0.864586352,
+      "U_100pct": 0.805257886,
+      "S2": 0.431882,
+      "downstream_score": 93.3,
+      "twin_randomized": 93.0
+    },
+    {
+      "setting": "Twin",
+      "model_id": 1,
+      "name": "pi0.5",
+      "U_0pct": 0.913263021,
+      "U_25pct": 0.896346631,
+      "U_50pct": 0.865381495,
+      "U_75pct": 0.825821985,
+      "U_100pct": 0.738489558,
+      "S2": 0.335314,
+      "downstream_score": 70.66,
+      "twin_randomized": 46.0
+    },
+    {
+      "setting": "Twin",
+      "model_id": 8,
+      "name": "InternVLA-A1",
+      "U_0pct": 0.895760965,
+      "U_25pct": 0.893917886,
+      "U_50pct": 0.874361466,
+      "U_75pct": 0.852035846,
+      "U_100pct": 0.818396399,
+      "S2": 0.362436,
+      "downstream_score": 89.4,
+      "twin_randomized": 89.64
+    },
+    {
+      "setting": "Twin",
+      "model_id": 4,
+      "name": "pi0",
+      "U_0pct": 0.875078205,
+      "U_25pct": 0.902634217,
+      "U_50pct": 0.894328924,
+      "U_75pct": 0.881851099,
+      "U_100pct": 0.855506529,
+      "S2": 0.305496,
+      "downstream_score": 46.42,
+      "twin_randomized": 16.34
+    },
+    {
+      "setting": "Twin",
+      "model_id": 21,
+      "name": "Evo-1",
+      "U_0pct": 0.841659782,
+      "U_25pct": 0.841749057,
+      "U_50pct": 0.841246194,
+      "U_75pct": 0.841230226,
+      "U_100pct": 0.840933022,
+      "S2": 0.309601,
+      "downstream_score": 63.84,
+      "twin_randomized": 12.6
+    },
+    {
+      "setting": "Twin",
+      "model_id": 2,
+      "name": "X-VLA",
+      "U_0pct": 0.699363286,
+      "U_25pct": 0.68523492,
+      "U_50pct": 0.665319038,
+      "U_75pct": 0.655666567,
+      "U_100pct": 0.650795774,
+      "S2": 0.361161,
+      "downstream_score": 67.96,
+      "twin_randomized": 20.95
+    },
+    {
+      "setting": "Twin",
+      "model_id": 34,
+      "name": "ABot-M0",
+      "U_0pct": 0.593329891,
+      "U_25pct": 0.588643161,
+      "U_50pct": 0.589182894,
+      "U_75pct": 0.589182894,
+      "U_100pct": 0.576552379,
+      "S2": 0.472504,
+      "downstream_score": 57.4,
+      "twin_randomized": 30.36
+    },
+    {
+      "setting": "Twin",
+      "model_id": 22,
+      "name": "RDT",
+      "U_0pct": 0.543848605,
+      "U_25pct": 0.546707556,
+      "U_50pct": 0.549726226,
+      "U_75pct": 0.554759672,
+      "U_100pct": 0.557928576,
+      "S2": 0.260147,
+      "downstream_score": 34.5,
+      "twin_randomized": 13.72
+    },
+    {
+      "setting": "Casa365",
+      "model_id": 16,
+      "name": "Xiaomi-Robotics-1",
+      "U_0pct": 0.978311294,
+      "U_25pct": 0.936911292,
+      "U_50pct": 0.931773804,
+      "U_75pct": 0.924678113,
+      "U_100pct": 0.920415675,
+      "S2": 0.977546,
+      "downstream_score": 57.4,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Casa365",
+      "model_id": 30,
+      "name": "RLDX-1",
+      "U_0pct": 0.943562837,
+      "U_25pct": 0.939545982,
+      "U_50pct": 0.930123283,
+      "U_75pct": 0.930123283,
+      "U_100pct": 0.90246573,
+      "S2": 0.997027,
+      "downstream_score": 36.0,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Casa365",
+      "model_id": 4,
+      "name": "pi0",
+      "U_0pct": 0.914324586,
+      "U_25pct": 0.916846592,
+      "U_50pct": 0.892579446,
+      "U_75pct": 0.872610289,
+      "U_100pct": 0.847049331,
+      "S2": 0.963879,
+      "downstream_score": 14.8,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Casa365",
+      "model_id": 32,
+      "name": "PRTS",
+      "U_0pct": 0.90775025,
+      "U_25pct": 0.903619442,
+      "U_50pct": 0.9009825,
+      "U_75pct": 0.899947327,
+      "U_100pct": 0.894105035,
+      "S2": 1.03447,
+      "downstream_score": 39.6,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Casa365",
+      "model_id": 1,
+      "name": "pi0.5",
+      "U_0pct": 0.897944854,
+      "U_25pct": 0.886493639,
+      "U_50pct": 0.861135938,
+      "U_75pct": 0.83295895,
+      "U_100pct": 0.780756151,
+      "S2": 1.078056,
+      "downstream_score": 16.9,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Casa365",
+      "model_id": 27,
+      "name": "GR00T N1.5",
+      "U_0pct": 0.897852355,
+      "U_25pct": 0.897078234,
+      "U_50pct": 0.895574735,
+      "U_75pct": 0.895574735,
+      "U_100pct": 0.875632003,
+      "S2": 0.96052,
+      "downstream_score": 23.9,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Casa365",
+      "model_id": 25,
+      "name": "GR00T N1.6",
+      "U_0pct": 0.728491401,
+      "U_25pct": 0.74488365,
+      "U_50pct": 0.749110452,
+      "U_75pct": 0.749110452,
+      "U_100pct": 0.7280193,
+      "S2": 1.116601,
+      "downstream_score": 21.9,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Coliseum I",
+      "model_id": 28,
+      "name": "GigaBrain-0.7",
+      "U_0pct": 0.995591014,
+      "U_25pct": 0.995866258,
+      "U_50pct": 0.995750966,
+      "U_75pct": 0.995279705,
+      "U_100pct": 0.989073583,
+      "S2": 1.034748,
+      "downstream_score": 81.661,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Coliseum I",
+      "model_id": 16,
+      "name": "Xiaomi-Robotics-1",
+      "U_0pct": 0.97593358,
+      "U_25pct": 0.944668837,
+      "U_50pct": 0.926713083,
+      "U_75pct": 0.915213218,
+      "U_100pct": 0.907609728,
+      "S2": 1.165473,
+      "downstream_score": 76.971,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Coliseum I",
+      "model_id": 18,
+      "name": "DM0.5",
+      "U_0pct": 0.961607386,
+      "U_25pct": 0.959984633,
+      "U_50pct": 0.957131023,
+      "U_75pct": 0.953428,
+      "U_100pct": 0.926151647,
+      "S2": 1.171997,
+      "downstream_score": 84.435,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Coliseum I",
+      "model_id": 10,
+      "name": "InternVLA-A1.5",
+      "U_0pct": 0.94964682,
+      "U_25pct": 0.944951935,
+      "U_50pct": 0.92837989,
+      "U_75pct": 0.894049019,
+      "U_100pct": 0.823562024,
+      "S2": 1.212116,
+      "downstream_score": 65.0,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Coliseum I",
+      "model_id": 1,
+      "name": "pi0.5",
+      "U_0pct": 0.94433077,
+      "U_25pct": 0.937218847,
+      "U_50pct": 0.917842862,
+      "U_75pct": 0.887336799,
+      "U_100pct": 0.805880942,
+      "S2": 1.127924,
+      "downstream_score": 74.6,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Coliseum I",
+      "model_id": 4,
+      "name": "pi0",
+      "U_0pct": 0.854338563,
+      "U_25pct": 0.907683339,
+      "U_50pct": 0.890708382,
+      "U_75pct": 0.866646687,
+      "U_100pct": 0.816542173,
+      "S2": 1.106776,
+      "downstream_score": 36.8,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Coliseum I",
+      "model_id": 5,
+      "name": "GR00T N1.7",
+      "U_0pct": 0.373810824,
+      "U_25pct": 0.324120044,
+      "U_50pct": 0.263373214,
+      "U_75pct": 0.263373214,
+      "U_100pct": 0.349104535,
+      "S2": 1.100074,
+      "downstream_score": 64.6,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Coliseum M",
+      "model_id": 28,
+      "name": "GigaBrain-0.7",
+      "U_0pct": 0.99441386,
+      "U_25pct": 0.994945137,
+      "U_50pct": 0.99452741,
+      "U_75pct": 0.993735248,
+      "U_100pct": 0.987172739,
+      "S2": 1.377201,
+      "downstream_score": 63.199,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Coliseum M",
+      "model_id": 18,
+      "name": "DM0.5",
+      "U_0pct": 0.969477801,
+      "U_25pct": 0.968024575,
+      "U_50pct": 0.965878465,
+      "U_75pct": 0.962928592,
+      "U_100pct": 0.945664238,
+      "S2": 1.043737,
+      "downstream_score": 63.699,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Coliseum M",
+      "model_id": 16,
+      "name": "Xiaomi-Robotics-1",
+      "U_0pct": 0.956809297,
+      "U_25pct": 0.928234803,
+      "U_50pct": 0.912958296,
+      "U_75pct": 0.905052166,
+      "U_100pct": 0.901856619,
+      "S2": 0.917488,
+      "downstream_score": 60.133,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Coliseum M",
+      "model_id": 10,
+      "name": "InternVLA-A1.5",
+      "U_0pct": 0.956258488,
+      "U_25pct": 0.951672669,
+      "U_50pct": 0.937953534,
+      "U_75pct": 0.910900626,
+      "U_100pct": 0.847026168,
+      "S2": 1.030481,
+      "downstream_score": 37.0,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Coliseum M",
+      "model_id": 1,
+      "name": "pi0.5",
+      "U_0pct": 0.950746566,
+      "U_25pct": 0.94044544,
+      "U_50pct": 0.900218725,
+      "U_75pct": 0.859312304,
+      "U_100pct": 0.772697522,
+      "S2": 1.130674,
+      "downstream_score": 58.2,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Coliseum M",
+      "model_id": 4,
+      "name": "pi0",
+      "U_0pct": 0.904675913,
+      "U_25pct": 0.909592574,
+      "U_50pct": 0.883802272,
+      "U_75pct": 0.871227558,
+      "U_100pct": 0.848369202,
+      "S2": 1.238894,
+      "downstream_score": 34.7,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Coliseum M",
+      "model_id": 5,
+      "name": "GR00T N1.7",
+      "U_0pct": 0.452952178,
+      "U_25pct": 0.385406669,
+      "U_50pct": 0.326547496,
+      "U_75pct": 0.326547496,
+      "U_100pct": 0.556781115,
+      "S2": 1.092316,
+      "downstream_score": 43.8,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Coliseum S",
+      "model_id": 28,
+      "name": "GigaBrain-0.7",
+      "U_0pct": 0.992722911,
+      "U_25pct": 0.993356532,
+      "U_50pct": 0.992556754,
+      "U_75pct": 0.991303624,
+      "U_100pct": 0.982626398,
+      "S2": 0.963276,
+      "downstream_score": 47.289,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Coliseum S",
+      "model_id": 16,
+      "name": "Xiaomi-Robotics-1",
+      "U_0pct": 0.963362051,
+      "U_25pct": 0.934351582,
+      "U_50pct": 0.918051823,
+      "U_75pct": 0.910847197,
+      "U_100pct": 0.904177917,
+      "S2": 1.04515,
+      "downstream_score": 34.58,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Coliseum S",
+      "model_id": 18,
+      "name": "DM0.5",
+      "U_0pct": 0.961404432,
+      "U_25pct": 0.959686426,
+      "U_50pct": 0.956247364,
+      "U_75pct": 0.951746617,
+      "U_100pct": 0.921045334,
+      "S2": 0.892024,
+      "downstream_score": 61.456,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Coliseum S",
+      "model_id": 10,
+      "name": "InternVLA-A1.5",
+      "U_0pct": 0.949811026,
+      "U_25pct": 0.946000113,
+      "U_50pct": 0.932523219,
+      "U_75pct": 0.899904571,
+      "U_100pct": 0.826615545,
+      "S2": 1.620345,
+      "downstream_score": 27.4,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Coliseum S",
+      "model_id": 1,
+      "name": "pi0.5",
+      "U_0pct": 0.945202994,
+      "U_25pct": 0.937399753,
+      "U_50pct": 0.915583832,
+      "U_75pct": 0.881292094,
+      "U_100pct": 0.802703736,
+      "S2": 1.254619,
+      "downstream_score": 35.6,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Coliseum S",
+      "model_id": 4,
+      "name": "pi0",
+      "U_0pct": 0.874770011,
+      "U_25pct": 0.912007638,
+      "U_50pct": 0.898966441,
+      "U_75pct": 0.882472924,
+      "U_100pct": 0.841888368,
+      "S2": 1.493176,
+      "downstream_score": 13.0,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Coliseum S",
+      "model_id": 5,
+      "name": "GR00T N1.7",
+      "U_0pct": 0.40634395,
+      "U_25pct": 0.331106767,
+      "U_50pct": 0.283717623,
+      "U_75pct": 0.283717623,
+      "U_100pct": 0.364880694,
+      "S2": 1.036481,
+      "downstream_score": 24.9,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Coliseum R",
+      "model_id": 28,
+      "name": "GigaBrain-0.7",
+      "U_0pct": 0.997422486,
+      "U_25pct": 0.997547205,
+      "U_50pct": 0.997516739,
+      "U_75pct": 0.997318076,
+      "U_100pct": 0.992927307,
+      "S2": 1.034748,
+      "downstream_score": 67.996,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Coliseum R",
+      "model_id": 31,
+      "name": "LingBot-VLA-v2",
+      "U_0pct": 0.979484936,
+      "U_25pct": 0.974115271,
+      "U_50pct": 0.906571265,
+      "U_75pct": 0.869649395,
+      "U_100pct": 0.880134484,
+      "S2": 1.017561,
+      "downstream_score": 63.3,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Coliseum R",
+      "model_id": 4,
+      "name": "pi0",
+      "U_0pct": 0.965084145,
+      "U_25pct": 0.954119236,
+      "U_50pct": 0.930730216,
+      "U_75pct": 0.91164583,
+      "U_100pct": 0.86871328,
+      "S2": 1.106776,
+      "downstream_score": 31.3,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Coliseum R",
+      "model_id": 16,
+      "name": "Xiaomi-Robotics-1",
+      "U_0pct": 0.964754233,
+      "U_25pct": 0.932578588,
+      "U_50pct": 0.918669693,
+      "U_75pct": 0.911687999,
+      "U_100pct": 0.906811952,
+      "S2": 1.165473,
+      "downstream_score": 65.816,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Coliseum R",
+      "model_id": 18,
+      "name": "DM0.5",
+      "U_0pct": 0.96159395,
+      "U_25pct": 0.959946806,
+      "U_50pct": 0.957849,
+      "U_75pct": 0.956014211,
+      "U_100pct": 0.942742014,
+      "S2": 1.171997,
+      "downstream_score": 73.435,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Coliseum R",
+      "model_id": 1,
+      "name": "pi0.5",
+      "U_0pct": 0.952531628,
+      "U_25pct": 0.949219419,
+      "U_50pct": 0.936242547,
+      "U_75pct": 0.917554059,
+      "U_100pct": 0.853748956,
+      "S2": 1.127924,
+      "downstream_score": 61.3,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Coliseum R",
+      "model_id": 10,
+      "name": "InternVLA-A1.5",
+      "U_0pct": 0.952255935,
+      "U_25pct": 0.948209784,
+      "U_50pct": 0.937050528,
+      "U_75pct": 0.916840186,
+      "U_100pct": 0.862615232,
+      "S2": 1.184128,
+      "downstream_score": 57.5,
+      "twin_randomized": null
+    },
+    {
+      "setting": "Coliseum R",
+      "model_id": 5,
+      "name": "GR00T N1.7",
+      "U_0pct": 0.404049435,
+      "U_25pct": 0.382484559,
+      "U_50pct": 0.322170166,
+      "U_75pct": 0.322170166,
+      "U_100pct": 0.517974957,
+      "S2": 1.100074,
+      "downstream_score": 53.8,
+      "twin_randomized": null
+    }
+  ],
+  "table_s23_shared_dojo_twin_7": [
+    {
+      "model_id": 1,
+      "name": "pi0.5",
+      "dojo_progress": 11.44,
+      "twin_standard": 70.66,
+      "twin_randomized": 46.0
+    },
+    {
+      "model_id": 2,
+      "name": "X-VLA",
+      "dojo_progress": 10.13,
+      "twin_standard": 67.96,
+      "twin_randomized": 20.95
+    },
+    {
+      "model_id": 4,
+      "name": "pi0",
+      "dojo_progress": 3.48,
+      "twin_standard": 46.42,
+      "twin_randomized": 16.34
+    },
+    {
+      "model_id": 8,
+      "name": "InternVLA-A1",
+      "dojo_progress": 2.48,
+      "twin_standard": 89.4,
+      "twin_randomized": 89.64
+    },
+    {
+      "model_id": 10,
+      "name": "InternVLA-A1.5",
+      "dojo_progress": 11.15,
+      "twin_standard": 93.3,
+      "twin_randomized": 93.0
+    },
+    {
+      "model_id": 22,
+      "name": "RDT",
+      "dojo_progress": 0.51,
+      "twin_standard": 34.5,
+      "twin_randomized": 13.72
+    },
+    {
+      "model_id": 34,
+      "name": "ABot-M0",
+      "dojo_progress": 3.67,
+      "twin_standard": 57.4,
+      "twin_randomized": 30.36
+    }
+  ],
+  "table_s26_twin_coverage_panel_u": [
+    {
+      "panel": "B0",
+      "coverage": "A",
+      "tasks": 1,
+      "scores": {
+        "1": 0.924568,
+        "2": 0.380344,
+        "28": 0.998824,
+        "34": 0.383977
+      }
+    },
+    {
+      "panel": "B0",
+      "coverage": "B",
+      "tasks": 2,
+      "scores": {
+        "1": 0.927093,
+        "2": 0.503767,
+        "28": 0.995079,
+        "34": 0.458417
+      }
+    },
+    {
+      "panel": "B0",
+      "coverage": "C",
+      "tasks": 4,
+      "scores": {
+        "1": 0.921597,
+        "2": 0.614264,
+        "28": 0.992317,
+        "34": 0.543343
+      }
+    },
+    {
+      "panel": "B0",
+      "coverage": "D",
+      "tasks": 8,
+      "scores": {
+        "1": 0.926781,
+        "2": 0.669603,
+        "28": 0.990891,
+        "34": 0.603694
+      }
+    },
+    {
+      "panel": "B1",
+      "coverage": "A",
+      "tasks": 1,
+      "scores": {
+        "1": 0.925739,
+        "2": 0.418368,
+        "28": 0.998806,
+        "34": 0.384853
+      }
+    },
+    {
+      "panel": "B1",
+      "coverage": "B",
+      "tasks": 2,
+      "scores": {
+        "1": 0.936167,
+        "2": 0.538066,
+        "28": 0.994801,
+        "34": 0.404463
+      }
+    },
+    {
+      "panel": "B1",
+      "coverage": "C",
+      "tasks": 4,
+      "scores": {
+        "1": 0.9375,
+        "2": 0.645181,
+        "28": 0.991791,
+        "34": 0.496155
+      }
+    },
+    {
+      "panel": "B1",
+      "coverage": "D",
+      "tasks": 8,
+      "scores": {
+        "1": 0.929846,
+        "2": 0.677428,
+        "28": 0.985709,
+        "34": 0.653743
+      }
+    }
+  ],
+  "table_s1b_archived_dojo_multigrid": {
+    "condition": "Dojo strict success (20 models, 42 tasks, 861 splits)",
+    "small_set_1grid_pp": 1.34,
+    "large_set_3grid_pp": 1.206
+  },
+  "table_s1c_observation_subgrids": [
+    {
+      "condition": "Dojo strict success",
+      "observation_set": "Small set (8 obs)",
+      "verified_regret_pp": 3.35446,
+      "exclusion_loss_pp": 0.127872,
+      "verification_loss_pp": 3.226588
+    },
+    {
+      "condition": "Dojo strict success",
+      "observation_set": "Large set (16 obs)",
+      "verified_regret_pp": 3.109899,
+      "exclusion_loss_pp": 0.0,
+      "verification_loss_pp": 3.109899
+    },
+    {
+      "condition": "Twin standard",
+      "observation_set": "Small set (8 obs)",
+      "verified_regret_pp": 1.393435,
+      "exclusion_loss_pp": 0.000833,
+      "verification_loss_pp": 1.392602
+    },
+    {
+      "condition": "Twin standard",
+      "observation_set": "Large set (16 obs)",
+      "verified_regret_pp": 1.393435,
+      "exclusion_loss_pp": 0.000833,
+      "verification_loss_pp": 1.392602
+    },
+    {
+      "condition": "Twin randomized",
+      "observation_set": "Small set (8 obs)",
+      "verified_regret_pp": 1.748571,
+      "exclusion_loss_pp": 0.0,
+      "verification_loss_pp": 1.748571
+    },
+    {
+      "condition": "Twin randomized",
+      "observation_set": "Large set (16 obs)",
+      "verified_regret_pp": 1.748571,
+      "exclusion_loss_pp": 0.0,
+      "verification_loss_pp": 1.748571
+    }
+  ],
+  "table_s3_subpools_reference": [
+    {
+      "source": "Dojo",
+      "n_models": 20,
+      "subpool_size": 10,
+      "subpool_count": 184756,
+      "spearman_vs_neg_excl": 0.182,
+      "neg_mmrv_vs_neg_excl": 0.097,
+      "lcs_vs_neg_excl": 0.192,
+      "rbo_vs_neg_excl": 0.226
+    },
+    {
+      "source": "Twin",
+      "n_models": 16,
+      "subpool_size": 8,
+      "subpool_count": 12870,
+      "spearman_vs_neg_excl": 0.404,
+      "neg_mmrv_vs_neg_excl": 0.228,
+      "lcs_vs_neg_excl": 0.284,
+      "rbo_vs_neg_excl": 0.661
+    },
+    {
+      "source": "Casa365",
+      "n_models": 12,
+      "subpool_size": 6,
+      "subpool_count": 924,
+      "spearman_vs_neg_excl": 0.315,
+      "neg_mmrv_vs_neg_excl": 0.357,
+      "lcs_vs_neg_excl": 0.316,
+      "rbo_vs_neg_excl": 0.524
+    }
+  ],
+  "table_s4a_task_group_holdout": [
+    {
+      "condition": "Dojo strict success",
+      "other_group_U": 6.283,
+      "target_group_U": 12.427,
+      "all_group_U": 3.393,
+      "other_group_history": 15.119,
+      "uniform_random": 20.381
+    },
+    {
+      "condition": "Twin standard",
+      "other_group_U": 3.901,
+      "target_group_U": 3.901,
+      "all_group_U": null,
+      "other_group_history": 8.355,
+      "uniform_random": 7.104
+    },
+    {
+      "condition": "Twin randomized",
+      "other_group_U": 1.174,
+      "target_group_U": 1.174,
+      "all_group_U": null,
+      "other_group_history": 1.174,
+      "uniform_random": 15.066
+    }
+  ],
+  "table_s4b_trajectory_allocation": [
+    {
+      "source": "Other-group U",
+      "standard_original": 3.901,
+      "standard_independent": 3.901,
+      "randomized_original": 1.174,
+      "randomized_independent": 1.174
+    },
+    {
+      "source": "Target-group U",
+      "standard_original": 3.901,
+      "standard_independent": 3.901,
+      "randomized_original": 1.174,
+      "randomized_independent": 1.174
+    },
+    {
+      "source": "Other-group S2",
+      "standard_original": 5.585,
+      "standard_independent": 7.534,
+      "randomized_original": 7.868,
+      "randomized_independent": 20.002
+    },
+    {
+      "source": "Target-group S2",
+      "standard_original": 9.919,
+      "standard_independent": 7.585,
+      "randomized_original": 9.23,
+      "randomized_independent": 22.51
+    }
+  ],
+  "table_s5_fixed_budget_b30": [
+    {
+      "rule": "U",
+      "setup": "A",
+      "exclusion_loss_pp": 3.3382,
+      "verification_loss_pp": 1.4146,
+      "final_regret_pp": 4.7528
+    },
+    {
+      "rule": "U or C",
+      "setup": "B",
+      "exclusion_loss_pp": 0.3132,
+      "verification_loss_pp": 3.8575,
+      "final_regret_pp": 4.1707
+    },
+    {
+      "rule": "U",
+      "setup": "C",
+      "exclusion_loss_pp": 0.0061,
+      "verification_loss_pp": 6.5614,
+      "final_regret_pp": 6.5675
+    },
+    {
+      "rule": "Uniform random",
+      "setup": "B",
+      "exclusion_loss_pp": 11.7257,
+      "verification_loss_pp": 1.3046,
+      "final_regret_pp": 13.0303
+    },
+    {
+      "rule": "Random distinct families",
+      "setup": "B",
+      "exclusion_loss_pp": 12.0418,
+      "verification_loss_pp": 1.3826,
+      "final_regret_pp": 13.4244
+    }
+  ],
+  "table_s6_budget_sweep": [
+    {
+      "regret_target": "A",
+      "mixed_U_budget": 30,
+      "uniform_random_budget": 285
+    },
+    {
+      "regret_target": "B",
+      "mixed_U_budget": 15,
+      "uniform_random_budget": 170
+    }
+  ],
+  "table_s7_specialist_sizes": [
+    {
+      "size_level": "A",
+      "max_cat_gap_U": 12.75,
+      "max_cat_gap_C": 40.1117,
+      "task_excl_U": 10.2383,
+      "task_excl_C": 11.9205,
+      "task_excl_random": 22.3624
+    },
+    {
+      "size_level": "B",
+      "max_cat_gap_U": 6.5542,
+      "max_cat_gap_C": 6.5542,
+      "task_excl_U": 4.7619,
+      "task_excl_C": 4.7619,
+      "task_excl_random": 18.3486
+    },
+    {
+      "size_level": "C",
+      "max_cat_gap_U": 0.8325,
+      "max_cat_gap_C": 0.8325,
+      "task_excl_U": 1.3807,
+      "task_excl_C": 1.3807,
+      "task_excl_random": 15.6693
+    },
+    {
+      "size_level": "D",
+      "max_cat_gap_U": 0.8325,
+      "max_cat_gap_C": 0.0,
+      "task_excl_U": 1.3331,
+      "task_excl_C": 1.2062,
+      "task_excl_random": 13.6678
+    }
+  ],
+  "table_s8_specialist_categories": [
+    {
+      "category": "Generalization",
+      "other_category_history": 0.0,
+      "mixed_U": 0.0,
+      "fixed_C": 0.0
+    },
+    {
+      "category": "Fine control",
+      "other_category_history": 1.5863,
+      "mixed_U": 0.0,
+      "fixed_C": 0.0
+    },
+    {
+      "category": "Long horizon",
+      "other_category_history": 0.0,
+      "mixed_U": 0.0,
+      "fixed_C": 0.0
+    },
+    {
+      "category": "Memory",
+      "other_category_history": 38.3317,
+      "mixed_U": 0.0,
+      "fixed_C": 0.0
+    },
+    {
+      "category": "Open-ended",
+      "other_category_history": 0.8325,
+      "mixed_U": 0.8325,
+      "fixed_C": 0.8325
+    }
+  ],
+  "table_s15_taskwise_first_vs_last": [
+    {
+      "condition": "Dojo",
+      "first_call_mean": 0.601,
+      "last_call_mean": 0.303,
+      "median_diff": 0.315,
+      "iqr": [
+        0.273,
+        0.368
+      ],
+      "win_tie_loss": "33/0/1"
+    },
+    {
+      "condition": "Twin standard",
+      "first_call_mean": 0.705,
+      "last_call_mean": 0.608,
+      "median_diff": 0.114,
+      "iqr": [
+        0.057,
+        0.145
+      ],
+      "win_tie_loss": "44/2/4"
+    },
+    {
+      "condition": "Twin randomized",
+      "first_call_mean": 0.662,
+      "last_call_mean": 0.521,
+      "median_diff": 0.171,
+      "iqr": [
+        0.114,
+        0.203
+      ],
+      "win_tie_loss": "47/0/3"
+    }
+  ],
+  "table_s16_action_block_depth": [
+    {
+      "condition": "Dojo",
+      "depth_A": [
+        0.605,
+        0.538
+      ],
+      "depth_B": [
+        0.589,
+        0.499
+      ],
+      "depth_C": [
+        0.508,
+        0.43
+      ],
+      "last_action_block": [
+        0.448,
+        0.438
+      ],
+      "action_head_input": [
+        0.794,
+        0.767
+      ]
+    },
+    {
+      "condition": "Twin standard",
+      "depth_A": [
+        0.509,
+        0.515
+      ],
+      "depth_B": [
+        0.656,
+        0.621
+      ],
+      "depth_C": [
+        0.632,
+        0.606
+      ],
+      "last_action_block": [
+        0.694,
+        0.676
+      ],
+      "action_head_input": [
+        0.803,
+        0.791
+      ]
+    },
+    {
+      "condition": "Casa365",
+      "depth_A": [
+        0.497,
+        0.573
+      ],
+      "depth_B": [
+        0.51,
+        0.545
+      ],
+      "depth_C": [
+        0.755,
+        0.755
+      ],
+      "last_action_block": [
+        0.825,
+        0.783
+      ],
+      "action_head_input": [
+        0.832,
+        0.811
+      ]
+    }
+  ],
+  "table_s17_same_call_readouts": [
+    {
+      "condition": "Dojo progress",
+      "readout": "Last action block",
+      "rho": 0.287,
+      "rbo": 0.107,
+      "regret": 4.83,
+      "exclusion": 4.83
+    },
+    {
+      "condition": "Dojo progress",
+      "readout": "Action-head input",
+      "rho": 0.756,
+      "rbo": 0.959,
+      "regret": 0.0,
+      "exclusion": 0.0
+    },
+    {
+      "condition": "Dojo progress",
+      "readout": "Native prediction",
+      "rho": 0.696,
+      "rbo": 0.155,
+      "regret": 19.4,
+      "exclusion": 4.83
+    },
+    {
+      "condition": "Dojo progress",
+      "readout": "Clean-action estimate",
+      "rho": 0.271,
+      "rbo": 0.224,
+      "regret": 21.23,
+      "exclusion": 0.0
+    },
+    {
+      "condition": "Dojo strict success",
+      "readout": "Last action block",
+      "rho": 0.331,
+      "rbo": 0.108,
+      "regret": 7.146,
+      "exclusion": 7.146
+    },
+    {
+      "condition": "Dojo strict success",
+      "readout": "Action-head input",
+      "rho": 0.756,
+      "rbo": 0.958,
+      "regret": 0.0,
+      "exclusion": 0.0
+    },
+    {
+      "condition": "Dojo strict success",
+      "readout": "Native prediction",
+      "rho": 0.719,
+      "rbo": 0.155,
+      "regret": 20.125,
+      "exclusion": 7.146
+    },
+    {
+      "condition": "Dojo strict success",
+      "readout": "Clean-action estimate",
+      "rho": 0.253,
+      "rbo": 0.225,
+      "regret": 21.667,
+      "exclusion": 0.0
+    },
+    {
+      "condition": "Twin standard",
+      "readout": "Last action block",
+      "rho": 0.691,
+      "rbo": 0.803,
+      "regret": 0.0,
+      "exclusion": 0.0
+    },
+    {
+      "condition": "Twin standard",
+      "readout": "Action-head input",
+      "rho": 0.773,
+      "rbo": 0.807,
+      "regret": 0.0,
+      "exclusion": 0.0
+    },
+    {
+      "condition": "Twin standard",
+      "readout": "Native prediction",
+      "rho": 0.727,
+      "rbo": 0.465,
+      "regret": 0.08,
+      "exclusion": 0.0
+    },
+    {
+      "condition": "Twin standard",
+      "readout": "Clean-action estimate",
+      "rho": 0.555,
+      "rbo": 0.803,
+      "regret": 0.0,
+      "exclusion": 0.0
+    },
+    {
+      "condition": "Twin randomized",
+      "readout": "Last action block",
+      "rho": 0.736,
+      "rbo": 0.937,
+      "regret": 0.0,
+      "exclusion": 0.0
+    },
+    {
+      "condition": "Twin randomized",
+      "readout": "Action-head input",
+      "rho": 0.809,
+      "rbo": 0.809,
+      "regret": 0.0,
+      "exclusion": 0.0
+    },
+    {
+      "condition": "Twin randomized",
+      "readout": "Native prediction",
+      "rho": 0.745,
+      "rbo": 0.348,
+      "regret": 0.5,
+      "exclusion": 0.0
+    },
+    {
+      "condition": "Twin randomized",
+      "readout": "Clean-action estimate",
+      "rho": 0.8,
+      "rbo": 0.812,
+      "regret": 0.0,
+      "exclusion": 0.0
+    },
+    {
+      "condition": "Casa365",
+      "readout": "Last action block",
+      "rho": 0.536,
+      "rbo": 0.809,
+      "regret": 0.0,
+      "exclusion": 0.0
+    },
+    {
+      "condition": "Casa365",
+      "readout": "Action-head input",
+      "rho": 0.464,
+      "rbo": 0.803,
+      "regret": 0.0,
+      "exclusion": 0.0
+    },
+    {
+      "condition": "Casa365",
+      "readout": "Native prediction",
+      "rho": -0.143,
+      "rbo": 0.136,
+      "regret": 33.5,
+      "exclusion": 33.5
+    },
+    {
+      "condition": "Casa365",
+      "readout": "Clean-action estimate",
+      "rho": -0.321,
+      "rbo": 0.12,
+      "regret": 33.5,
+      "exclusion": 33.5
+    },
+    {
+      "condition": "Coliseum I",
+      "readout": "Last action block",
+      "rho": 0.536,
+      "rbo": 0.309,
+      "regret": 7.464,
+      "exclusion": 2.774
+    },
+    {
+      "condition": "Coliseum I",
+      "readout": "Action-head input",
+      "rho": 0.821,
+      "rbo": 0.357,
+      "regret": 2.774,
+      "exclusion": 2.774
+    },
+    {
+      "condition": "Coliseum I",
+      "readout": "Native prediction",
+      "rho": 0.607,
+      "rbo": 0.309,
+      "regret": 7.464,
+      "exclusion": 0.0
+    },
+    {
+      "condition": "Coliseum I",
+      "readout": "Clean-action estimate",
+      "rho": 0.571,
+      "rbo": 0.918,
+      "regret": 0.0,
+      "exclusion": 0.0
+    },
+    {
+      "condition": "Coliseum M",
+      "readout": "Last action block",
+      "rho": 0.357,
+      "rbo": 0.787,
+      "regret": 0.0,
+      "exclusion": 0.0
+    },
+    {
+      "condition": "Coliseum M",
+      "readout": "Action-head input",
+      "rho": 0.786,
+      "rbo": 0.476,
+      "regret": 0.5,
+      "exclusion": 0.0
+    },
+    {
+      "condition": "Coliseum M",
+      "readout": "Native prediction",
+      "rho": 0.571,
+      "rbo": 0.809,
+      "regret": 0.0,
+      "exclusion": 0.0
+    },
+    {
+      "condition": "Coliseum M",
+      "readout": "Clean-action estimate",
+      "rho": 0.429,
+      "rbo": 0.912,
+      "regret": 0.0,
+      "exclusion": 0.0
+    },
+    {
+      "condition": "Coliseum S",
+      "readout": "Last action block",
+      "rho": 0.357,
+      "rbo": 0.267,
+      "regret": 26.876,
+      "exclusion": 14.167
+    },
+    {
+      "condition": "Coliseum S",
+      "readout": "Action-head input",
+      "rho": 0.714,
+      "rbo": 0.315,
+      "regret": 14.167,
+      "exclusion": 14.167
+    },
+    {
+      "condition": "Coliseum S",
+      "readout": "Native prediction",
+      "rho": 0.393,
+      "rbo": 0.148,
+      "regret": 34.056,
+      "exclusion": 26.876
+    },
+    {
+      "condition": "Coliseum S",
+      "readout": "Clean-action estimate",
+      "rho": 0.607,
+      "rbo": 0.918,
+      "regret": 0.0,
+      "exclusion": 0.0
+    },
+    {
+      "condition": "Coliseum R",
+      "readout": "Last action block",
+      "rho": 0.452,
+      "rbo": 0.308,
+      "regret": 10.135,
+      "exclusion": 5.439
+    },
+    {
+      "condition": "Coliseum R",
+      "readout": "Action-head input",
+      "rho": 0.405,
+      "rbo": 0.266,
+      "regret": 5.439,
+      "exclusion": 5.439
+    },
+    {
+      "condition": "Coliseum R",
+      "readout": "Native prediction",
+      "rho": 0.31,
+      "rbo": 0.26,
+      "regret": 10.135,
+      "exclusion": 0.0
+    },
+    {
+      "condition": "Coliseum R",
+      "readout": "Clean-action estimate",
+      "rho": 0.333,
+      "rbo": 0.286,
+      "regret": 5.439,
+      "exclusion": 5.439
+    }
+  ],
+  "table_s18_alignment_metrics": [
+    {
+      "condition": "Dojo",
+      "linear_cka": {
+        "rho": 0.783,
+        "rbo": 0.959,
+        "regret": 0.0,
+        "excl": 0.0
+      },
+      "mnn": {
+        "rho": 0.836,
+        "rbo": 0.959,
+        "regret": 0.0,
+        "excl": 0.0
+      },
+      "code_cknna": {
+        "rho": 0.839,
+        "rbo": 0.334,
+        "regret": 4.83,
+        "excl": 0.0
+      },
+      "paper_cknna": {
+        "rho": 0.86,
+        "rbo": 0.959,
+        "regret": 0.0,
+        "excl": 0.0
+      }
+    },
+    {
+      "condition": "Twin standard",
+      "linear_cka": {
+        "rho": 0.773,
+        "rbo": 0.807,
+        "regret": 0.0,
+        "excl": 0.0
+      },
+      "mnn": {
+        "rho": 0.618,
+        "rbo": 0.304,
+        "regret": 26.8,
+        "excl": 0.0
+      },
+      "code_cknna": {
+        "rho": 0.645,
+        "rbo": 0.804,
+        "regret": 0.0,
+        "excl": 0.0
+      },
+      "paper_cknna": {
+        "rho": 0.555,
+        "rbo": 0.304,
+        "regret": 26.8,
+        "excl": 0.0
+      }
+    },
+    {
+      "condition": "Twin randomized",
+      "linear_cka": {
+        "rho": 0.809,
+        "rbo": 0.809,
+        "regret": 0.0,
+        "excl": 0.0
+      },
+      "mnn": {
+        "rho": 0.809,
+        "rbo": 0.307,
+        "regret": 25.38,
+        "excl": 0.0
+      },
+      "code_cknna": {
+        "rho": 0.755,
+        "rbo": 0.806,
+        "regret": 0.0,
+        "excl": 0.0
+      },
+      "paper_cknna": {
+        "rho": 0.764,
+        "rbo": 0.307,
+        "regret": 25.38,
+        "excl": 0.0
+      }
+    },
+    {
+      "condition": "Casa365",
+      "linear_cka": {
+        "rho": 0.464,
+        "rbo": 0.803,
+        "regret": 0.0,
+        "excl": 0.0
+      },
+      "mnn": {
+        "rho": 0.464,
+        "rbo": 0.803,
+        "regret": 0.0,
+        "excl": 0.0
+      },
+      "code_cknna": {
+        "rho": 0.464,
+        "rbo": 0.803,
+        "regret": 0.0,
+        "excl": 0.0
+      },
+      "paper_cknna": {
+        "rho": 0.25,
+        "rbo": 0.787,
+        "regret": 0.0,
+        "excl": 0.0
+      }
+    },
+    {
+      "condition": "Coliseum I",
+      "linear_cka": {
+        "rho": 0.821,
+        "rbo": 0.357,
+        "regret": 2.77,
+        "excl": 2.77
+      },
+      "mnn": {
+        "rho": 0.857,
+        "rbo": 0.372,
+        "regret": 2.77,
+        "excl": 2.77
+      },
+      "code_cknna": {
+        "rho": 0.821,
+        "rbo": 0.357,
+        "regret": 2.77,
+        "excl": 2.77
+      },
+      "paper_cknna": {
+        "rho": 0.821,
+        "rbo": 0.357,
+        "regret": 2.77,
+        "excl": 2.77
+      }
+    },
+    {
+      "condition": "Coliseum M",
+      "linear_cka": {
+        "rho": 0.786,
+        "rbo": 0.476,
+        "regret": 0.5,
+        "excl": 0.0
+      },
+      "mnn": {
+        "rho": 0.786,
+        "rbo": 0.476,
+        "regret": 0.5,
+        "excl": 0.0
+      },
+      "code_cknna": {
+        "rho": 0.679,
+        "rbo": 0.434,
+        "regret": 0.5,
+        "excl": 0.0
+      },
+      "paper_cknna": {
+        "rho": 0.679,
+        "rbo": 0.434,
+        "regret": 0.5,
+        "excl": 0.0
+      }
+    },
+    {
+      "condition": "Coliseum S",
+      "linear_cka": {
+        "rho": 0.714,
+        "rbo": 0.315,
+        "regret": 14.17,
+        "excl": 14.17
+      },
+      "mnn": {
+        "rho": 0.893,
+        "rbo": 0.456,
+        "regret": 14.17,
+        "excl": 0.0
+      },
+      "code_cknna": {
+        "rho": 0.821,
+        "rbo": 0.44,
+        "regret": 14.17,
+        "excl": 0.0
+      },
+      "paper_cknna": {
+        "rho": 0.821,
+        "rbo": 0.44,
+        "regret": 14.17,
+        "excl": 0.0
+      }
+    },
+    {
+      "condition": "Coliseum R",
+      "linear_cka": {
+        "rho": 0.405,
+        "rbo": 0.266,
+        "regret": 5.44,
+        "excl": 5.44
+      },
+      "mnn": {
+        "rho": 0.881,
+        "rbo": 0.455,
+        "regret": 5.44,
+        "excl": 0.0
+      },
+      "code_cknna": {
+        "rho": 0.714,
+        "rbo": 0.323,
+        "regret": 5.44,
+        "excl": 5.44
+      },
+      "paper_cknna": {
+        "rho": 0.595,
+        "rbo": 0.308,
+        "regret": 5.44,
+        "excl": 5.44
+      }
+    }
+  ],
+  "table_s19_shuffled_pairing": [
+    {
+      "benchmark": "Dojo",
+      "regret_gain_original_H_pp": 18.22,
+      "regret_gain_equalized_H_pp": 0.0,
+      "rbo_gain_original_H": 0.922
+    },
+    {
+      "benchmark": "Twin",
+      "regret_gain_original_H_pp": 0.3,
+      "regret_gain_equalized_H_pp": 0.0,
+      "rbo_gain_original_H": 0.628
+    },
+    {
+      "benchmark": "Casa365",
+      "regret_gain_original_H_pp": 17.8,
+      "regret_gain_equalized_H_pp": 17.8,
+      "rbo_gain_original_H": 0.516
+    },
+    {
+      "benchmark": "Coliseum",
+      "regret_gain_original_H_pp": 7.61,
+      "regret_gain_equalized_H_pp": 0.0,
+      "rbo_gain_original_H": 0.219
+    },
+    {
+      "benchmark": "Equal benchmark mean",
+      "regret_gain_original_H_pp": 10.98,
+      "regret_gain_equalized_H_pp": 4.45,
+      "rbo_gain_original_H": 0.571
+    }
+  ],
+  "table_s20_groot_dojo_specialization": {
+    "model": "GR00T N1.7 on RoboDojo arx_x5_sim (embodiment_id=10, base vs 60k seed-0 specialized checkpoint)",
+    "measurements": [
+      {
+        "measurement": "Velocity response slope for scored-coordinate swaps",
+        "base": 6.87e-07,
+        "specialized": -1.00643
+      },
+      {
+        "measurement": "Normalized H response for complement-only swaps",
+        "base": 0.873044,
+        "specialized": 4.6e-05
+      },
+      {
+        "measurement": "Mixed-observation QH Align (U)",
+        "base": 0.47552,
+        "specialized": 0.998837
+      },
+      {
+        "measurement": "Relative squared deviation of velocity change",
+        "base": 1.000002,
+        "specialized": 0.000156
+      }
+    ]
+  },
+  "table_s27_archived_depth_pools": {
+    "Dojo": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      19,
+      22,
+      24,
+      29,
+      34
+    ],
+    "Twin standard": [
+      1,
+      2,
+      4,
+      5,
+      8,
+      9,
+      10,
+      11,
+      14,
+      18,
+      21,
+      28,
+      29,
+      31,
+      34,
+      35
+    ],
+    "Casa365": [
+      1,
+      4,
+      16,
+      25,
+      27,
+      29,
+      30,
+      32,
+      33,
+      35,
+      36,
+      37
+    ]
+  }
+}

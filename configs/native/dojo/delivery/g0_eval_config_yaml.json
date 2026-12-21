@@ -1,0 +1,465 @@
+{
+  "model": {
+    "pretrained_ckpt": "local",
+    "use_pretrained_norm_stats": false,
+    "model_weights_to_bf16": false,
+    "enable_bf16_training": true,
+    "use_torch_compile": false,
+    "find_unused_parameters": false,
+    "batch_size": 4,
+    "num_workers": 4,
+    "pin_memory": true,
+    "persistent_workers": true,
+    "max_epochs": 4,
+    "max_steps": null,
+    "grad_accumulation_steps": 1,
+    "use_8bit_optimizer": false,
+    "learning_rate": 2.5e-05,
+    "weight_decay": 0.01,
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "lr_scheduler_type": "cosine",
+    "warmup_steps": 1000,
+    "max_grad_norm": 1.0,
+    "use_ema": false,
+    "ema": {
+      "update_after_step": 0,
+      "power": 0.67
+    },
+    "use_sync_bn": false,
+    "tokenizer": {
+      "_target_": "galaxea_fm.models.galaxea_zero.paligemma.tokenizer.PaliGemmaTokenizer",
+      "tokenizer_params": {
+        "pretrained_model_name_or_path": "local",
+        "local_files_only": true,
+        "token": null
+      },
+      "pad_token_id": 0,
+      "image_token_index": 257152,
+      "max_text_tokens": 55,
+      "num_tokens_per_image": 256,
+      "num_input_images": 3
+    },
+    "model_arch": {
+      "_target_": "galaxea_fm.models.galaxea_zero.galaxea_zero_policy.GalaxeaZeroPolicy",
+      "model_name": "galaxea_fm.models.galaxea_zero.galaxea_zero_policy.GalaxeaZero",
+      "pretrained_model_path": "local",
+      "vla_training_strategy": "vla-full-train",
+      "backbone_lr_multiplier": 1.0,
+      "image_token_index": 257152,
+      "pad_token_id": 0,
+      "vocab_size": 257216,
+      "fill_padded_with_token": false,
+      "embed_token_key_prefix": "language_model.model.embed_tokens",
+      "cond_steps": 1,
+      "horizon_steps": 32,
+      "max_text_tokens": 55,
+      "num_input_images": 3,
+      "max_image_text_tokens": 823,
+      "final_action_clip_value": null,
+      "action_dim": 14,
+      "proprio_dim": 14,
+      "action_decoder_layers": 2,
+      "action_expert_adaptive_mode": null,
+      "flow_sampling": "beta",
+      "num_inference_steps": 10,
+      "vision": {
+        "name": "galaxea_fm.models.galaxea_zero.paligemma.siglip.SiglipVisionModel",
+        "key_prefix": "vision_tower",
+        "hidden_size": 1152,
+        "intermediate_size": 4304,
+        "num_hidden_layers": 27,
+        "num_attention_heads": 16,
+        "num_channels": 3,
+        "image_size": 224,
+        "patch_size": 14,
+        "layer_norm_eps": 1e-06,
+        "attention_dropout": 0.0,
+        "num_image_tokens": 256
+      },
+      "vision_projector": {
+        "name": "galaxea_fm.models.galaxea_zero.paligemma.siglip.PaliGemmaMultiModalProjector",
+        "key_prefix": "multi_modal_projector",
+        "vision_config": {
+          "hidden_size": 1152,
+          "projection_dim": 2048
+        }
+      },
+      "joint": {
+        "name": "galaxea_fm.models.galaxea_zero.joint_model.JointModel",
+        "key_prefix": "language_model.model",
+        "action_expert_adaptive_mode": null,
+        "module_names": {
+          "mlp": "galaxea_fm.models.galaxea_zero.paligemma.modules.GemmaMLP",
+          "norm": "galaxea_fm.models.galaxea_zero.paligemma.modules.GemmaRMSNorm",
+          "rope": "galaxea_fm.models.galaxea_zero.paligemma.modules.GemmaRotaryEmbedding"
+        },
+        "mixture": {
+          "vlm": {
+            "hidden_size": 2048,
+            "intermediate_size": 16384,
+            "use_final_norm": false,
+            "cache": true
+          },
+          "proprio": {
+            "hidden_size": 1024,
+            "intermediate_size": 4096,
+            "use_final_norm": true,
+            "cache": true,
+            "adaptive_mode": null
+          },
+          "action": {
+            "hidden_size": 1024,
+            "intermediate_size": 4096,
+            "use_final_norm": true,
+            "cache": false,
+            "adaptive_mode": null
+          }
+        },
+        "time_hidden_size": 256,
+        "num_hidden_layers": 18,
+        "num_attention_heads": 8,
+        "num_key_value_heads": 1,
+        "head_dim": 256,
+        "max_position_embeddings": 8192,
+        "rms_norm_eps": 1e-06,
+        "rope_theta": 10000.0,
+        "attention_bias": false,
+        "attention_dropout": 0.0
+      }
+    },
+    "model_meta": {
+      "norm_default_mode": "z-score",
+      "input_image_size": [
+        224,
+        224
+      ]
+    }
+  },
+  "data": {
+    "processor": {
+      "_target_": "galaxea_fm.processors.base_processor.BaseProcessor",
+      "shape_meta": {
+        "action": [
+          {
+            "key": "left_arm",
+            "lerobot_key": "action",
+            "slice": [
+              0,
+              6
+            ],
+            "raw_shape": 6,
+            "shape": 6
+          },
+          {
+            "key": "left_gripper",
+            "lerobot_key": "action",
+            "slice": [
+              6,
+              7
+            ],
+            "raw_shape": 1,
+            "shape": 1
+          },
+          {
+            "key": "right_arm",
+            "lerobot_key": "action",
+            "slice": [
+              7,
+              13
+            ],
+            "raw_shape": 6,
+            "shape": 6
+          },
+          {
+            "key": "right_gripper",
+            "lerobot_key": "action",
+            "slice": [
+              13,
+              14
+            ],
+            "raw_shape": 1,
+            "shape": 1
+          }
+        ],
+        "state": [
+          {
+            "key": "left_arm",
+            "lerobot_key": "observation.state",
+            "slice": [
+              0,
+              6
+            ],
+            "raw_shape": 6,
+            "shape": 6
+          },
+          {
+            "key": "left_gripper",
+            "lerobot_key": "observation.state",
+            "slice": [
+              6,
+              7
+            ],
+            "raw_shape": 1,
+            "shape": 1
+          },
+          {
+            "key": "right_arm",
+            "lerobot_key": "observation.state",
+            "slice": [
+              7,
+              13
+            ],
+            "raw_shape": 6,
+            "shape": 6
+          },
+          {
+            "key": "right_gripper",
+            "lerobot_key": "observation.state",
+            "slice": [
+              13,
+              14
+            ],
+            "raw_shape": 1,
+            "shape": 1
+          }
+        ],
+        "images": [
+          {
+            "key": "cam_high",
+            "raw_shape": [
+              3,
+              480,
+              640
+            ],
+            "shape": [
+              3,
+              224,
+              224
+            ]
+          },
+          {
+            "key": "cam_left_wrist",
+            "raw_shape": [
+              3,
+              480,
+              640
+            ],
+            "shape": [
+              3,
+              224,
+              224
+            ]
+          },
+          {
+            "key": "cam_right_wrist",
+            "raw_shape": [
+              3,
+              480,
+              640
+            ],
+            "shape": [
+              3,
+              224,
+              224
+            ]
+          }
+        ]
+      },
+      "num_obs_steps": 1,
+      "num_output_cameras": 3,
+      "action_output_dim": 14,
+      "proprio_output_dim": 14,
+      "action_state_transforms": [
+        {
+          "_target_": "galaxea_fm.transforms.relative_action.RelativeJointTransform",
+          "keys": [
+            "left_arm",
+            "right_arm"
+          ]
+        }
+      ],
+      "use_stepwise_action_norm": true,
+      "norm_default_mode": "z-score",
+      "norm_exception_mode": {
+        "action": {
+          "left_gripper": "0/1",
+          "right_gripper": "0/1"
+        }
+      },
+      "action_state_merger": {
+        "_target_": "galaxea_fm.transforms.action_state_merger.ConcatLeftAlign"
+      },
+      "train_transforms": {
+        "cam_high": [
+          {
+            "_target_": "torchvision.transforms.Resize",
+            "size": [
+              224,
+              224
+            ]
+          },
+          {
+            "_target_": "galaxea_fm.transforms.image.ToTensor"
+          },
+          {
+            "_target_": "torchvision.transforms.Normalize",
+            "mean": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "std": [
+              0.5,
+              0.5,
+              0.5
+            ]
+          }
+        ],
+        "cam_left_wrist": [
+          {
+            "_target_": "torchvision.transforms.Resize",
+            "size": [
+              224,
+              224
+            ]
+          },
+          {
+            "_target_": "galaxea_fm.transforms.image.ToTensor"
+          },
+          {
+            "_target_": "torchvision.transforms.Normalize",
+            "mean": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "std": [
+              0.5,
+              0.5,
+              0.5
+            ]
+          }
+        ],
+        "cam_right_wrist": [
+          {
+            "_target_": "torchvision.transforms.Resize",
+            "size": [
+              224,
+              224
+            ]
+          },
+          {
+            "_target_": "galaxea_fm.transforms.image.ToTensor"
+          },
+          {
+            "_target_": "torchvision.transforms.Normalize",
+            "mean": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "std": [
+              0.5,
+              0.5,
+              0.5
+            ]
+          }
+        ]
+      },
+      "val_transforms": {
+        "cam_high": [
+          {
+            "_target_": "torchvision.transforms.Resize",
+            "size": [
+              224,
+              224
+            ]
+          },
+          {
+            "_target_": "galaxea_fm.transforms.image.ToTensor"
+          },
+          {
+            "_target_": "torchvision.transforms.Normalize",
+            "mean": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "std": [
+              0.5,
+              0.5,
+              0.5
+            ]
+          }
+        ],
+        "cam_left_wrist": [
+          {
+            "_target_": "torchvision.transforms.Resize",
+            "size": [
+              224,
+              224
+            ]
+          },
+          {
+            "_target_": "galaxea_fm.transforms.image.ToTensor"
+          },
+          {
+            "_target_": "torchvision.transforms.Normalize",
+            "mean": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "std": [
+              0.5,
+              0.5,
+              0.5
+            ]
+          }
+        ],
+        "cam_right_wrist": [
+          {
+            "_target_": "torchvision.transforms.Resize",
+            "size": [
+              224,
+              224
+            ]
+          },
+          {
+            "_target_": "galaxea_fm.transforms.image.ToTensor"
+          },
+          {
+            "_target_": "torchvision.transforms.Normalize",
+            "mean": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "std": [
+              0.5,
+              0.5,
+              0.5
+            ]
+          }
+        ]
+      },
+      "drop_high_level_prob": 1.0,
+      "use_zh_instruction": false,
+      "tokenizer": {
+        "_target_": "galaxea_fm.models.galaxea_zero.paligemma.tokenizer.PaliGemmaTokenizer",
+        "tokenizer_params": {
+          "pretrained_model_name_or_path": "local",
+          "local_files_only": true
+        },
+        "pad_token_id": 0,
+        "image_token_index": 257152,
+        "max_text_tokens": 55,
+        "num_tokens_per_image": 256,
+        "num_input_images": 3
+      }
+    }
+  }
+}

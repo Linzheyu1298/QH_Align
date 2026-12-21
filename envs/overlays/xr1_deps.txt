@@ -1,0 +1,9 @@
+addict==2.4.0
+liger_kernel==0.6.5
+lightning==2.5.3
+mmengine==0.10.7
+pynvvideocodec==2.2.3
+termcolor==3.1.0
+tokenizers==0.22.1
+transformers==4.57.1
+yapf==0.43.0

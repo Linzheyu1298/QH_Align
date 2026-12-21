@@ -1,0 +1,4853 @@
+{
+  "benchmark": "robodojo",
+  "embodiment": "arx_x5_sim",
+  "metric": "task_success_rate_and_progress_percent",
+  "strict_task_count": 34,
+  "nominal_task_count": 42,
+  "model_ids": [1, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 22, 24, 34, 47, 50, 56],
+  "model_names": {
+    "1": "pi0.5",
+    "3": "MolmoAct2",
+    "4": "pi0",
+    "5": "GR00T N1.7",
+    "6": "SmolVLA (single-task)",
+    "8": "InternVLA-A1",
+    "9": "Galaxea G0",
+    "10": "InternVLA-A1.5",
+    "11": "Galaxea G0.5",
+    "12": "GO-1",
+    "13": "DM0",
+    "14": "Spatial Forcing",
+    "15": "KinRT",
+    "16": "Xiaomi-Robotics-1",
+    "17": "DM0.5-MEM",
+    "19": "Xiaomi-Robotics-0",
+    "22": "RDT",
+    "24": "H-RDT",
+    "34": "ABot-M0",
+    "47": "StarVLA-GR00T",
+    "50": "Hy-Embodied-0.5-VLA",
+    "56": "LingBot-VLA"
+  },
+  "task_categories": {
+    "Generalization": [
+      "arrange_largest_number",
+      "fold_clothes",
+      "hang_mugs",
+      "make_toast",
+      "pack_objects_into_box",
+      "pour_liquid_into_cup",
+      "push_T",
+      "sort_nesting_dolls_by_size",
+      "stack_blocks",
+      "stack_bowls",
+      "store_laptop_and_headphones",
+      "sweep_blocks"
+    ],
+    "Precision": [
+      "build_tower",
+      "deposit_coin",
+      "fasten_screws",
+      "insert_key",
+      "insert_tubes",
+      "play_Xylophone",
+      "plug_in_charger",
+      "pour_balls_into_vase"
+    ],
+    "Long-Horizon": [
+      "classify_objects",
+      "fill_egg_holder",
+      "fill_pen_holder",
+      "make_kong",
+      "organize_table",
+      "play_stacking_toy",
+      "play_tic_tac_toe",
+      "put_bottles_into_dustbin"
+    ],
+    "Memory": [
+      "cover_blocks",
+      "imitate_sorting_sequence",
+      "match_and_pick_from_conveyor",
+      "press_by_number",
+      "swap_T",
+      "swap_blocks"
+    ]
+  },
+  "open_ended_tasks": [
+    "align_blocks",
+    "classify_objects_by_language",
+    "general_pickup",
+    "pick_from_conveyor_by_image",
+    "pour_by_language",
+    "solve_equation",
+    "stack_blocks_by_language",
+    "store_tools_in_toolbox"
+  ],
+  "aggregation_rule": "For Generalization tasks, strict success and progress equal the mean of <task> and <task>_random; for Precision, Long-Horizon, and Memory tasks, the single <task> entry is used.",
+  "models": {
+    "1": {
+      "align_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "arrange_largest_number": {
+        "score": 5.13,
+        "successRate": 1.33
+      },
+      "arrange_largest_number_random": {
+        "score": 0.4,
+        "successRate": 0
+      },
+      "build_tower": {
+        "score": 37.73,
+        "successRate": 24
+      },
+      "classify_objects": {
+        "score": 24.67,
+        "successRate": 12.67
+      },
+      "classify_objects_by_language": {
+        "score": 0.6,
+        "successRate": 0
+      },
+      "cover_blocks": {
+        "score": 19.07,
+        "successRate": 13.33
+      },
+      "deposit_coin": {
+        "score": 3.2,
+        "successRate": 0.67
+      },
+      "fasten_screws": {
+        "score": 15.13,
+        "successRate": 2.67
+      },
+      "fill_egg_holder": {
+        "score": 2.23,
+        "successRate": 0
+      },
+      "fill_pen_holder": {
+        "score": 23.23,
+        "successRate": 7.33
+      },
+      "fold_clothes": {
+        "score": 48,
+        "successRate": 38.67
+      },
+      "fold_clothes_random": {
+        "score": 16.53,
+        "successRate": 9.33
+      },
+      "general_pickup": {
+        "score": 12,
+        "successRate": 12
+      },
+      "hang_mugs": {
+        "score": 9.53,
+        "successRate": 0
+      },
+      "hang_mugs_random": {
+        "score": 5,
+        "successRate": 0
+      },
+      "imitate_sorting_sequence": {
+        "score": 1.6,
+        "successRate": 0
+      },
+      "insert_key": {
+        "score": 11.9,
+        "successRate": 0
+      },
+      "insert_tubes": {
+        "score": 17.87,
+        "successRate": 3.33
+      },
+      "make_kong": {
+        "score": 26.67,
+        "successRate": 26.67
+      },
+      "make_toast": {
+        "score": 9.33,
+        "successRate": 1.33
+      },
+      "make_toast_random": {
+        "score": 2.67,
+        "successRate": 0
+      },
+      "match_and_pick_from_conveyor": {
+        "score": 14,
+        "successRate": 14
+      },
+      "organize_table": {
+        "score": 23.33,
+        "successRate": 0
+      },
+      "pack_objects_into_box": {
+        "score": 22.8,
+        "successRate": 4
+      },
+      "pack_objects_into_box_random": {
+        "score": 15.4,
+        "successRate": 1.33
+      },
+      "pick_from_conveyor_by_image": {
+        "score": 1.33,
+        "successRate": 1.33
+      },
+      "play_Xylophone": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_stacking_toy": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_tic_tac_toe": {
+        "score": 8.23,
+        "successRate": 1.33
+      },
+      "plug_in_charger": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_balls_into_vase": {
+        "score": 13.33,
+        "successRate": 13.33
+      },
+      "pour_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_liquid_into_cup": {
+        "score": 28,
+        "successRate": 28
+      },
+      "pour_liquid_into_cup_random": {
+        "score": 1.33,
+        "successRate": 1.33
+      },
+      "press_by_number": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "put_bottles_into_dustbin": {
+        "score": 79.93,
+        "successRate": 69.33
+      },
+      "solve_equation": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sort_nesting_dolls_by_size": {
+        "score": 10.67,
+        "successRate": 10.67
+      },
+      "sort_nesting_dolls_by_size_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_blocks": {
+        "score": 22.53,
+        "successRate": 13.33
+      },
+      "stack_blocks_by_language": {
+        "score": 1.73,
+        "successRate": 0
+      },
+      "stack_blocks_random": {
+        "score": 1.2,
+        "successRate": 0
+      },
+      "stack_bowls": {
+        "score": 76,
+        "successRate": 72
+      },
+      "stack_bowls_random": {
+        "score": 14.2,
+        "successRate": 4
+      },
+      "store_laptop_and_headphones": {
+        "score": 19.2,
+        "successRate": 9.33
+      },
+      "store_laptop_and_headphones_random": {
+        "score": 13.07,
+        "successRate": 1.33
+      },
+      "store_tools_in_toolbox": {
+        "score": 0.17,
+        "successRate": 0
+      },
+      "swap_T": {
+        "score": 0.67,
+        "successRate": 0.67
+      },
+      "swap_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sweep_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sweep_blocks_random": {
+        "score": 0,
+        "successRate": 0
+      }
+    },
+    "3": {
+      "align_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "arrange_largest_number": {
+        "score": 3.73,
+        "successRate": 1.33
+      },
+      "arrange_largest_number_random": {
+        "score": 0.27,
+        "successRate": 0
+      },
+      "build_tower": {
+        "score": 23.73,
+        "successRate": 8
+      },
+      "classify_objects": {
+        "score": 12.87,
+        "successRate": 4.67
+      },
+      "classify_objects_by_language": {
+        "score": 2.27,
+        "successRate": 0
+      },
+      "cover_blocks": {
+        "score": 14.4,
+        "successRate": 9.33
+      },
+      "deposit_coin": {
+        "score": 0.53,
+        "successRate": 0
+      },
+      "fasten_screws": {
+        "score": 8.6,
+        "successRate": 0
+      },
+      "fill_egg_holder": {
+        "score": 3.8,
+        "successRate": 0
+      },
+      "fill_pen_holder": {
+        "score": 9.33,
+        "successRate": 0.67
+      },
+      "fold_clothes": {
+        "score": 32.53,
+        "successRate": 22.67
+      },
+      "fold_clothes_random": {
+        "score": 29.87,
+        "successRate": 24
+      },
+      "general_pickup": {
+        "score": 35.33,
+        "successRate": 35.33
+      },
+      "hang_mugs": {
+        "score": 6.07,
+        "successRate": 0
+      },
+      "hang_mugs_random": {
+        "score": 3,
+        "successRate": 0
+      },
+      "imitate_sorting_sequence": {
+        "score": 0.8,
+        "successRate": 0
+      },
+      "insert_key": {
+        "score": 11.2,
+        "successRate": 0
+      },
+      "insert_tubes": {
+        "score": 25.33,
+        "successRate": 10
+      },
+      "make_kong": {
+        "score": 0,
+        "successRate": 0
+      },
+      "make_toast": {
+        "score": 7.33,
+        "successRate": 0
+      },
+      "make_toast_random": {
+        "score": 5.33,
+        "successRate": 0
+      },
+      "match_and_pick_from_conveyor": {
+        "score": 18,
+        "successRate": 18
+      },
+      "organize_table": {
+        "score": 31.67,
+        "successRate": 2
+      },
+      "pack_objects_into_box": {
+        "score": 10.2,
+        "successRate": 0
+      },
+      "pack_objects_into_box_random": {
+        "score": 5.93,
+        "successRate": 0
+      },
+      "pick_from_conveyor_by_image": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_Xylophone": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_stacking_toy": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_tic_tac_toe": {
+        "score": 0.93,
+        "successRate": 0
+      },
+      "plug_in_charger": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_balls_into_vase": {
+        "score": 18,
+        "successRate": 18
+      },
+      "pour_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_liquid_into_cup": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_liquid_into_cup_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "press_by_number": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "put_bottles_into_dustbin": {
+        "score": 62.97,
+        "successRate": 48.67
+      },
+      "solve_equation": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sort_nesting_dolls_by_size": {
+        "score": 8,
+        "successRate": 8
+      },
+      "sort_nesting_dolls_by_size_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_blocks": {
+        "score": 7.73,
+        "successRate": 1.33
+      },
+      "stack_blocks_by_language": {
+        "score": 0.27,
+        "successRate": 0
+      },
+      "stack_blocks_random": {
+        "score": 0.2,
+        "successRate": 0
+      },
+      "stack_bowls": {
+        "score": 49.73,
+        "successRate": 45.33
+      },
+      "stack_bowls_random": {
+        "score": 3.6,
+        "successRate": 0
+      },
+      "store_laptop_and_headphones": {
+        "score": 25.07,
+        "successRate": 9.33
+      },
+      "store_laptop_and_headphones_random": {
+        "score": 6.13,
+        "successRate": 0
+      },
+      "store_tools_in_toolbox": {
+        "score": 0.17,
+        "successRate": 0
+      },
+      "swap_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "swap_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sweep_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sweep_blocks_random": {
+        "score": 0,
+        "successRate": 0
+      }
+    },
+    "4": {
+      "align_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "arrange_largest_number": {
+        "score": 0.2,
+        "successRate": 0
+      },
+      "arrange_largest_number_random": {
+        "score": 0.07,
+        "successRate": 0
+      },
+      "build_tower": {
+        "score": 12.6,
+        "successRate": 4
+      },
+      "classify_objects": {
+        "score": 0.9,
+        "successRate": 0
+      },
+      "classify_objects_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "cover_blocks": {
+        "score": 13.87,
+        "successRate": 6
+      },
+      "deposit_coin": {
+        "score": 0.27,
+        "successRate": 0
+      },
+      "fasten_screws": {
+        "score": 0.67,
+        "successRate": 0
+      },
+      "fill_egg_holder": {
+        "score": 1.73,
+        "successRate": 0
+      },
+      "fill_pen_holder": {
+        "score": 2.97,
+        "successRate": 0
+      },
+      "fold_clothes": {
+        "score": 26.93,
+        "successRate": 21.33
+      },
+      "fold_clothes_random": {
+        "score": 2.67,
+        "successRate": 1.33
+      },
+      "general_pickup": {
+        "score": 2,
+        "successRate": 2
+      },
+      "hang_mugs": {
+        "score": 2.13,
+        "successRate": 0
+      },
+      "hang_mugs_random": {
+        "score": 0.8,
+        "successRate": 0
+      },
+      "imitate_sorting_sequence": {
+        "score": 0.3,
+        "successRate": 0
+      },
+      "insert_key": {
+        "score": 6.4,
+        "successRate": 0
+      },
+      "insert_tubes": {
+        "score": 6.53,
+        "successRate": 0
+      },
+      "make_kong": {
+        "score": 9.33,
+        "successRate": 9.33
+      },
+      "make_toast": {
+        "score": 2.33,
+        "successRate": 0
+      },
+      "make_toast_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "match_and_pick_from_conveyor": {
+        "score": 6,
+        "successRate": 6
+      },
+      "organize_table": {
+        "score": 7.17,
+        "successRate": 0
+      },
+      "pack_objects_into_box": {
+        "score": 3.8,
+        "successRate": 0
+      },
+      "pack_objects_into_box_random": {
+        "score": 1,
+        "successRate": 0
+      },
+      "pick_from_conveyor_by_image": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_Xylophone": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_stacking_toy": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_tic_tac_toe": {
+        "score": 2.53,
+        "successRate": 0
+      },
+      "plug_in_charger": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_balls_into_vase": {
+        "score": 2,
+        "successRate": 2
+      },
+      "pour_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_liquid_into_cup": {
+        "score": 6.67,
+        "successRate": 6.67
+      },
+      "pour_liquid_into_cup_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "press_by_number": {
+        "score": 0.67,
+        "successRate": 0.67
+      },
+      "push_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "put_bottles_into_dustbin": {
+        "score": 24.9,
+        "successRate": 6.67
+      },
+      "solve_equation": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sort_nesting_dolls_by_size": {
+        "score": 2.67,
+        "successRate": 2.67
+      },
+      "sort_nesting_dolls_by_size_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_blocks": {
+        "score": 4.73,
+        "successRate": 1.33
+      },
+      "stack_blocks_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_blocks_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_bowls": {
+        "score": 32.67,
+        "successRate": 26.67
+      },
+      "stack_bowls_random": {
+        "score": 1.6,
+        "successRate": 0
+      },
+      "store_laptop_and_headphones": {
+        "score": 4,
+        "successRate": 0
+      },
+      "store_laptop_and_headphones_random": {
+        "score": 2.4,
+        "successRate": 1.33
+      },
+      "store_tools_in_toolbox": {
+        "score": 0,
+        "successRate": 0
+      },
+      "swap_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "swap_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sweep_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sweep_blocks_random": {
+        "score": 0,
+        "successRate": 0
+      }
+    },
+    "5": {
+      "align_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "arrange_largest_number": {
+        "score": 0.13,
+        "successRate": 0
+      },
+      "arrange_largest_number_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "build_tower": {
+        "score": 0.73,
+        "successRate": 0
+      },
+      "classify_objects": {
+        "score": 2.77,
+        "successRate": 0
+      },
+      "classify_objects_by_language": {
+        "score": 0.13,
+        "successRate": 0
+      },
+      "cover_blocks": {
+        "score": 0.97,
+        "successRate": 0
+      },
+      "deposit_coin": {
+        "score": 3.2,
+        "successRate": 1.33
+      },
+      "fasten_screws": {
+        "score": 0.4,
+        "successRate": 0
+      },
+      "fill_egg_holder": {
+        "score": 1.17,
+        "successRate": 0
+      },
+      "fill_pen_holder": {
+        "score": 7.4,
+        "successRate": 1.33
+      },
+      "fold_clothes": {
+        "score": 4.8,
+        "successRate": 2.67
+      },
+      "fold_clothes_random": {
+        "score": 0.27,
+        "successRate": 0
+      },
+      "general_pickup": {
+        "score": 1.33,
+        "successRate": 1.33
+      },
+      "hang_mugs": {
+        "score": 1.8,
+        "successRate": 0
+      },
+      "hang_mugs_random": {
+        "score": 0.6,
+        "successRate": 0
+      },
+      "imitate_sorting_sequence": {
+        "score": 0.03,
+        "successRate": 0
+      },
+      "insert_key": {
+        "score": 8.5,
+        "successRate": 0
+      },
+      "insert_tubes": {
+        "score": 3.47,
+        "successRate": 0
+      },
+      "make_kong": {
+        "score": 0,
+        "successRate": 0
+      },
+      "make_toast": {
+        "score": 2.33,
+        "successRate": 0
+      },
+      "make_toast_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "match_and_pick_from_conveyor": {
+        "score": 5.33,
+        "successRate": 5.33
+      },
+      "organize_table": {
+        "score": 8.5,
+        "successRate": 0
+      },
+      "pack_objects_into_box": {
+        "score": 1.2,
+        "successRate": 0
+      },
+      "pack_objects_into_box_random": {
+        "score": 0.53,
+        "successRate": 0
+      },
+      "pick_from_conveyor_by_image": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_Xylophone": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_stacking_toy": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_tic_tac_toe": {
+        "score": 1.6,
+        "successRate": 0
+      },
+      "plug_in_charger": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_balls_into_vase": {
+        "score": 4,
+        "successRate": 4
+      },
+      "pour_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_liquid_into_cup": {
+        "score": 9.33,
+        "successRate": 9.33
+      },
+      "pour_liquid_into_cup_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "press_by_number": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "put_bottles_into_dustbin": {
+        "score": 44.97,
+        "successRate": 27.33
+      },
+      "solve_equation": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sort_nesting_dolls_by_size": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sort_nesting_dolls_by_size_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_blocks": {
+        "score": 0.2,
+        "successRate": 0
+      },
+      "stack_blocks_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_blocks_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_bowls": {
+        "score": 22.53,
+        "successRate": 17.33
+      },
+      "stack_bowls_random": {
+        "score": 0.4,
+        "successRate": 0
+      },
+      "store_laptop_and_headphones": {
+        "score": 5.33,
+        "successRate": 0
+      },
+      "store_laptop_and_headphones_random": {
+        "score": 2.4,
+        "successRate": 0
+      },
+      "store_tools_in_toolbox": {
+        "score": 0,
+        "successRate": 0
+      },
+      "swap_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "swap_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sweep_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sweep_blocks_random": {
+        "score": 0,
+        "successRate": 0
+      }
+    },
+    "6": {
+      "arrange_largest_number": {
+        "score": 0.07,
+        "successRate": 0
+      },
+      "arrange_largest_number_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "build_tower": {
+        "score": 5.73,
+        "successRate": 0.67
+      },
+      "classify_objects": {
+        "score": 0.1,
+        "successRate": 0
+      },
+      "cover_blocks": {
+        "score": 10.03,
+        "successRate": 4.67
+      },
+      "deposit_coin": {
+        "score": 0.4,
+        "successRate": 0
+      },
+      "fasten_screws": {
+        "score": 0,
+        "successRate": 0
+      },
+      "fill_egg_holder": {
+        "score": 0.13,
+        "successRate": 0
+      },
+      "fill_pen_holder": {
+        "score": 1.27,
+        "successRate": 0
+      },
+      "fold_clothes": {
+        "score": 16.53,
+        "successRate": 14.67
+      },
+      "fold_clothes_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "hang_mugs": {
+        "score": 1.13,
+        "successRate": 0
+      },
+      "hang_mugs_random": {
+        "score": 0.2,
+        "successRate": 0
+      },
+      "imitate_sorting_sequence": {
+        "score": 0.07,
+        "successRate": 0
+      },
+      "insert_key": {
+        "score": 6.4,
+        "successRate": 0
+      },
+      "insert_tubes": {
+        "score": 9.07,
+        "successRate": 0.67
+      },
+      "make_kong": {
+        "score": 2,
+        "successRate": 2
+      },
+      "make_toast": {
+        "score": 2.67,
+        "successRate": 0
+      },
+      "make_toast_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "match_and_pick_from_conveyor": {
+        "score": 10,
+        "successRate": 10
+      },
+      "organize_table": {
+        "score": 1.5,
+        "successRate": 0
+      },
+      "pack_objects_into_box": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pack_objects_into_box_random": {
+        "score": 0.27,
+        "successRate": 0
+      },
+      "play_Xylophone": {
+        "score": 0.67,
+        "successRate": 0.67
+      },
+      "play_stacking_toy": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_tic_tac_toe": {
+        "score": 1,
+        "successRate": 0
+      },
+      "plug_in_charger": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_balls_into_vase": {
+        "score": 0.67,
+        "successRate": 0.67
+      },
+      "pour_liquid_into_cup": {
+        "score": 10.67,
+        "successRate": 10.67
+      },
+      "pour_liquid_into_cup_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "press_by_number": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "put_bottles_into_dustbin": {
+        "score": 3.73,
+        "successRate": 0
+      },
+      "sort_nesting_dolls_by_size": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sort_nesting_dolls_by_size_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_blocks": {
+        "score": 0.2,
+        "successRate": 0
+      },
+      "stack_blocks_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_bowls": {
+        "score": 6.8,
+        "successRate": 4
+      },
+      "stack_bowls_random": {
+        "score": 0.6,
+        "successRate": 0
+      },
+      "store_laptop_and_headphones": {
+        "score": 1.33,
+        "successRate": 0
+      },
+      "store_laptop_and_headphones_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "swap_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "swap_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sweep_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sweep_blocks_random": {
+        "score": 0,
+        "successRate": 0
+      }
+    },
+    "8": {
+      "align_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "arrange_largest_number": {
+        "score": 0.47,
+        "successRate": 0
+      },
+      "arrange_largest_number_random": {
+        "score": 0.07,
+        "successRate": 0
+      },
+      "build_tower": {
+        "score": 8.53,
+        "successRate": 3.33
+      },
+      "classify_objects": {
+        "score": 0.8,
+        "successRate": 0
+      },
+      "classify_objects_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "cover_blocks": {
+        "score": 1.93,
+        "successRate": 0.67
+      },
+      "deposit_coin": {
+        "score": 0.67,
+        "successRate": 0
+      },
+      "fasten_screws": {
+        "score": 0.13,
+        "successRate": 0
+      },
+      "fill_egg_holder": {
+        "score": 0.73,
+        "successRate": 0
+      },
+      "fill_pen_holder": {
+        "score": 0.4,
+        "successRate": 0
+      },
+      "fold_clothes": {
+        "score": 21.33,
+        "successRate": 14.67
+      },
+      "fold_clothes_random": {
+        "score": 0.27,
+        "successRate": 0
+      },
+      "general_pickup": {
+        "score": 1.33,
+        "successRate": 1.33
+      },
+      "hang_mugs": {
+        "score": 1.4,
+        "successRate": 0
+      },
+      "hang_mugs_random": {
+        "score": 1,
+        "successRate": 0
+      },
+      "imitate_sorting_sequence": {
+        "score": 0.2,
+        "successRate": 0
+      },
+      "insert_key": {
+        "score": 5.5,
+        "successRate": 0
+      },
+      "insert_tubes": {
+        "score": 5.2,
+        "successRate": 0
+      },
+      "make_kong": {
+        "score": 2,
+        "successRate": 2
+      },
+      "make_toast": {
+        "score": 0.67,
+        "successRate": 0
+      },
+      "make_toast_random": {
+        "score": 0.33,
+        "successRate": 0
+      },
+      "match_and_pick_from_conveyor": {
+        "score": 7.33,
+        "successRate": 7.33
+      },
+      "organize_table": {
+        "score": 3.5,
+        "successRate": 0
+      },
+      "pack_objects_into_box": {
+        "score": 1.13,
+        "successRate": 0
+      },
+      "pack_objects_into_box_random": {
+        "score": 0.6,
+        "successRate": 0
+      },
+      "pick_from_conveyor_by_image": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_Xylophone": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_stacking_toy": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_tic_tac_toe": {
+        "score": 1,
+        "successRate": 0
+      },
+      "plug_in_charger": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_balls_into_vase": {
+        "score": 4,
+        "successRate": 4
+      },
+      "pour_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_liquid_into_cup": {
+        "score": 2.67,
+        "successRate": 2.67
+      },
+      "pour_liquid_into_cup_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "press_by_number": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "put_bottles_into_dustbin": {
+        "score": 29.87,
+        "successRate": 7.33
+      },
+      "solve_equation": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sort_nesting_dolls_by_size": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sort_nesting_dolls_by_size_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_blocks": {
+        "score": 2.8,
+        "successRate": 0
+      },
+      "stack_blocks_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_blocks_random": {
+        "score": 0.2,
+        "successRate": 0
+      },
+      "stack_bowls": {
+        "score": 31.67,
+        "successRate": 26.67
+      },
+      "stack_bowls_random": {
+        "score": 1.8,
+        "successRate": 0
+      },
+      "store_laptop_and_headphones": {
+        "score": 0.53,
+        "successRate": 0
+      },
+      "store_laptop_and_headphones_random": {
+        "score": 1.87,
+        "successRate": 0
+      },
+      "store_tools_in_toolbox": {
+        "score": 0,
+        "successRate": 0
+      },
+      "swap_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "swap_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sweep_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sweep_blocks_random": {
+        "score": 0,
+        "successRate": 0
+      }
+    },
+    "9": {
+      "align_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "arrange_largest_number": {
+        "score": 0.27,
+        "successRate": 0
+      },
+      "arrange_largest_number_random": {
+        "score": 0.07,
+        "successRate": 0
+      },
+      "build_tower": {
+        "score": 17.47,
+        "successRate": 8
+      },
+      "classify_objects": {
+        "score": 4.27,
+        "successRate": 1.33
+      },
+      "classify_objects_by_language": {
+        "score": 0.07,
+        "successRate": 0
+      },
+      "cover_blocks": {
+        "score": 10.9,
+        "successRate": 3.33
+      },
+      "deposit_coin": {
+        "score": 1.33,
+        "successRate": 0
+      },
+      "fasten_screws": {
+        "score": 0.93,
+        "successRate": 0
+      },
+      "fill_egg_holder": {
+        "score": 2,
+        "successRate": 0
+      },
+      "fill_pen_holder": {
+        "score": 12.33,
+        "successRate": 1.33
+      },
+      "fold_clothes": {
+        "score": 19.47,
+        "successRate": 16
+      },
+      "fold_clothes_random": {
+        "score": 1.6,
+        "successRate": 1.33
+      },
+      "general_pickup": {
+        "score": 5.33,
+        "successRate": 5.33
+      },
+      "hang_mugs": {
+        "score": 6.87,
+        "successRate": 0
+      },
+      "hang_mugs_random": {
+        "score": 0.6,
+        "successRate": 0
+      },
+      "imitate_sorting_sequence": {
+        "score": 0.1,
+        "successRate": 0
+      },
+      "insert_key": {
+        "score": 9.6,
+        "successRate": 0
+      },
+      "insert_tubes": {
+        "score": 21.47,
+        "successRate": 8.67
+      },
+      "make_kong": {
+        "score": 8.67,
+        "successRate": 8.67
+      },
+      "make_toast": {
+        "score": 5.67,
+        "successRate": 0
+      },
+      "make_toast_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "match_and_pick_from_conveyor": {
+        "score": 8,
+        "successRate": 8
+      },
+      "organize_table": {
+        "score": 21,
+        "successRate": 0
+      },
+      "pack_objects_into_box": {
+        "score": 4.2,
+        "successRate": 0
+      },
+      "pack_objects_into_box_random": {
+        "score": 0.53,
+        "successRate": 0
+      },
+      "pick_from_conveyor_by_image": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_Xylophone": {
+        "score": 5.33,
+        "successRate": 5.33
+      },
+      "play_stacking_toy": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_tic_tac_toe": {
+        "score": 3.2,
+        "successRate": 0
+      },
+      "plug_in_charger": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_balls_into_vase": {
+        "score": 8.67,
+        "successRate": 8.67
+      },
+      "pour_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_liquid_into_cup": {
+        "score": 12,
+        "successRate": 12
+      },
+      "pour_liquid_into_cup_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "press_by_number": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "put_bottles_into_dustbin": {
+        "score": 49.37,
+        "successRate": 33.33
+      },
+      "solve_equation": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sort_nesting_dolls_by_size": {
+        "score": 4,
+        "successRate": 4
+      },
+      "sort_nesting_dolls_by_size_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_blocks": {
+        "score": 2,
+        "successRate": 0
+      },
+      "stack_blocks_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_blocks_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_bowls": {
+        "score": 38.53,
+        "successRate": 33.33
+      },
+      "stack_bowls_random": {
+        "score": 1,
+        "successRate": 0
+      },
+      "store_laptop_and_headphones": {
+        "score": 11.47,
+        "successRate": 1.33
+      },
+      "store_laptop_and_headphones_random": {
+        "score": 0.53,
+        "successRate": 0
+      },
+      "store_tools_in_toolbox": {
+        "score": 0.17,
+        "successRate": 0
+      },
+      "swap_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "swap_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sweep_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sweep_blocks_random": {
+        "score": 0,
+        "successRate": 0
+      }
+    },
+    "10": {
+      "align_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "arrange_largest_number": {
+        "score": 1.33,
+        "successRate": 0
+      },
+      "arrange_largest_number_random": {
+        "score": 0.07,
+        "successRate": 0
+      },
+      "build_tower": {
+        "score": 37.4,
+        "successRate": 28.67
+      },
+      "classify_objects": {
+        "score": 5.7,
+        "successRate": 0
+      },
+      "classify_objects_by_language": {
+        "score": 0.13,
+        "successRate": 0
+      },
+      "cover_blocks": {
+        "score": 14.97,
+        "successRate": 7.33
+      },
+      "deposit_coin": {
+        "score": 6.4,
+        "successRate": 2
+      },
+      "fasten_screws": {
+        "score": 9.4,
+        "successRate": 0.67
+      },
+      "fill_egg_holder": {
+        "score": 3.37,
+        "successRate": 0
+      },
+      "fill_pen_holder": {
+        "score": 21.47,
+        "successRate": 2
+      },
+      "fold_clothes": {
+        "score": 37.6,
+        "successRate": 32
+      },
+      "fold_clothes_random": {
+        "score": 1.87,
+        "successRate": 1.33
+      },
+      "general_pickup": {
+        "score": 11.33,
+        "successRate": 11.33
+      },
+      "hang_mugs": {
+        "score": 7.93,
+        "successRate": 0
+      },
+      "hang_mugs_random": {
+        "score": 3.33,
+        "successRate": 0
+      },
+      "imitate_sorting_sequence": {
+        "score": 0.6,
+        "successRate": 0
+      },
+      "insert_key": {
+        "score": 6.4,
+        "successRate": 0
+      },
+      "insert_tubes": {
+        "score": 42.93,
+        "successRate": 30.67
+      },
+      "make_kong": {
+        "score": 26,
+        "successRate": 26
+      },
+      "make_toast": {
+        "score": 7.33,
+        "successRate": 1.33
+      },
+      "make_toast_random": {
+        "score": 3,
+        "successRate": 1.33
+      },
+      "match_and_pick_from_conveyor": {
+        "score": 14,
+        "successRate": 14
+      },
+      "organize_table": {
+        "score": 35.67,
+        "successRate": 2.67
+      },
+      "pack_objects_into_box": {
+        "score": 13.93,
+        "successRate": 0
+      },
+      "pack_objects_into_box_random": {
+        "score": 5.6,
+        "successRate": 0
+      },
+      "pick_from_conveyor_by_image": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_Xylophone": {
+        "score": 2.67,
+        "successRate": 2.67
+      },
+      "play_stacking_toy": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_tic_tac_toe": {
+        "score": 11.97,
+        "successRate": 0
+      },
+      "plug_in_charger": {
+        "score": 1.33,
+        "successRate": 1.33
+      },
+      "pour_balls_into_vase": {
+        "score": 15.33,
+        "successRate": 15.33
+      },
+      "pour_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_liquid_into_cup": {
+        "score": 30.67,
+        "successRate": 30.67
+      },
+      "pour_liquid_into_cup_random": {
+        "score": 10.67,
+        "successRate": 10.67
+      },
+      "press_by_number": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "put_bottles_into_dustbin": {
+        "score": 86.23,
+        "successRate": 79.33
+      },
+      "solve_equation": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sort_nesting_dolls_by_size": {
+        "score": 8,
+        "successRate": 8
+      },
+      "sort_nesting_dolls_by_size_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_blocks": {
+        "score": 14.8,
+        "successRate": 8
+      },
+      "stack_blocks_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_blocks_random": {
+        "score": 1.2,
+        "successRate": 0
+      },
+      "stack_bowls": {
+        "score": 56.67,
+        "successRate": 50.67
+      },
+      "stack_bowls_random": {
+        "score": 10.67,
+        "successRate": 6.67
+      },
+      "store_laptop_and_headphones": {
+        "score": 19.47,
+        "successRate": 6.67
+      },
+      "store_laptop_and_headphones_random": {
+        "score": 10.4,
+        "successRate": 2.67
+      },
+      "store_tools_in_toolbox": {
+        "score": 0,
+        "successRate": 0
+      },
+      "swap_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "swap_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sweep_blocks": {
+        "score": 4,
+        "successRate": 4
+      },
+      "sweep_blocks_random": {
+        "score": 0,
+        "successRate": 0
+      }
+    },
+    "11": {
+      "align_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "arrange_largest_number": {
+        "score": 7.67,
+        "successRate": 1.33
+      },
+      "arrange_largest_number_random": {
+        "score": 1.73,
+        "successRate": 0
+      },
+      "build_tower": {
+        "score": 82.93,
+        "successRate": 78.67
+      },
+      "classify_objects": {
+        "score": 10.33,
+        "successRate": 4
+      },
+      "classify_objects_by_language": {
+        "score": 1.07,
+        "successRate": 0
+      },
+      "cover_blocks": {
+        "score": 20.67,
+        "successRate": 14.67
+      },
+      "deposit_coin": {
+        "score": 10.93,
+        "successRate": 4.67
+      },
+      "fasten_screws": {
+        "score": 30,
+        "successRate": 8.67
+      },
+      "fill_egg_holder": {
+        "score": 3.03,
+        "successRate": 0
+      },
+      "fill_pen_holder": {
+        "score": 41.27,
+        "successRate": 18.67
+      },
+      "fold_clothes": {
+        "score": 53.87,
+        "successRate": 48
+      },
+      "fold_clothes_random": {
+        "score": 18.67,
+        "successRate": 14.67
+      },
+      "general_pickup": {
+        "score": 12.67,
+        "successRate": 12.67
+      },
+      "hang_mugs": {
+        "score": 12.47,
+        "successRate": 4
+      },
+      "hang_mugs_random": {
+        "score": 4.8,
+        "successRate": 0
+      },
+      "imitate_sorting_sequence": {
+        "score": 1.67,
+        "successRate": 0
+      },
+      "insert_key": {
+        "score": 14.9,
+        "successRate": 0
+      },
+      "insert_tubes": {
+        "score": 58.53,
+        "successRate": 42.67
+      },
+      "make_kong": {
+        "score": 90,
+        "successRate": 90
+      },
+      "make_toast": {
+        "score": 13.33,
+        "successRate": 5.33
+      },
+      "make_toast_random": {
+        "score": 10.67,
+        "successRate": 1.33
+      },
+      "match_and_pick_from_conveyor": {
+        "score": 29.33,
+        "successRate": 29.33
+      },
+      "organize_table": {
+        "score": 46.33,
+        "successRate": 11.33
+      },
+      "pack_objects_into_box": {
+        "score": 23.8,
+        "successRate": 5.33
+      },
+      "pack_objects_into_box_random": {
+        "score": 12.67,
+        "successRate": 1.33
+      },
+      "pick_from_conveyor_by_image": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_Xylophone": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_stacking_toy": {
+        "score": 0.47,
+        "successRate": 0
+      },
+      "play_tic_tac_toe": {
+        "score": 65.23,
+        "successRate": 40
+      },
+      "plug_in_charger": {
+        "score": 0.67,
+        "successRate": 0.67
+      },
+      "pour_balls_into_vase": {
+        "score": 28,
+        "successRate": 28
+      },
+      "pour_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_liquid_into_cup": {
+        "score": 54.67,
+        "successRate": 54.67
+      },
+      "pour_liquid_into_cup_random": {
+        "score": 16,
+        "successRate": 16
+      },
+      "press_by_number": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "put_bottles_into_dustbin": {
+        "score": 96.3,
+        "successRate": 94
+      },
+      "solve_equation": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sort_nesting_dolls_by_size": {
+        "score": 14.67,
+        "successRate": 14.67
+      },
+      "sort_nesting_dolls_by_size_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_blocks": {
+        "score": 49.67,
+        "successRate": 42.67
+      },
+      "stack_blocks_by_language": {
+        "score": 0.13,
+        "successRate": 0
+      },
+      "stack_blocks_random": {
+        "score": 3.4,
+        "successRate": 0
+      },
+      "stack_bowls": {
+        "score": 64.07,
+        "successRate": 58.67
+      },
+      "stack_bowls_random": {
+        "score": 20.33,
+        "successRate": 13.33
+      },
+      "store_laptop_and_headphones": {
+        "score": 35.73,
+        "successRate": 20
+      },
+      "store_laptop_and_headphones_random": {
+        "score": 20.8,
+        "successRate": 2.67
+      },
+      "store_tools_in_toolbox": {
+        "score": 0,
+        "successRate": 0
+      },
+      "swap_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "swap_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sweep_blocks": {
+        "score": 2.67,
+        "successRate": 2.67
+      },
+      "sweep_blocks_random": {
+        "score": 1.33,
+        "successRate": 1.33
+      }
+    },
+    "12": {
+      "align_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "arrange_largest_number": {
+        "score": 0,
+        "successRate": 0
+      },
+      "arrange_largest_number_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "build_tower": {
+        "score": 8.87,
+        "successRate": 3.33
+      },
+      "classify_objects": {
+        "score": 0.1,
+        "successRate": 0
+      },
+      "classify_objects_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "cover_blocks": {
+        "score": 0.03,
+        "successRate": 0
+      },
+      "deposit_coin": {
+        "score": 0.4,
+        "successRate": 0
+      },
+      "fasten_screws": {
+        "score": 0.53,
+        "successRate": 0
+      },
+      "fill_egg_holder": {
+        "score": 0.27,
+        "successRate": 0
+      },
+      "fill_pen_holder": {
+        "score": 0.8,
+        "successRate": 0
+      },
+      "fold_clothes": {
+        "score": 14.4,
+        "successRate": 10.67
+      },
+      "fold_clothes_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "general_pickup": {
+        "score": 0.67,
+        "successRate": 0.67
+      },
+      "hang_mugs": {
+        "score": 1,
+        "successRate": 0
+      },
+      "hang_mugs_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "imitate_sorting_sequence": {
+        "score": 0.17,
+        "successRate": 0
+      },
+      "insert_key": {
+        "score": 1.4,
+        "successRate": 0
+      },
+      "insert_tubes": {
+        "score": 0.4,
+        "successRate": 0
+      },
+      "make_kong": {
+        "score": 2,
+        "successRate": 2
+      },
+      "make_toast": {
+        "score": 0,
+        "successRate": 0
+      },
+      "make_toast_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "match_and_pick_from_conveyor": {
+        "score": 4,
+        "successRate": 4
+      },
+      "organize_table": {
+        "score": 0.33,
+        "successRate": 0
+      },
+      "pack_objects_into_box": {
+        "score": 0.27,
+        "successRate": 0
+      },
+      "pack_objects_into_box_random": {
+        "score": 0.13,
+        "successRate": 0
+      },
+      "pick_from_conveyor_by_image": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_Xylophone": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_stacking_toy": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_tic_tac_toe": {
+        "score": 1.4,
+        "successRate": 0
+      },
+      "plug_in_charger": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_balls_into_vase": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_liquid_into_cup": {
+        "score": 9.33,
+        "successRate": 9.33
+      },
+      "pour_liquid_into_cup_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "press_by_number": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "put_bottles_into_dustbin": {
+        "score": 4.13,
+        "successRate": 0
+      },
+      "solve_equation": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sort_nesting_dolls_by_size": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sort_nesting_dolls_by_size_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_blocks": {
+        "score": 0.2,
+        "successRate": 0
+      },
+      "stack_blocks_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_blocks_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_bowls": {
+        "score": 11.33,
+        "successRate": 9.33
+      },
+      "stack_bowls_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "store_laptop_and_headphones": {
+        "score": 1.33,
+        "successRate": 0
+      },
+      "store_laptop_and_headphones_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "store_tools_in_toolbox": {
+        "score": 0,
+        "successRate": 0
+      },
+      "swap_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "swap_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sweep_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sweep_blocks_random": {
+        "score": 0,
+        "successRate": 0
+      }
+    },
+    "13": {
+      "align_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "arrange_largest_number": {
+        "score": 0,
+        "successRate": 0
+      },
+      "arrange_largest_number_random": {
+        "score": 0.07,
+        "successRate": 0
+      },
+      "build_tower": {
+        "score": 0,
+        "successRate": 0
+      },
+      "classify_objects": {
+        "score": 0.2,
+        "successRate": 0
+      },
+      "classify_objects_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "cover_blocks": {
+        "score": 0.27,
+        "successRate": 0
+      },
+      "deposit_coin": {
+        "score": 0.4,
+        "successRate": 0
+      },
+      "fasten_screws": {
+        "score": 0.6,
+        "successRate": 0
+      },
+      "fill_egg_holder": {
+        "score": 0.13,
+        "successRate": 0
+      },
+      "fill_pen_holder": {
+        "score": 0.13,
+        "successRate": 0
+      },
+      "fold_clothes": {
+        "score": 5.6,
+        "successRate": 0
+      },
+      "fold_clothes_random": {
+        "score": 0.27,
+        "successRate": 0
+      },
+      "general_pickup": {
+        "score": 0,
+        "successRate": 0
+      },
+      "hang_mugs": {
+        "score": 1.2,
+        "successRate": 0
+      },
+      "hang_mugs_random": {
+        "score": 0.2,
+        "successRate": 0
+      },
+      "imitate_sorting_sequence": {
+        "score": 0.27,
+        "successRate": 0
+      },
+      "insert_key": {
+        "score": 2.7,
+        "successRate": 0
+      },
+      "insert_tubes": {
+        "score": 1.2,
+        "successRate": 0
+      },
+      "make_kong": {
+        "score": 0,
+        "successRate": 0
+      },
+      "make_toast": {
+        "score": 0.67,
+        "successRate": 0
+      },
+      "make_toast_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "match_and_pick_from_conveyor": {
+        "score": 0.67,
+        "successRate": 0.67
+      },
+      "organize_table": {
+        "score": 0.33,
+        "successRate": 0
+      },
+      "pack_objects_into_box": {
+        "score": 0.27,
+        "successRate": 0
+      },
+      "pack_objects_into_box_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pick_from_conveyor_by_image": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_Xylophone": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_stacking_toy": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_tic_tac_toe": {
+        "score": 0.2,
+        "successRate": 0
+      },
+      "plug_in_charger": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_balls_into_vase": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_liquid_into_cup": {
+        "score": 1.33,
+        "successRate": 1.33
+      },
+      "pour_liquid_into_cup_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "press_by_number": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "put_bottles_into_dustbin": {
+        "score": 6.77,
+        "successRate": 0.67
+      },
+      "solve_equation": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sort_nesting_dolls_by_size": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sort_nesting_dolls_by_size_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_blocks_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_blocks_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_bowls": {
+        "score": 1.6,
+        "successRate": 0
+      },
+      "stack_bowls_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "store_laptop_and_headphones": {
+        "score": 0.53,
+        "successRate": 0
+      },
+      "store_laptop_and_headphones_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "store_tools_in_toolbox": {
+        "score": 0,
+        "successRate": 0
+      },
+      "swap_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "swap_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sweep_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sweep_blocks_random": {
+        "score": 0,
+        "successRate": 0
+      }
+    },
+    "14": {
+      "align_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "arrange_largest_number": {
+        "score": 4.6,
+        "successRate": 1.33
+      },
+      "arrange_largest_number_random": {
+        "score": 0.53,
+        "successRate": 0
+      },
+      "build_tower": {
+        "score": 43.93,
+        "successRate": 32.67
+      },
+      "classify_objects": {
+        "score": 21.67,
+        "successRate": 9.33
+      },
+      "classify_objects_by_language": {
+        "score": 0.6,
+        "successRate": 0
+      },
+      "cover_blocks": {
+        "score": 16.6,
+        "successRate": 10
+      },
+      "deposit_coin": {
+        "score": 7.73,
+        "successRate": 4.67
+      },
+      "fasten_screws": {
+        "score": 14.27,
+        "successRate": 0.67
+      },
+      "fill_egg_holder": {
+        "score": 1.67,
+        "successRate": 0
+      },
+      "fill_pen_holder": {
+        "score": 28.9,
+        "successRate": 10.67
+      },
+      "fold_clothes": {
+        "score": 46.93,
+        "successRate": 41.33
+      },
+      "fold_clothes_random": {
+        "score": 29.33,
+        "successRate": 25.33
+      },
+      "general_pickup": {
+        "score": 12.67,
+        "successRate": 12.67
+      },
+      "hang_mugs": {
+        "score": 12,
+        "successRate": 1.33
+      },
+      "hang_mugs_random": {
+        "score": 3,
+        "successRate": 0
+      },
+      "imitate_sorting_sequence": {
+        "score": 1.3,
+        "successRate": 0
+      },
+      "insert_key": {
+        "score": 12.8,
+        "successRate": 0
+      },
+      "insert_tubes": {
+        "score": 41.2,
+        "successRate": 28
+      },
+      "make_kong": {
+        "score": 12,
+        "successRate": 12
+      },
+      "make_toast": {
+        "score": 8.67,
+        "successRate": 0
+      },
+      "make_toast_random": {
+        "score": 3,
+        "successRate": 0
+      },
+      "match_and_pick_from_conveyor": {
+        "score": 14,
+        "successRate": 14
+      },
+      "organize_table": {
+        "score": 31.67,
+        "successRate": 5.33
+      },
+      "pack_objects_into_box": {
+        "score": 18.27,
+        "successRate": 2.67
+      },
+      "pack_objects_into_box_random": {
+        "score": 11.73,
+        "successRate": 1.33
+      },
+      "pick_from_conveyor_by_image": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_Xylophone": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_stacking_toy": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_tic_tac_toe": {
+        "score": 4.57,
+        "successRate": 1.33
+      },
+      "plug_in_charger": {
+        "score": 0.67,
+        "successRate": 0.67
+      },
+      "pour_balls_into_vase": {
+        "score": 18,
+        "successRate": 18
+      },
+      "pour_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_liquid_into_cup": {
+        "score": 44,
+        "successRate": 44
+      },
+      "pour_liquid_into_cup_random": {
+        "score": 6.67,
+        "successRate": 6.67
+      },
+      "press_by_number": {
+        "score": 0.67,
+        "successRate": 0.67
+      },
+      "push_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "put_bottles_into_dustbin": {
+        "score": 85.6,
+        "successRate": 78
+      },
+      "solve_equation": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sort_nesting_dolls_by_size": {
+        "score": 9.33,
+        "successRate": 9.33
+      },
+      "sort_nesting_dolls_by_size_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_blocks": {
+        "score": 25.2,
+        "successRate": 16
+      },
+      "stack_blocks_by_language": {
+        "score": 0.93,
+        "successRate": 0
+      },
+      "stack_blocks_random": {
+        "score": 0.6,
+        "successRate": 0
+      },
+      "stack_bowls": {
+        "score": 62.53,
+        "successRate": 57.33
+      },
+      "stack_bowls_random": {
+        "score": 17.2,
+        "successRate": 8
+      },
+      "store_laptop_and_headphones": {
+        "score": 20.8,
+        "successRate": 2.67
+      },
+      "store_laptop_and_headphones_random": {
+        "score": 11.73,
+        "successRate": 4
+      },
+      "store_tools_in_toolbox": {
+        "score": 0,
+        "successRate": 0
+      },
+      "swap_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "swap_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sweep_blocks": {
+        "score": 2.67,
+        "successRate": 2.67
+      },
+      "sweep_blocks_random": {
+        "score": 0,
+        "successRate": 0
+      }
+    },
+    "15": {
+      "align_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "arrange_largest_number": {
+        "score": 6.87,
+        "successRate": 2.67
+      },
+      "arrange_largest_number_random": {
+        "score": 0.73,
+        "successRate": 0
+      },
+      "build_tower": {
+        "score": 55.6,
+        "successRate": 44.67
+      },
+      "classify_objects": {
+        "score": 31.33,
+        "successRate": 19.33
+      },
+      "classify_objects_by_language": {
+        "score": 1.53,
+        "successRate": 0
+      },
+      "cover_blocks": {
+        "score": 16.5,
+        "successRate": 10
+      },
+      "deposit_coin": {
+        "score": 3.6,
+        "successRate": 2
+      },
+      "fasten_screws": {
+        "score": 16.2,
+        "successRate": 4
+      },
+      "fill_egg_holder": {
+        "score": 1.9,
+        "successRate": 0
+      },
+      "fill_pen_holder": {
+        "score": 25.33,
+        "successRate": 7.33
+      },
+      "fold_clothes": {
+        "score": 42.93,
+        "successRate": 36
+      },
+      "fold_clothes_random": {
+        "score": 18.4,
+        "successRate": 12
+      },
+      "general_pickup": {
+        "score": 30.67,
+        "successRate": 30.67
+      },
+      "hang_mugs": {
+        "score": 9.2,
+        "successRate": 0
+      },
+      "hang_mugs_random": {
+        "score": 3.2,
+        "successRate": 0
+      },
+      "imitate_sorting_sequence": {
+        "score": 1.1,
+        "successRate": 0
+      },
+      "insert_key": {
+        "score": 5.5,
+        "successRate": 0
+      },
+      "insert_tubes": {
+        "score": 20.27,
+        "successRate": 4.67
+      },
+      "make_kong": {
+        "score": 36,
+        "successRate": 36
+      },
+      "make_toast": {
+        "score": 7.67,
+        "successRate": 2.67
+      },
+      "make_toast_random": {
+        "score": 5.67,
+        "successRate": 0
+      },
+      "match_and_pick_from_conveyor": {
+        "score": 11.33,
+        "successRate": 11.33
+      },
+      "organize_table": {
+        "score": 26.5,
+        "successRate": 2
+      },
+      "pack_objects_into_box": {
+        "score": 28.07,
+        "successRate": 8
+      },
+      "pack_objects_into_box_random": {
+        "score": 16,
+        "successRate": 2.67
+      },
+      "pick_from_conveyor_by_image": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_Xylophone": {
+        "score": 1.33,
+        "successRate": 1.33
+      },
+      "play_stacking_toy": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_tic_tac_toe": {
+        "score": 2.93,
+        "successRate": 0
+      },
+      "plug_in_charger": {
+        "score": 1.33,
+        "successRate": 1.33
+      },
+      "pour_balls_into_vase": {
+        "score": 21.33,
+        "successRate": 21.33
+      },
+      "pour_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_liquid_into_cup": {
+        "score": 36,
+        "successRate": 36
+      },
+      "pour_liquid_into_cup_random": {
+        "score": 5.33,
+        "successRate": 5.33
+      },
+      "press_by_number": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "put_bottles_into_dustbin": {
+        "score": 87.2,
+        "successRate": 80
+      },
+      "solve_equation": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sort_nesting_dolls_by_size": {
+        "score": 4,
+        "successRate": 4
+      },
+      "sort_nesting_dolls_by_size_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_blocks": {
+        "score": 21.4,
+        "successRate": 12
+      },
+      "stack_blocks_by_language": {
+        "score": 1.47,
+        "successRate": 0
+      },
+      "stack_blocks_random": {
+        "score": 1.8,
+        "successRate": 0
+      },
+      "stack_bowls": {
+        "score": 72.53,
+        "successRate": 69.33
+      },
+      "stack_bowls_random": {
+        "score": 18,
+        "successRate": 8
+      },
+      "store_laptop_and_headphones": {
+        "score": 22.67,
+        "successRate": 6.67
+      },
+      "store_laptop_and_headphones_random": {
+        "score": 16,
+        "successRate": 1.33
+      },
+      "store_tools_in_toolbox": {
+        "score": 0.17,
+        "successRate": 0
+      },
+      "swap_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "swap_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sweep_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sweep_blocks_random": {
+        "score": 0,
+        "successRate": 0
+      }
+    },
+    "16": {
+      "align_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "arrange_largest_number": {
+        "score": 19.8,
+        "successRate": 9.33
+      },
+      "arrange_largest_number_random": {
+        "score": 1.07,
+        "successRate": 0
+      },
+      "build_tower": {
+        "score": 52.6,
+        "successRate": 47.33
+      },
+      "classify_objects": {
+        "score": 17.2,
+        "successRate": 8.67
+      },
+      "classify_objects_by_language": {
+        "score": 2,
+        "successRate": 0.67
+      },
+      "cover_blocks": {
+        "score": 17.7,
+        "successRate": 12
+      },
+      "deposit_coin": {
+        "score": 24.67,
+        "successRate": 19.33
+      },
+      "fasten_screws": {
+        "score": 22.93,
+        "successRate": 6
+      },
+      "fill_egg_holder": {
+        "score": 11.67,
+        "successRate": 0.67
+      },
+      "fill_pen_holder": {
+        "score": 44.73,
+        "successRate": 22
+      },
+      "fold_clothes": {
+        "score": 76.53,
+        "successRate": 73.33
+      },
+      "fold_clothes_random": {
+        "score": 18.13,
+        "successRate": 16
+      },
+      "general_pickup": {
+        "score": 28,
+        "successRate": 28
+      },
+      "hang_mugs": {
+        "score": 24.73,
+        "successRate": 6.67
+      },
+      "hang_mugs_random": {
+        "score": 6.6,
+        "successRate": 0
+      },
+      "imitate_sorting_sequence": {
+        "score": 2.5,
+        "successRate": 0.67
+      },
+      "insert_key": {
+        "score": 13.3,
+        "successRate": 0
+      },
+      "insert_tubes": {
+        "score": 50,
+        "successRate": 28
+      },
+      "make_kong": {
+        "score": 41.33,
+        "successRate": 41.33
+      },
+      "make_toast": {
+        "score": 22.33,
+        "successRate": 10.67
+      },
+      "make_toast_random": {
+        "score": 3,
+        "successRate": 0
+      },
+      "match_and_pick_from_conveyor": {
+        "score": 26.67,
+        "successRate": 26.67
+      },
+      "organize_table": {
+        "score": 57.67,
+        "successRate": 14.67
+      },
+      "pack_objects_into_box": {
+        "score": 25.93,
+        "successRate": 4
+      },
+      "pack_objects_into_box_random": {
+        "score": 13.87,
+        "successRate": 1.33
+      },
+      "pick_from_conveyor_by_image": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_Xylophone": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_stacking_toy": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_tic_tac_toe": {
+        "score": 36.8,
+        "successRate": 5.33
+      },
+      "plug_in_charger": {
+        "score": 4,
+        "successRate": 4
+      },
+      "pour_balls_into_vase": {
+        "score": 46,
+        "successRate": 46
+      },
+      "pour_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_liquid_into_cup": {
+        "score": 64,
+        "successRate": 64
+      },
+      "pour_liquid_into_cup_random": {
+        "score": 20,
+        "successRate": 20
+      },
+      "press_by_number": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T": {
+        "score": 1.33,
+        "successRate": 1.33
+      },
+      "push_T_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "put_bottles_into_dustbin": {
+        "score": 97.7,
+        "successRate": 96.67
+      },
+      "solve_equation": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sort_nesting_dolls_by_size": {
+        "score": 25.33,
+        "successRate": 25.33
+      },
+      "sort_nesting_dolls_by_size_random": {
+        "score": 1.33,
+        "successRate": 1.33
+      },
+      "stack_blocks": {
+        "score": 30.53,
+        "successRate": 21.33
+      },
+      "stack_blocks_by_language": {
+        "score": 1.33,
+        "successRate": 0
+      },
+      "stack_blocks_random": {
+        "score": 3.6,
+        "successRate": 0
+      },
+      "stack_bowls": {
+        "score": 88.47,
+        "successRate": 86.67
+      },
+      "stack_bowls_random": {
+        "score": 24.4,
+        "successRate": 16
+      },
+      "store_laptop_and_headphones": {
+        "score": 43.47,
+        "successRate": 28
+      },
+      "store_laptop_and_headphones_random": {
+        "score": 45.33,
+        "successRate": 17.33
+      },
+      "store_tools_in_toolbox": {
+        "score": 0.17,
+        "successRate": 0
+      },
+      "swap_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "swap_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sweep_blocks": {
+        "score": 5.33,
+        "successRate": 5.33
+      },
+      "sweep_blocks_random": {
+        "score": 0,
+        "successRate": 0
+      }
+    },
+    "17": {
+      "align_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "arrange_largest_number": {
+        "score": 18.33,
+        "successRate": 8
+      },
+      "arrange_largest_number_random": {
+        "score": 0.87,
+        "successRate": 0
+      },
+      "build_tower": {
+        "score": 55.2,
+        "successRate": 42
+      },
+      "classify_objects": {
+        "score": 26.83,
+        "successRate": 16.67
+      },
+      "classify_objects_by_language": {
+        "score": 0.47,
+        "successRate": 0
+      },
+      "cover_blocks": {
+        "score": 100,
+        "successRate": 100
+      },
+      "deposit_coin": {
+        "score": 13.87,
+        "successRate": 7.33
+      },
+      "fasten_screws": {
+        "score": 40.2,
+        "successRate": 12.67
+      },
+      "fill_egg_holder": {
+        "score": 1.37,
+        "successRate": 0
+      },
+      "fill_pen_holder": {
+        "score": 22.1,
+        "successRate": 3.33
+      },
+      "fold_clothes": {
+        "score": 50.4,
+        "successRate": 45.33
+      },
+      "fold_clothes_random": {
+        "score": 14.67,
+        "successRate": 10.67
+      },
+      "general_pickup": {
+        "score": 14,
+        "successRate": 14
+      },
+      "hang_mugs": {
+        "score": 12.4,
+        "successRate": 4
+      },
+      "hang_mugs_random": {
+        "score": 5.67,
+        "successRate": 0
+      },
+      "imitate_sorting_sequence": {
+        "score": 1.8,
+        "successRate": 0
+      },
+      "insert_key": {
+        "score": 4.9,
+        "successRate": 0
+      },
+      "insert_tubes": {
+        "score": 71.73,
+        "successRate": 59.33
+      },
+      "make_kong": {
+        "score": 56.67,
+        "successRate": 56.67
+      },
+      "make_toast": {
+        "score": 5.67,
+        "successRate": 0
+      },
+      "make_toast_random": {
+        "score": 3.33,
+        "successRate": 0
+      },
+      "match_and_pick_from_conveyor": {
+        "score": 70.67,
+        "successRate": 70.67
+      },
+      "organize_table": {
+        "score": 44,
+        "successRate": 4
+      },
+      "pack_objects_into_box": {
+        "score": 17,
+        "successRate": 1.33
+      },
+      "pack_objects_into_box_random": {
+        "score": 13.2,
+        "successRate": 1.33
+      },
+      "pick_from_conveyor_by_image": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_Xylophone": {
+        "score": 0.67,
+        "successRate": 0.67
+      },
+      "play_stacking_toy": {
+        "score": 1.2,
+        "successRate": 0
+      },
+      "play_tic_tac_toe": {
+        "score": 35.77,
+        "successRate": 3.33
+      },
+      "plug_in_charger": {
+        "score": 2.67,
+        "successRate": 2.67
+      },
+      "pour_balls_into_vase": {
+        "score": 9.33,
+        "successRate": 9.33
+      },
+      "pour_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_liquid_into_cup": {
+        "score": 38.67,
+        "successRate": 38.67
+      },
+      "pour_liquid_into_cup_random": {
+        "score": 30.67,
+        "successRate": 30.67
+      },
+      "press_by_number": {
+        "score": 95.33,
+        "successRate": 95.33
+      },
+      "push_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "put_bottles_into_dustbin": {
+        "score": 81.7,
+        "successRate": 72
+      },
+      "solve_equation": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sort_nesting_dolls_by_size": {
+        "score": 21.33,
+        "successRate": 21.33
+      },
+      "sort_nesting_dolls_by_size_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_blocks": {
+        "score": 43.67,
+        "successRate": 38.67
+      },
+      "stack_blocks_by_language": {
+        "score": 4.8,
+        "successRate": 2.67
+      },
+      "stack_blocks_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_bowls": {
+        "score": 52.07,
+        "successRate": 46.67
+      },
+      "stack_bowls_random": {
+        "score": 8.87,
+        "successRate": 2.67
+      },
+      "store_laptop_and_headphones": {
+        "score": 15.73,
+        "successRate": 4
+      },
+      "store_laptop_and_headphones_random": {
+        "score": 18.13,
+        "successRate": 1.33
+      },
+      "store_tools_in_toolbox": {
+        "score": 0.17,
+        "successRate": 0
+      },
+      "swap_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "swap_blocks": {
+        "score": 18.67,
+        "successRate": 18.67
+      },
+      "sweep_blocks": {
+        "score": 6.67,
+        "successRate": 6.67
+      },
+      "sweep_blocks_random": {
+        "score": 1.33,
+        "successRate": 1.33
+      }
+    },
+    "19": {
+      "align_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "arrange_largest_number": {
+        "score": 1.67,
+        "successRate": 0
+      },
+      "arrange_largest_number_random": {
+        "score": 0.13,
+        "successRate": 0
+      },
+      "build_tower": {
+        "score": 9.67,
+        "successRate": 7.33
+      },
+      "classify_objects": {
+        "score": 3.53,
+        "successRate": 0.67
+      },
+      "classify_objects_by_language": {
+        "score": 0.27,
+        "successRate": 0
+      },
+      "cover_blocks": {
+        "score": 12.8,
+        "successRate": 5.33
+      },
+      "deposit_coin": {
+        "score": 3.6,
+        "successRate": 0
+      },
+      "fasten_screws": {
+        "score": 4.27,
+        "successRate": 0
+      },
+      "fill_egg_holder": {
+        "score": 1.5,
+        "successRate": 0
+      },
+      "fill_pen_holder": {
+        "score": 14.87,
+        "successRate": 2
+      },
+      "fold_clothes": {
+        "score": 43.2,
+        "successRate": 38.67
+      },
+      "fold_clothes_random": {
+        "score": 2.4,
+        "successRate": 1.33
+      },
+      "general_pickup": {
+        "score": 1.33,
+        "successRate": 1.33
+      },
+      "hang_mugs": {
+        "score": 5.4,
+        "successRate": 0
+      },
+      "hang_mugs_random": {
+        "score": 1.2,
+        "successRate": 0
+      },
+      "imitate_sorting_sequence": {
+        "score": 0.97,
+        "successRate": 0
+      },
+      "insert_key": {
+        "score": 8.5,
+        "successRate": 0
+      },
+      "insert_tubes": {
+        "score": 16.67,
+        "successRate": 4.67
+      },
+      "make_kong": {
+        "score": 12.67,
+        "successRate": 12.67
+      },
+      "make_toast": {
+        "score": 3.33,
+        "successRate": 0
+      },
+      "make_toast_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "match_and_pick_from_conveyor": {
+        "score": 16.67,
+        "successRate": 16.67
+      },
+      "organize_table": {
+        "score": 16.5,
+        "successRate": 1.33
+      },
+      "pack_objects_into_box": {
+        "score": 4.73,
+        "successRate": 0
+      },
+      "pack_objects_into_box_random": {
+        "score": 2.13,
+        "successRate": 0
+      },
+      "pick_from_conveyor_by_image": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_Xylophone": {
+        "score": 2.67,
+        "successRate": 2.67
+      },
+      "play_stacking_toy": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_tic_tac_toe": {
+        "score": 5.27,
+        "successRate": 0
+      },
+      "plug_in_charger": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_balls_into_vase": {
+        "score": 22,
+        "successRate": 22
+      },
+      "pour_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_liquid_into_cup": {
+        "score": 29.33,
+        "successRate": 29.33
+      },
+      "pour_liquid_into_cup_random": {
+        "score": 1.33,
+        "successRate": 1.33
+      },
+      "press_by_number": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "put_bottles_into_dustbin": {
+        "score": 53.77,
+        "successRate": 38.67
+      },
+      "solve_equation": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sort_nesting_dolls_by_size": {
+        "score": 1.33,
+        "successRate": 1.33
+      },
+      "sort_nesting_dolls_by_size_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_blocks": {
+        "score": 10.67,
+        "successRate": 6.67
+      },
+      "stack_blocks_by_language": {
+        "score": 0.13,
+        "successRate": 0
+      },
+      "stack_blocks_random": {
+        "score": 0.4,
+        "successRate": 0
+      },
+      "stack_bowls": {
+        "score": 53.2,
+        "successRate": 48
+      },
+      "stack_bowls_random": {
+        "score": 3.93,
+        "successRate": 1.33
+      },
+      "store_laptop_and_headphones": {
+        "score": 12.8,
+        "successRate": 5.33
+      },
+      "store_laptop_and_headphones_random": {
+        "score": 1.07,
+        "successRate": 0
+      },
+      "store_tools_in_toolbox": {
+        "score": 0,
+        "successRate": 0
+      },
+      "swap_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "swap_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sweep_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sweep_blocks_random": {
+        "score": 0,
+        "successRate": 0
+      }
+    },
+    "22": {
+      "align_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "arrange_largest_number": {
+        "score": 0.13,
+        "successRate": 0
+      },
+      "arrange_largest_number_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "build_tower": {
+        "score": 0.73,
+        "successRate": 0
+      },
+      "classify_objects": {
+        "score": 0,
+        "successRate": 0
+      },
+      "classify_objects_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "cover_blocks": {
+        "score": 1.63,
+        "successRate": 0.67
+      },
+      "deposit_coin": {
+        "score": 0,
+        "successRate": 0
+      },
+      "fasten_screws": {
+        "score": 0,
+        "successRate": 0
+      },
+      "fill_egg_holder": {
+        "score": 0.13,
+        "successRate": 0
+      },
+      "fill_pen_holder": {
+        "score": 0.47,
+        "successRate": 0
+      },
+      "fold_clothes": {
+        "score": 5.6,
+        "successRate": 4
+      },
+      "fold_clothes_random": {
+        "score": 2.67,
+        "successRate": 2.67
+      },
+      "general_pickup": {
+        "score": 0,
+        "successRate": 0
+      },
+      "hang_mugs": {
+        "score": 0.2,
+        "successRate": 0
+      },
+      "hang_mugs_random": {
+        "score": 0.2,
+        "successRate": 0
+      },
+      "imitate_sorting_sequence": {
+        "score": 0,
+        "successRate": 0
+      },
+      "insert_key": {
+        "score": 1,
+        "successRate": 0
+      },
+      "insert_tubes": {
+        "score": 1.33,
+        "successRate": 0
+      },
+      "make_kong": {
+        "score": 0,
+        "successRate": 0
+      },
+      "make_toast": {
+        "score": 1.33,
+        "successRate": 0
+      },
+      "make_toast_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "match_and_pick_from_conveyor": {
+        "score": 1.33,
+        "successRate": 1.33
+      },
+      "organize_table": {
+        "score": 0.83,
+        "successRate": 0
+      },
+      "pack_objects_into_box": {
+        "score": 0.13,
+        "successRate": 0
+      },
+      "pack_objects_into_box_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pick_from_conveyor_by_image": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_Xylophone": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_stacking_toy": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_tic_tac_toe": {
+        "score": 1.33,
+        "successRate": 0
+      },
+      "plug_in_charger": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_balls_into_vase": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_liquid_into_cup": {
+        "score": 1.33,
+        "successRate": 1.33
+      },
+      "pour_liquid_into_cup_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "press_by_number": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "put_bottles_into_dustbin": {
+        "score": 6.27,
+        "successRate": 0
+      },
+      "solve_equation": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sort_nesting_dolls_by_size": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sort_nesting_dolls_by_size_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_blocks_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_blocks_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_bowls": {
+        "score": 0.8,
+        "successRate": 0
+      },
+      "stack_bowls_random": {
+        "score": 0.4,
+        "successRate": 0
+      },
+      "store_laptop_and_headphones": {
+        "score": 0.27,
+        "successRate": 0
+      },
+      "store_laptop_and_headphones_random": {
+        "score": 0.27,
+        "successRate": 0
+      },
+      "store_tools_in_toolbox": {
+        "score": 0,
+        "successRate": 0
+      },
+      "swap_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "swap_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sweep_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sweep_blocks_random": {
+        "score": 0,
+        "successRate": 0
+      }
+    },
+    "24": {
+      "align_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "arrange_largest_number": {
+        "score": 0,
+        "successRate": 0
+      },
+      "arrange_largest_number_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "build_tower": {
+        "score": 0,
+        "successRate": 0
+      },
+      "classify_objects": {
+        "score": 0.4,
+        "successRate": 0
+      },
+      "classify_objects_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "cover_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "deposit_coin": {
+        "score": 0.4,
+        "successRate": 0
+      },
+      "fasten_screws": {
+        "score": 0.13,
+        "successRate": 0
+      },
+      "fill_egg_holder": {
+        "score": 0,
+        "successRate": 0
+      },
+      "fill_pen_holder": {
+        "score": 0.13,
+        "successRate": 0
+      },
+      "fold_clothes": {
+        "score": 0.8,
+        "successRate": 0
+      },
+      "fold_clothes_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "general_pickup": {
+        "score": 0.67,
+        "successRate": 0.67
+      },
+      "hang_mugs": {
+        "score": 1.2,
+        "successRate": 0
+      },
+      "hang_mugs_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "imitate_sorting_sequence": {
+        "score": 0.03,
+        "successRate": 0
+      },
+      "insert_key": {
+        "score": 2.1,
+        "successRate": 0
+      },
+      "insert_tubes": {
+        "score": 0.67,
+        "successRate": 0
+      },
+      "make_kong": {
+        "score": 0,
+        "successRate": 0
+      },
+      "make_toast": {
+        "score": 0,
+        "successRate": 0
+      },
+      "make_toast_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "match_and_pick_from_conveyor": {
+        "score": 0.67,
+        "successRate": 0.67
+      },
+      "organize_table": {
+        "score": 3.17,
+        "successRate": 0
+      },
+      "pack_objects_into_box": {
+        "score": 0.13,
+        "successRate": 0
+      },
+      "pack_objects_into_box_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pick_from_conveyor_by_image": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_Xylophone": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_stacking_toy": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_tic_tac_toe": {
+        "score": 1.6,
+        "successRate": 0
+      },
+      "plug_in_charger": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_balls_into_vase": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_liquid_into_cup": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_liquid_into_cup_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "press_by_number": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "put_bottles_into_dustbin": {
+        "score": 12.5,
+        "successRate": 1.33
+      },
+      "solve_equation": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sort_nesting_dolls_by_size": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sort_nesting_dolls_by_size_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_blocks": {
+        "score": 0.2,
+        "successRate": 0
+      },
+      "stack_blocks_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_blocks_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_bowls": {
+        "score": 7.53,
+        "successRate": 5.33
+      },
+      "stack_bowls_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "store_laptop_and_headphones": {
+        "score": 0.8,
+        "successRate": 0
+      },
+      "store_laptop_and_headphones_random": {
+        "score": 1.07,
+        "successRate": 0
+      },
+      "store_tools_in_toolbox": {
+        "score": 0,
+        "successRate": 0
+      },
+      "swap_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "swap_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sweep_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sweep_blocks_random": {
+        "score": 0,
+        "successRate": 0
+      }
+    },
+    "34": {
+      "align_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "arrange_largest_number": {
+        "score": 4.07,
+        "successRate": 1.33
+      },
+      "arrange_largest_number_random": {
+        "score": 0.47,
+        "successRate": 0
+      },
+      "build_tower": {
+        "score": 0.07,
+        "successRate": 0
+      },
+      "classify_objects": {
+        "score": 2.33,
+        "successRate": 0
+      },
+      "classify_objects_by_language": {
+        "score": 0.2,
+        "successRate": 0
+      },
+      "cover_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "deposit_coin": {
+        "score": 0.93,
+        "successRate": 0
+      },
+      "fasten_screws": {
+        "score": 3.8,
+        "successRate": 0
+      },
+      "fill_egg_holder": {
+        "score": 1.97,
+        "successRate": 0
+      },
+      "fill_pen_holder": {
+        "score": 0.5,
+        "successRate": 0
+      },
+      "fold_clothes": {
+        "score": 14.93,
+        "successRate": 9.33
+      },
+      "fold_clothes_random": {
+        "score": 21.33,
+        "successRate": 18.67
+      },
+      "general_pickup": {
+        "score": 5.33,
+        "successRate": 5.33
+      },
+      "hang_mugs": {
+        "score": 5.2,
+        "successRate": 0
+      },
+      "hang_mugs_random": {
+        "score": 0.6,
+        "successRate": 0
+      },
+      "imitate_sorting_sequence": {
+        "score": 1.3,
+        "successRate": 0
+      },
+      "insert_key": {
+        "score": 12,
+        "successRate": 0
+      },
+      "insert_tubes": {
+        "score": 25.2,
+        "successRate": 12
+      },
+      "make_kong": {
+        "score": 0,
+        "successRate": 0
+      },
+      "make_toast": {
+        "score": 5,
+        "successRate": 0
+      },
+      "make_toast_random": {
+        "score": 0.33,
+        "successRate": 0
+      },
+      "match_and_pick_from_conveyor": {
+        "score": 13.33,
+        "successRate": 13.33
+      },
+      "organize_table": {
+        "score": 4,
+        "successRate": 0
+      },
+      "pack_objects_into_box": {
+        "score": 3.2,
+        "successRate": 0
+      },
+      "pack_objects_into_box_random": {
+        "score": 0.93,
+        "successRate": 0
+      },
+      "pick_from_conveyor_by_image": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_Xylophone": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_stacking_toy": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_tic_tac_toe": {
+        "score": 2.6,
+        "successRate": 0
+      },
+      "plug_in_charger": {
+        "score": 2,
+        "successRate": 2
+      },
+      "pour_balls_into_vase": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_liquid_into_cup": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_liquid_into_cup_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "press_by_number": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "put_bottles_into_dustbin": {
+        "score": 20.3,
+        "successRate": 4
+      },
+      "solve_equation": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sort_nesting_dolls_by_size": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sort_nesting_dolls_by_size_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_blocks": {
+        "score": 11.93,
+        "successRate": 5.33
+      },
+      "stack_blocks_by_language": {
+        "score": 0.27,
+        "successRate": 0
+      },
+      "stack_blocks_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_bowls": {
+        "score": 50.87,
+        "successRate": 46.67
+      },
+      "stack_bowls_random": {
+        "score": 1.6,
+        "successRate": 0
+      },
+      "store_laptop_and_headphones": {
+        "score": 15.2,
+        "successRate": 2.67
+      },
+      "store_laptop_and_headphones_random": {
+        "score": 1.87,
+        "successRate": 0
+      },
+      "store_tools_in_toolbox": {
+        "score": 0,
+        "successRate": 0
+      },
+      "swap_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "swap_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sweep_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sweep_blocks_random": {
+        "score": 0,
+        "successRate": 0
+      }
+    },
+    "47": {
+      "align_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "arrange_largest_number": {
+        "score": 2.93,
+        "successRate": 0
+      },
+      "arrange_largest_number_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "build_tower": {
+        "score": 18,
+        "successRate": 10.67
+      },
+      "classify_objects": {
+        "score": 6.13,
+        "successRate": 2
+      },
+      "classify_objects_by_language": {
+        "score": 0.27,
+        "successRate": 0
+      },
+      "cover_blocks": {
+        "score": 13.83,
+        "successRate": 6.67
+      },
+      "deposit_coin": {
+        "score": 3.73,
+        "successRate": 0.67
+      },
+      "fasten_screws": {
+        "score": 2.4,
+        "successRate": 0
+      },
+      "fill_egg_holder": {
+        "score": 0.33,
+        "successRate": 0
+      },
+      "fill_pen_holder": {
+        "score": 16.8,
+        "successRate": 4
+      },
+      "fold_clothes": {
+        "score": 33.6,
+        "successRate": 28
+      },
+      "fold_clothes_random": {
+        "score": 14.67,
+        "successRate": 12
+      },
+      "general_pickup": {
+        "score": 15.33,
+        "successRate": 15.33
+      },
+      "hang_mugs": {
+        "score": 8.67,
+        "successRate": 0
+      },
+      "hang_mugs_random": {
+        "score": 0.6,
+        "successRate": 0
+      },
+      "imitate_sorting_sequence": {
+        "score": 0.43,
+        "successRate": 0
+      },
+      "insert_key": {
+        "score": 11.4,
+        "successRate": 0
+      },
+      "insert_tubes": {
+        "score": 34.93,
+        "successRate": 20
+      },
+      "make_kong": {
+        "score": 14.67,
+        "successRate": 14.67
+      },
+      "make_toast": {
+        "score": 9,
+        "successRate": 1.33
+      },
+      "make_toast_random": {
+        "score": 1.33,
+        "successRate": 0
+      },
+      "match_and_pick_from_conveyor": {
+        "score": 19.33,
+        "successRate": 19.33
+      },
+      "organize_table": {
+        "score": 22.67,
+        "successRate": 0
+      },
+      "pack_objects_into_box": {
+        "score": 10.27,
+        "successRate": 2.67
+      },
+      "pack_objects_into_box_random": {
+        "score": 3.53,
+        "successRate": 0
+      },
+      "pick_from_conveyor_by_image": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_Xylophone": {
+        "score": 1.33,
+        "successRate": 1.33
+      },
+      "play_stacking_toy": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_tic_tac_toe": {
+        "score": 17.3,
+        "successRate": 1.33
+      },
+      "plug_in_charger": {
+        "score": 1.33,
+        "successRate": 1.33
+      },
+      "pour_balls_into_vase": {
+        "score": 3.33,
+        "successRate": 3.33
+      },
+      "pour_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_liquid_into_cup": {
+        "score": 34.67,
+        "successRate": 34.67
+      },
+      "pour_liquid_into_cup_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "press_by_number": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "put_bottles_into_dustbin": {
+        "score": 51.57,
+        "successRate": 35.33
+      },
+      "solve_equation": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sort_nesting_dolls_by_size": {
+        "score": 1.33,
+        "successRate": 1.33
+      },
+      "sort_nesting_dolls_by_size_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_blocks": {
+        "score": 11.2,
+        "successRate": 4
+      },
+      "stack_blocks_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_blocks_random": {
+        "score": 0.2,
+        "successRate": 0
+      },
+      "stack_bowls": {
+        "score": 45.8,
+        "successRate": 40
+      },
+      "stack_bowls_random": {
+        "score": 1.4,
+        "successRate": 0
+      },
+      "store_laptop_and_headphones": {
+        "score": 8.53,
+        "successRate": 1.33
+      },
+      "store_laptop_and_headphones_random": {
+        "score": 1.87,
+        "successRate": 0
+      },
+      "store_tools_in_toolbox": {
+        "score": 0,
+        "successRate": 0
+      },
+      "swap_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "swap_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sweep_blocks": {
+        "score": 1.33,
+        "successRate": 1.33
+      },
+      "sweep_blocks_random": {
+        "score": 0,
+        "successRate": 0
+      }
+    },
+    "50": {
+      "align_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "arrange_largest_number": {
+        "score": 2.13,
+        "successRate": 0
+      },
+      "arrange_largest_number_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "build_tower": {
+        "score": 20.87,
+        "successRate": 12
+      },
+      "classify_objects": {
+        "score": 5.13,
+        "successRate": 0.67
+      },
+      "classify_objects_by_language": {
+        "score": 0.53,
+        "successRate": 0
+      },
+      "cover_blocks": {
+        "score": 33.97,
+        "successRate": 27.33
+      },
+      "deposit_coin": {
+        "score": 5.07,
+        "successRate": 0
+      },
+      "fasten_screws": {
+        "score": 3.73,
+        "successRate": 0
+      },
+      "fill_egg_holder": {
+        "score": 4.87,
+        "successRate": 0
+      },
+      "fill_pen_holder": {
+        "score": 31,
+        "successRate": 10
+      },
+      "fold_clothes": {
+        "score": 44.27,
+        "successRate": 40
+      },
+      "fold_clothes_random": {
+        "score": 4,
+        "successRate": 2.67
+      },
+      "general_pickup": {
+        "score": 4,
+        "successRate": 4
+      },
+      "hang_mugs": {
+        "score": 11,
+        "successRate": 1.33
+      },
+      "hang_mugs_random": {
+        "score": 0.8,
+        "successRate": 0
+      },
+      "imitate_sorting_sequence": {
+        "score": 0.9,
+        "successRate": 0
+      },
+      "insert_key": {
+        "score": 11.6,
+        "successRate": 0
+      },
+      "insert_tubes": {
+        "score": 40.53,
+        "successRate": 23.33
+      },
+      "make_kong": {
+        "score": 18.67,
+        "successRate": 18.67
+      },
+      "make_toast": {
+        "score": 7.67,
+        "successRate": 1.33
+      },
+      "make_toast_random": {
+        "score": 1.67,
+        "successRate": 0
+      },
+      "match_and_pick_from_conveyor": {
+        "score": 20,
+        "successRate": 20
+      },
+      "organize_table": {
+        "score": 42,
+        "successRate": 4.67
+      },
+      "pack_objects_into_box": {
+        "score": 20.73,
+        "successRate": 2.67
+      },
+      "pack_objects_into_box_random": {
+        "score": 7.07,
+        "successRate": 0
+      },
+      "pick_from_conveyor_by_image": {
+        "score": 0.67,
+        "successRate": 0.67
+      },
+      "play_Xylophone": {
+        "score": 4,
+        "successRate": 4
+      },
+      "play_stacking_toy": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_tic_tac_toe": {
+        "score": 14.23,
+        "successRate": 0.67
+      },
+      "plug_in_charger": {
+        "score": 2,
+        "successRate": 2
+      },
+      "pour_balls_into_vase": {
+        "score": 22.67,
+        "successRate": 22.67
+      },
+      "pour_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_liquid_into_cup": {
+        "score": 52,
+        "successRate": 52
+      },
+      "pour_liquid_into_cup_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "press_by_number": {
+        "score": 22.67,
+        "successRate": 22.67
+      },
+      "push_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "put_bottles_into_dustbin": {
+        "score": 90,
+        "successRate": 84.67
+      },
+      "solve_equation": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sort_nesting_dolls_by_size": {
+        "score": 8,
+        "successRate": 8
+      },
+      "sort_nesting_dolls_by_size_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_blocks": {
+        "score": 31.2,
+        "successRate": 24
+      },
+      "stack_blocks_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_blocks_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_bowls": {
+        "score": 58.2,
+        "successRate": 52
+      },
+      "stack_bowls_random": {
+        "score": 2.6,
+        "successRate": 0
+      },
+      "store_laptop_and_headphones": {
+        "score": 27.2,
+        "successRate": 16
+      },
+      "store_laptop_and_headphones_random": {
+        "score": 2.67,
+        "successRate": 0
+      },
+      "store_tools_in_toolbox": {
+        "score": 0,
+        "successRate": 0
+      },
+      "swap_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "swap_blocks": {
+        "score": 2.67,
+        "successRate": 2.67
+      },
+      "sweep_blocks": {
+        "score": 1.33,
+        "successRate": 1.33
+      },
+      "sweep_blocks_random": {
+        "score": 0,
+        "successRate": 0
+      }
+    },
+    "56": {
+      "align_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "arrange_largest_number": {
+        "score": 2,
+        "successRate": 0
+      },
+      "arrange_largest_number_random": {
+        "score": 0.53,
+        "successRate": 0
+      },
+      "build_tower": {
+        "score": 14,
+        "successRate": 8.67
+      },
+      "classify_objects": {
+        "score": 3.1,
+        "successRate": 0.67
+      },
+      "classify_objects_by_language": {
+        "score": 0.07,
+        "successRate": 0
+      },
+      "cover_blocks": {
+        "score": 11.6,
+        "successRate": 6
+      },
+      "deposit_coin": {
+        "score": 1.07,
+        "successRate": 0
+      },
+      "fasten_screws": {
+        "score": 2.47,
+        "successRate": 0
+      },
+      "fill_egg_holder": {
+        "score": 1.13,
+        "successRate": 0
+      },
+      "fill_pen_holder": {
+        "score": 4.6,
+        "successRate": 0
+      },
+      "fold_clothes": {
+        "score": 29.07,
+        "successRate": 24
+      },
+      "fold_clothes_random": {
+        "score": 7.47,
+        "successRate": 5.33
+      },
+      "general_pickup": {
+        "score": 5.33,
+        "successRate": 5.33
+      },
+      "hang_mugs": {
+        "score": 4.07,
+        "successRate": 0
+      },
+      "hang_mugs_random": {
+        "score": 2.67,
+        "successRate": 0
+      },
+      "imitate_sorting_sequence": {
+        "score": 0.67,
+        "successRate": 0
+      },
+      "insert_key": {
+        "score": 2.6,
+        "successRate": 0
+      },
+      "insert_tubes": {
+        "score": 18.53,
+        "successRate": 2
+      },
+      "make_kong": {
+        "score": 7.33,
+        "successRate": 7.33
+      },
+      "make_toast": {
+        "score": 3.67,
+        "successRate": 0
+      },
+      "make_toast_random": {
+        "score": 0.33,
+        "successRate": 0
+      },
+      "match_and_pick_from_conveyor": {
+        "score": 10.67,
+        "successRate": 10.67
+      },
+      "organize_table": {
+        "score": 19.17,
+        "successRate": 0.67
+      },
+      "pack_objects_into_box": {
+        "score": 9.67,
+        "successRate": 1.33
+      },
+      "pack_objects_into_box_random": {
+        "score": 6.07,
+        "successRate": 0
+      },
+      "pick_from_conveyor_by_image": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_Xylophone": {
+        "score": 0.67,
+        "successRate": 0.67
+      },
+      "play_stacking_toy": {
+        "score": 0,
+        "successRate": 0
+      },
+      "play_tic_tac_toe": {
+        "score": 1.2,
+        "successRate": 0
+      },
+      "plug_in_charger": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_balls_into_vase": {
+        "score": 3.33,
+        "successRate": 3.33
+      },
+      "pour_by_language": {
+        "score": 0,
+        "successRate": 0
+      },
+      "pour_liquid_into_cup": {
+        "score": 9.33,
+        "successRate": 9.33
+      },
+      "pour_liquid_into_cup_random": {
+        "score": 5.33,
+        "successRate": 5.33
+      },
+      "press_by_number": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "push_T_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "put_bottles_into_dustbin": {
+        "score": 50.57,
+        "successRate": 33.33
+      },
+      "solve_equation": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sort_nesting_dolls_by_size": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sort_nesting_dolls_by_size_random": {
+        "score": 0,
+        "successRate": 0
+      },
+      "stack_blocks": {
+        "score": 21.47,
+        "successRate": 14.67
+      },
+      "stack_blocks_by_language": {
+        "score": 0.4,
+        "successRate": 0
+      },
+      "stack_blocks_random": {
+        "score": 1.2,
+        "successRate": 0
+      },
+      "stack_bowls": {
+        "score": 47.53,
+        "successRate": 41.33
+      },
+      "stack_bowls_random": {
+        "score": 3.53,
+        "successRate": 1.33
+      },
+      "store_laptop_and_headphones": {
+        "score": 3.73,
+        "successRate": 0
+      },
+      "store_laptop_and_headphones_random": {
+        "score": 3.47,
+        "successRate": 0
+      },
+      "store_tools_in_toolbox": {
+        "score": 0,
+        "successRate": 0
+      },
+      "swap_T": {
+        "score": 0,
+        "successRate": 0
+      },
+      "swap_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sweep_blocks": {
+        "score": 0,
+        "successRate": 0
+      },
+      "sweep_blocks_random": {
+        "score": 0,
+        "successRate": 0
+      }
+    }
+  }
+}

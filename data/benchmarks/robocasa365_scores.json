@@ -1,0 +1,16 @@
+{
+  "benchmark": "robocasa365",
+  "embodiment": "panda_omron_mobile_sim",
+  "protocol": "50_task_multitask_18_atomic_16_composite_seen_16_composite_unseen",
+  "metric": "overall_multitask_score_percent",
+  "candidate_count": 7,
+  "candidates": [
+    {"model_id": 16, "name": "Xiaomi-Robotics-1", "downstream_score": 57.400, "S2": 0.977546, "U_calls": {"0pct": 0.978311294, "25pct": 0.936911292, "50pct": 0.931773804, "75pct": 0.924678113, "100pct": 0.920415675}},
+    {"model_id": 30, "name": "RLDX-1", "downstream_score": 36.000, "S2": 0.997027, "U_calls": {"0pct": 0.943562837, "25pct": 0.939545982, "50pct": 0.930123283, "75pct": 0.930123283, "100pct": 0.902465730}},
+    {"model_id": 4, "name": "pi0", "downstream_score": 14.800, "S2": 0.963879, "U_calls": {"0pct": 0.914324586, "25pct": 0.916846592, "50pct": 0.892579446, "75pct": 0.872610289, "100pct": 0.847049331}},
+    {"model_id": 32, "name": "PRTS", "downstream_score": 39.600, "S2": 1.034470, "U_calls": {"0pct": 0.907750250, "25pct": 0.903619442, "50pct": 0.900982500, "75pct": 0.899947327, "100pct": 0.894105035}},
+    {"model_id": 1, "name": "pi0.5", "downstream_score": 16.900, "S2": 1.078056, "U_calls": {"0pct": 0.897944854, "25pct": 0.886493639, "50pct": 0.861135938, "75pct": 0.832958950, "100pct": 0.780756151}},
+    {"model_id": 27, "name": "GR00T N1.5", "downstream_score": 23.900, "S2": 0.960520, "U_calls": {"0pct": 0.897852355, "25pct": 0.897078234, "50pct": 0.895574735, "75pct": 0.895574735, "100pct": 0.875632003}},
+    {"model_id": 25, "name": "GR00T N1.6", "downstream_score": 21.900, "S2": 1.116601, "U_calls": {"0pct": 0.728491401, "25pct": 0.744883650, "50pct": 0.749110452, "75pct": 0.749110452, "100pct": 0.728019300}}
+  ]
+}

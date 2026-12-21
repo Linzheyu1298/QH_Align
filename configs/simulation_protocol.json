@@ -1,0 +1,159 @@
+{
+  "paper_title": "QH Align: Pre-Adaptation Selection of Vision Language Action Models via First-Step Noise--Representation Alignment",
+  "scope": "simulation_only",
+  "qh_align": {
+    "panels": [
+      "B0",
+      "B1"
+    ],
+    "native_call_position": "first call, registered readout position",
+    "nfe_for_scoring": 1,
+    "action_positions_scored": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "row_normalization": "L2_unit_norm",
+    "alignment_metric": "double_centered_linear_CKA",
+    "precision": "float64",
+    "degeneracy_relative_tolerance": "64 * eps_float64",
+    "latin_block_rule": "cyclic (o_{pi_O[(b+j) mod 16]}, q_{pi_Q[j]}) for b,j in 0..15",
+    "panel_aggregation": "equal mean of all complete grids within panel, then equal mean of B0 and B1",
+    "tf32_for_geometry": false,
+    "queries_per_grid": 256,
+    "grids_per_panel": {
+      "robodojo": 3,
+      "robotwin": 4,
+      "robocasa365": 1,
+      "robocoliseum": {
+        "instruction": 1,
+        "manip": 1,
+        "spatial": 1,
+        "robust": 6
+      }
+    },
+    "bindings": "capture_bindings.json",
+    "observations": "observations.json",
+    "permutations": "latin.json",
+    "observations_per_grid": 16,
+    "noise_draws_per_grid": 16
+  },
+  "seeds": {
+    "default_latin_permutation": 613002,
+    "calibration_probe": 613003,
+    "tie_break_mc_orders": 613501,
+    "random_order_reference": 613502,
+    "shuffled_pairing_control": 6140501,
+    "fixed_budget_b30_splits": 20261105,
+    "budget_sweep_splits": 20261107,
+    "incomplete_external_random_masks": 20261117,
+    "incomplete_external_stress_masks": 20261118,
+    "twin_partial_coverage_design": 20261117,
+    "dojo_twin_mixed_u_design": 20261119,
+    "partial_coverage_panel_q_bank_base": 613020,
+    "partial_coverage_panel_q_bank_range": [
+      613020,
+      613035
+    ],
+    "primary_q_bank": "frozen_Q_seed_base + [0..15] for the selected grid"
+  },
+  "ranking_and_selection": {
+    "rbo_persistence_p": 0.5,
+    "rbo_tie_rule": "exact_expected_RBO_EXT_under_independent_uniform_tie_orders",
+    "spearman_tie_rule": "average_ranks",
+    "shortlist_tie_rule": "uniform_without_replacement_at_boundary",
+    "verification_tie_rule": "equal_split_among_tied_winners",
+    "dojo_strict_tasks": 34,
+    "dojo_categories": {
+      "Generalization": 12,
+      "Precision": 8,
+      "Long-Horizon": 8,
+      "Memory": 6
+    },
+    "dojo_two_task_folds": 561,
+    "twin_tasks": 50,
+    "twin_two_task_folds": 1225,
+    "twin_budget_pool_ids": [
+      1,
+      2,
+      4,
+      22,
+      31,
+      34
+    ],
+    "twin_coverage_pool_ids": [
+      1,
+      2,
+      28,
+      34
+    ],
+    "archived_dojo_tasks": 42,
+    "archived_dojo_two_task_folds": 861,
+    "fixed_budget_b30_splits_count": 8192,
+    "subpool_enumerations": {
+      "dojo_20c10": 184756,
+      "twin_16c8": 12870,
+      "casa365_12c6": 924
+    }
+  },
+  "s2_baseline": {
+    "metric": "directed_shared_neighbor_unbiased_HSIC",
+    "future_horizon_h": 7,
+    "neighbors_k": 10,
+    "denominator_floor": 1e-10,
+    "sensory_readout": "observation_only_P3_VT_or_encoder_condition_no_action_H_fallback",
+    "motor_distance": "symmetric2_DTW_dual_arm_SE3_and_recorded_gripper_L1",
+    "windows_per_benchmark": {
+      "robodojo": 48,
+      "robotwin": 64,
+      "robocasa365": 16,
+      "robocoliseum": 16
+    }
+  },
+  "ablations": {
+    "relative_call_positions": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "action_block_depths": [
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "same_call_readouts": [
+      "last_action_block",
+      "action_head_input",
+      "native_prediction",
+      "clean_action_estimate"
+    ],
+    "alignment_metrics": [
+      "ordinary_full_CKA",
+      "mNN_k4",
+      "CKNNA_code_k4",
+      "CKNNA_paper_eq16_k4"
+    ],
+    "shuffled_pairing_permutations": 128,
+    "equalized_phi_q_target": 0.5
+  },
+  "rendering_backend": {
+    "MUJOCO_GL": "egl",
+    "PYOPENGL_PLATFORM": "egl",
+    "osmesa_forbidden": true
+  },
+  "sensorimotor_reference": {
+    "h": 7,
+    "k": 10,
+    "windows_per_panel": {
+      "robodojo": 48,
+      "robotwin": 64,
+      "robocasa365": 16,
+      "robocoliseum": 16
+    },
+    "robust_reference_board": "instruction"
+  }
+}

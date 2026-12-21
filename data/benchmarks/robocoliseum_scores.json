@@ -1,0 +1,62 @@
+{
+  "benchmark": "robocoliseum",
+  "simulator": "geniesim_3.0",
+  "embodiment": "agibot_g2_sim",
+  "metric": "board_progress_score_percent",
+  "boards": {
+    "instruction": {
+      "task_count": 10,
+      "scored_channels": 16,
+      "candidates": [
+        {"model_id": 28, "name": "GigaBrain-0.7", "downstream_score": 81.661, "S2": 1.034748, "U_calls": {"0pct": 0.995591014, "25pct": 0.995866258, "50pct": 0.995750966, "75pct": 0.995279705, "100pct": 0.989073583}},
+        {"model_id": 16, "name": "Xiaomi-Robotics-1", "downstream_score": 76.971, "S2": 1.165473, "U_calls": {"0pct": 0.975933580, "25pct": 0.944668837, "50pct": 0.926713083, "75pct": 0.915213218, "100pct": 0.907609728}},
+        {"model_id": 18, "name": "DM0.5", "downstream_score": 84.435, "S2": 1.171997, "U_calls": {"0pct": 0.961607386, "25pct": 0.959984633, "50pct": 0.957131023, "75pct": 0.953428000, "100pct": 0.926151647}},
+        {"model_id": 10, "name": "InternVLA-A1.5", "downstream_score": 65.000, "S2": 1.212116, "U_calls": {"0pct": 0.949646820, "25pct": 0.944951935, "50pct": 0.928379890, "75pct": 0.894049019, "100pct": 0.823562024}},
+        {"model_id": 1, "name": "pi0.5", "downstream_score": 74.600, "S2": 1.127924, "U_calls": {"0pct": 0.944330770, "25pct": 0.937218847, "50pct": 0.917842862, "75pct": 0.887336799, "100pct": 0.805880942}},
+        {"model_id": 4, "name": "pi0", "downstream_score": 36.800, "S2": 1.106776, "U_calls": {"0pct": 0.854338563, "25pct": 0.907683339, "50pct": 0.890708382, "75pct": 0.866646687, "100pct": 0.816542173}},
+        {"model_id": 5, "name": "GR00T N1.7", "downstream_score": 64.600, "S2": 1.100074, "U_calls": {"0pct": 0.373810824, "25pct": 0.324120044, "50pct": 0.263373214, "75pct": 0.263373214, "100pct": 0.349104535}}
+      ]
+    },
+    "manip": {
+      "task_count": 10,
+      "observed_tasks_in_panel": 9,
+      "scored_channels": 17,
+      "candidates": [
+        {"model_id": 28, "name": "GigaBrain-0.7", "downstream_score": 63.199, "S2": 1.377201, "U_calls": {"0pct": 0.994413860, "25pct": 0.994945137, "50pct": 0.994527410, "75pct": 0.993735248, "100pct": 0.987172739}},
+        {"model_id": 18, "name": "DM0.5", "downstream_score": 63.699, "S2": 1.043737, "U_calls": {"0pct": 0.969477801, "25pct": 0.968024575, "50pct": 0.965878465, "75pct": 0.962928592, "100pct": 0.945664238}},
+        {"model_id": 16, "name": "Xiaomi-Robotics-1", "downstream_score": 60.133, "S2": 0.917488, "U_calls": {"0pct": 0.956809297, "25pct": 0.928234803, "50pct": 0.912958296, "75pct": 0.905052166, "100pct": 0.901856619}},
+        {"model_id": 10, "name": "InternVLA-A1.5", "downstream_score": 37.000, "S2": 1.030481, "U_calls": {"0pct": 0.956258488, "25pct": 0.951672669, "50pct": 0.937953534, "75pct": 0.910900626, "100pct": 0.847026168}},
+        {"model_id": 1, "name": "pi0.5", "downstream_score": 58.200, "S2": 1.130674, "U_calls": {"0pct": 0.950746566, "25pct": 0.940445440, "50pct": 0.900218725, "75pct": 0.859312304, "100pct": 0.772697522}},
+        {"model_id": 4, "name": "pi0", "downstream_score": 34.700, "S2": 1.238894, "U_calls": {"0pct": 0.904675913, "25pct": 0.909592574, "50pct": 0.883802272, "75pct": 0.871227558, "100pct": 0.848369202}},
+        {"model_id": 5, "name": "GR00T N1.7", "downstream_score": 43.800, "S2": 1.092316, "U_calls": {"0pct": 0.452952178, "25pct": 0.385406669, "50pct": 0.326547496, "75pct": 0.326547496, "100pct": 0.556781115}}
+      ]
+    },
+    "spatial": {
+      "task_count": 8,
+      "scored_channels": 16,
+      "candidates": [
+        {"model_id": 28, "name": "GigaBrain-0.7", "downstream_score": 47.289, "S2": 0.963276, "U_calls": {"0pct": 0.992722911, "25pct": 0.993356532, "50pct": 0.992556754, "75pct": 0.991303624, "100pct": 0.982626398}},
+        {"model_id": 16, "name": "Xiaomi-Robotics-1", "downstream_score": 34.580, "S2": 1.045150, "U_calls": {"0pct": 0.963362051, "25pct": 0.934351582, "50pct": 0.918051823, "75pct": 0.910847197, "100pct": 0.904177917}},
+        {"model_id": 18, "name": "DM0.5", "downstream_score": 61.456, "S2": 0.892024, "U_calls": {"0pct": 0.961404432, "25pct": 0.959686426, "50pct": 0.956247364, "75pct": 0.951746617, "100pct": 0.921045334}},
+        {"model_id": 10, "name": "InternVLA-A1.5", "downstream_score": 27.400, "S2": 1.620345, "U_calls": {"0pct": 0.949811026, "25pct": 0.946000113, "50pct": 0.932523219, "75pct": 0.899904571, "100pct": 0.826615545}},
+        {"model_id": 1, "name": "pi0.5", "downstream_score": 35.600, "S2": 1.254619, "U_calls": {"0pct": 0.945202994, "25pct": 0.937399753, "50pct": 0.915583832, "75pct": 0.881292094, "100pct": 0.802703736}},
+        {"model_id": 4, "name": "pi0", "downstream_score": 13.000, "S2": 1.493176, "U_calls": {"0pct": 0.874770011, "25pct": 0.912007638, "50pct": 0.898966441, "75pct": 0.882472924, "100pct": 0.841888368}},
+        {"model_id": 5, "name": "GR00T N1.7", "downstream_score": 24.900, "S2": 1.036481, "U_calls": {"0pct": 0.406343950, "25pct": 0.331106767, "50pct": 0.283717623, "75pct": 0.283717623, "100pct": 0.364880694}}
+      ]
+    },
+    "robust": {
+      "task_condition_count": 50,
+      "scored_channels": 16,
+      "candidates": [
+        {"model_id": 28, "name": "GigaBrain-0.7", "downstream_score": 67.996, "S2": 1.034748, "U_calls": {"0pct": 0.997422486, "25pct": 0.997547205, "50pct": 0.997516739, "75pct": 0.997318076, "100pct": 0.992927307}},
+        {"model_id": 31, "name": "LingBot-VLA-v2", "downstream_score": 63.300, "S2": 1.017561, "U_calls": {"0pct": 0.979484936, "25pct": 0.974115271, "50pct": 0.906571265, "75pct": 0.869649395, "100pct": 0.880134484}},
+        {"model_id": 4, "name": "pi0", "downstream_score": 31.300, "S2": 1.106776, "U_calls": {"0pct": 0.965084145, "25pct": 0.954119236, "50pct": 0.930730216, "75pct": 0.911645830, "100pct": 0.868713280}},
+        {"model_id": 16, "name": "Xiaomi-Robotics-1", "downstream_score": 65.816, "S2": 1.165473, "U_calls": {"0pct": 0.964754233, "25pct": 0.932578588, "50pct": 0.918669693, "75pct": 0.911687999, "100pct": 0.906811952}},
+        {"model_id": 18, "name": "DM0.5", "downstream_score": 73.435, "S2": 1.171997, "U_calls": {"0pct": 0.961593950, "25pct": 0.959946806, "50pct": 0.957849000, "75pct": 0.956014211, "100pct": 0.942742014}},
+        {"model_id": 1, "name": "pi0.5", "downstream_score": 61.300, "S2": 1.127924, "U_calls": {"0pct": 0.952531628, "25pct": 0.949219419, "50pct": 0.936242547, "75pct": 0.917554059, "100pct": 0.853748956}},
+        {"model_id": 10, "name": "InternVLA-A1.5", "downstream_score": 57.500, "S2": 1.184128, "U_calls": {"0pct": 0.952255935, "25pct": 0.948209784, "50pct": 0.937050528, "75pct": 0.916840186, "100pct": 0.862615232}},
+        {"model_id": 5, "name": "GR00T N1.7", "downstream_score": 53.800, "S2": 1.100074, "U_calls": {"0pct": 0.404049435, "25pct": 0.382484559, "50pct": 0.322170166, "75pct": 0.322170166, "100pct": 0.517974957}}
+      ]
+    }
+  }
+}

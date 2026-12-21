@@ -1,0 +1,43 @@
+# Python caches and packaging artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Local virtual environments and overlays
+.venv/
+venv/
+envs_local/
+overlays_local/
+
+# Large model weights, raw datasets, and runtime outputs (store on data disk via QH_ALIGN_DATA_ROOT).
+# Patterns are anchored to the repository root so source packages such as src/models/ stay tracked.
+/outputs/
+/weights/
+/models/
+/datasets/
+/cache/
+/tmp/
+/local_data/
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.safetensors
+*.tar
+*.tar.gz
+*.tar.zst
+*.zip
+*.h5
+*.hdf5
+
+# Credentials and OS metadata
+*secret*.json
+*.pem
+*.key
+.env
+.DS_Store
+Thumbs.db

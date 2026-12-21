@@ -1,0 +1,442 @@
+{
+  "description": "Simulation observation panel specifications (B0, B1) and RoboDojo 34-task first-vs-last call summary.",
+  "panel_protocol": {
+    "observations_per_grid": 16,
+    "noise_draws_per_grid": 16,
+    "queries_per_grid": 256,
+    "panels": [
+      "B0",
+      "B1"
+    ],
+    "disjoint_trajectories_across_panels": true,
+    "q_seed_range": [
+      613020,
+      613035
+    ]
+  },
+  "benchmarks": {
+    "robodojo": {
+      "embodiment": "arx_x5_sim",
+      "camera_views": [
+        "cam_head",
+        "cam_left_wrist",
+        "cam_right_wrist"
+      ],
+      "state_dim": 14,
+      "scored_action_channels": 14,
+      "grids_per_panel": 3,
+      "observations_per_panel": 48,
+      "s2_windows": 48,
+      "latin_seeds": {
+        "B0": [
+          613002,
+          613003,
+          613004
+        ],
+        "B1": [
+          713002,
+          713003,
+          713004
+        ]
+      }
+    },
+    "robotwin": {
+      "embodiment": "aloha_agilex_sim",
+      "camera_views": [
+        "head_camera",
+        "left_camera",
+        "right_camera"
+      ],
+      "state_dim": 14,
+      "scored_action_channels": 14,
+      "grids_per_panel": 4,
+      "observations_per_panel": 64,
+      "s2_windows": 64,
+      "latin_seeds": {
+        "B0": [
+          613002,
+          613003,
+          613004,
+          613005
+        ],
+        "B1": [
+          713002,
+          713003,
+          713004,
+          713005
+        ]
+      },
+      "partial_coverage_tasks_ordered": [
+        "lift_pot",
+        "move_pillbottle_pad",
+        "open_laptop",
+        "stack_blocks_three",
+        "rotate_qrcode",
+        "place_can_basket",
+        "turn_switch",
+        "scan_object"
+      ]
+    },
+    "robocasa365": {
+      "embodiment": "panda_omron_mobile_sim",
+      "camera_views": [
+        "agentview_left",
+        "agentview_right",
+        "eye_in_hand"
+      ],
+      "state_dim": 12,
+      "scored_action_channels": 12,
+      "grids_per_panel": 1,
+      "observations_per_panel": 16,
+      "s2_windows": 16,
+      "latin_seeds": {
+        "B0": [
+          6140102
+        ],
+        "B1": [
+          6240102
+        ]
+      }
+    },
+    "robocoliseum": {
+      "embodiment": "agibot_g2_sim",
+      "camera_views": [
+        "head",
+        "left_wrist",
+        "right_wrist"
+      ],
+      "boards": {
+        "instruction": {
+          "tasks": 10,
+          "observations_per_panel": 16,
+          "scored_channels": 16,
+          "s2_windows": 16,
+          "latin_seeds": {
+            "B0": [
+              613002
+            ],
+            "B1": [
+              713002
+            ]
+          }
+        },
+        "manip": {
+          "tasks": 9,
+          "observations_per_panel": 16,
+          "scored_channels": 17,
+          "s2_windows": 16,
+          "latin_seeds": {
+            "B0": [
+              613002
+            ],
+            "B1": [
+              713002
+            ]
+          }
+        },
+        "spatial": {
+          "tasks": 8,
+          "observations_per_panel": 16,
+          "scored_channels": 16,
+          "s2_windows": 16,
+          "latin_seeds": {
+            "B0": [
+              613002
+            ],
+            "B1": [
+              713002
+            ]
+          }
+        },
+        "robust": {
+          "task_conditions": 50,
+          "observations_per_panel": 16,
+          "scored_channels": 16,
+          "s2_windows": 16,
+          "latin_seeds": {
+            "B0": [
+              613002
+            ],
+            "B1": [
+              713002
+            ]
+          }
+        }
+      }
+    }
+  },
+  "robodojo_34_tasks_first_vs_last_call": [
+    {
+      "category": "Generalization",
+      "task_id": "arrange_largest_number",
+      "min_progress_pp": 0.0,
+      "max_progress_pp": 10.435,
+      "first_call_rho": 0.7138,
+      "last_call_rho": 0.4521
+    },
+    {
+      "category": "Precision",
+      "task_id": "build_tower",
+      "min_progress_pp": 0.0,
+      "max_progress_pp": 82.93,
+      "first_call_rho": 0.761,
+      "last_call_rho": 0.4266
+    },
+    {
+      "category": "Long-Horizon",
+      "task_id": "classify_objects",
+      "min_progress_pp": 0.0,
+      "max_progress_pp": 31.33,
+      "first_call_rho": 0.6942,
+      "last_call_rho": 0.418
+    },
+    {
+      "category": "Memory",
+      "task_id": "cover_blocks",
+      "min_progress_pp": 0.0,
+      "max_progress_pp": 100.0,
+      "first_call_rho": 0.8066,
+      "last_call_rho": 0.4293
+    },
+    {
+      "category": "Precision",
+      "task_id": "deposit_coin",
+      "min_progress_pp": 0.0,
+      "max_progress_pp": 24.67,
+      "first_call_rho": 0.6663,
+      "last_call_rho": 0.3569
+    },
+    {
+      "category": "Precision",
+      "task_id": "fasten_screws",
+      "min_progress_pp": 0.0,
+      "max_progress_pp": 40.2,
+      "first_call_rho": 0.7548,
+      "last_call_rho": 0.4237
+    },
+    {
+      "category": "Long-Horizon",
+      "task_id": "fill_egg_holder",
+      "min_progress_pp": 0.0,
+      "max_progress_pp": 11.67,
+      "first_call_rho": 0.5625,
+      "last_call_rho": 0.2154
+    },
+    {
+      "category": "Long-Horizon",
+      "task_id": "fill_pen_holder",
+      "min_progress_pp": 0.13,
+      "max_progress_pp": 44.73,
+      "first_call_rho": 0.6891,
+      "last_call_rho": 0.3976
+    },
+    {
+      "category": "Generalization",
+      "task_id": "fold_clothes",
+      "min_progress_pp": 0.4,
+      "max_progress_pp": 47.33,
+      "first_call_rho": 0.771,
+      "last_call_rho": 0.5162
+    },
+    {
+      "category": "Generalization",
+      "task_id": "hang_mugs",
+      "min_progress_pp": 0.2,
+      "max_progress_pp": 15.665,
+      "first_call_rho": 0.7732,
+      "last_call_rho": 0.4598
+    },
+    {
+      "category": "Memory",
+      "task_id": "imitate_sorting_sequence",
+      "min_progress_pp": 0.0,
+      "max_progress_pp": 2.5,
+      "first_call_rho": 0.7192,
+      "last_call_rho": 0.4537
+    },
+    {
+      "category": "Precision",
+      "task_id": "insert_key",
+      "min_progress_pp": 1.0,
+      "max_progress_pp": 14.9,
+      "first_call_rho": 0.3235,
+      "last_call_rho": 0.2924
+    },
+    {
+      "category": "Precision",
+      "task_id": "insert_tubes",
+      "min_progress_pp": 0.4,
+      "max_progress_pp": 71.73,
+      "first_call_rho": 0.6973,
+      "last_call_rho": 0.3202
+    },
+    {
+      "category": "Long-Horizon",
+      "task_id": "make_kong",
+      "min_progress_pp": 0.0,
+      "max_progress_pp": 90.0,
+      "first_call_rho": 0.7,
+      "last_call_rho": 0.3831
+    },
+    {
+      "category": "Generalization",
+      "task_id": "make_toast",
+      "min_progress_pp": 0.0,
+      "max_progress_pp": 12.665,
+      "first_call_rho": 0.6533,
+      "last_call_rho": 0.4645
+    },
+    {
+      "category": "Memory",
+      "task_id": "match_and_pick_from_conveyor",
+      "min_progress_pp": 0.67,
+      "max_progress_pp": 70.67,
+      "first_call_rho": 0.7396,
+      "last_call_rho": 0.4275
+    },
+    {
+      "category": "Long-Horizon",
+      "task_id": "organize_table",
+      "min_progress_pp": 0.33,
+      "max_progress_pp": 57.67,
+      "first_call_rho": 0.7893,
+      "last_call_rho": 0.3915
+    },
+    {
+      "category": "Generalization",
+      "task_id": "pack_objects_into_box",
+      "min_progress_pp": 0.065,
+      "max_progress_pp": 22.035,
+      "first_call_rho": 0.7658,
+      "last_call_rho": 0.4691
+    },
+    {
+      "category": "Precision",
+      "task_id": "play_Xylophone",
+      "min_progress_pp": 0.0,
+      "max_progress_pp": 5.33,
+      "first_call_rho": 0.2889,
+      "last_call_rho": 0.1467
+    },
+    {
+      "category": "Long-Horizon",
+      "task_id": "play_stacking_toy",
+      "min_progress_pp": 0.0,
+      "max_progress_pp": 1.2,
+      "first_call_rho": 0.499,
+      "last_call_rho": 0.1347
+    },
+    {
+      "category": "Long-Horizon",
+      "task_id": "play_tic_tac_toe",
+      "min_progress_pp": 0.2,
+      "max_progress_pp": 65.23,
+      "first_call_rho": 0.4684,
+      "last_call_rho": 0.1395
+    },
+    {
+      "category": "Precision",
+      "task_id": "plug_in_charger",
+      "min_progress_pp": 0.0,
+      "max_progress_pp": 4.0,
+      "first_call_rho": 0.3771,
+      "last_call_rho": 0.0203
+    },
+    {
+      "category": "Precision",
+      "task_id": "pour_balls_into_vase",
+      "min_progress_pp": 0.0,
+      "max_progress_pp": 46.0,
+      "first_call_rho": 0.8054,
+      "last_call_rho": 0.5337
+    },
+    {
+      "category": "Generalization",
+      "task_id": "pour_liquid_into_cup",
+      "min_progress_pp": 0.0,
+      "max_progress_pp": 42.0,
+      "first_call_rho": 0.6782,
+      "last_call_rho": 0.3863
+    },
+    {
+      "category": "Memory",
+      "task_id": "press_by_number",
+      "min_progress_pp": 0.0,
+      "max_progress_pp": 95.33,
+      "first_call_rho": 0.3073,
+      "last_call_rho": -0.1167
+    },
+    {
+      "category": "Generalization",
+      "task_id": "push_T",
+      "min_progress_pp": 0.0,
+      "max_progress_pp": 0.665,
+      "first_call_rho": 0.2924,
+      "last_call_rho": 0.2236
+    },
+    {
+      "category": "Long-Horizon",
+      "task_id": "put_bottles_into_dustbin",
+      "min_progress_pp": 3.73,
+      "max_progress_pp": 97.7,
+      "first_call_rho": 0.7922,
+      "last_call_rho": 0.4794
+    },
+    {
+      "category": "Generalization",
+      "task_id": "sort_nesting_dolls_by_size",
+      "min_progress_pp": 0.0,
+      "max_progress_pp": 13.33,
+      "first_call_rho": 0.7335,
+      "last_call_rho": 0.341
+    },
+    {
+      "category": "Generalization",
+      "task_id": "stack_blocks",
+      "min_progress_pp": 0.0,
+      "max_progress_pp": 26.535,
+      "first_call_rho": 0.7664,
+      "last_call_rho": 0.3976
+    },
+    {
+      "category": "Generalization",
+      "task_id": "stack_bowls",
+      "min_progress_pp": 0.6,
+      "max_progress_pp": 56.435,
+      "first_call_rho": 0.7211,
+      "last_call_rho": 0.4026
+    },
+    {
+      "category": "Generalization",
+      "task_id": "store_laptop_and_headphones",
+      "min_progress_pp": 0.265,
+      "max_progress_pp": 44.4,
+      "first_call_rho": 0.7085,
+      "last_call_rho": 0.3379
+    },
+    {
+      "category": "Memory",
+      "task_id": "swap_T",
+      "min_progress_pp": 0.0,
+      "max_progress_pp": 0.67,
+      "first_call_rho": 0.0172,
+      "last_call_rho": 0.0516
+    },
+    {
+      "category": "Memory",
+      "task_id": "swap_blocks",
+      "min_progress_pp": 0.0,
+      "max_progress_pp": 18.67,
+      "first_call_rho": 0.3802,
+      "last_call_rho": -0.103
+    },
+    {
+      "category": "Generalization",
+      "task_id": "sweep_blocks",
+      "min_progress_pp": 0.0,
+      "max_progress_pp": 4.0,
+      "first_call_rho": 0.5474,
+      "last_call_rho": 0.1763
+    }
+  ]
+}
